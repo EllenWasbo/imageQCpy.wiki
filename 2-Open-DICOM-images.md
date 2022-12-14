@@ -1,3 +1,7 @@
+<!-- WIKIDOC PDFONLY
+<h2 class="breakbefore">###_WIKIDOC_TITLE_###</h2>
+WIKIDOC PDFONLY -->
+
 You can open DICOM images by drag and drop files onto the file list.
 
 ![image](https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/open.png?raw=true)
