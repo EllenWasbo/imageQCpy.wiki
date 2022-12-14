@@ -1,3 +1,7 @@
+<!-- WIKIDOC PDFONLY
+<h2 class="breakbefore">###_WIKIDOC_TITLE_###</h2>
+WIKIDOC PDFONLY -->
+
 ### Exe file
 
 An exe version is coming...
