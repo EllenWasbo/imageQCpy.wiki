@@ -2,11 +2,11 @@
 <h2 class="breakbefore">###_WIKIDOC_TITLE_###</h2>
 WIKIDOC PDFONLY -->
 
-### Exe file
+## Exe file
 
 An exe version is coming...
 
-### Install the python package
+## Install the python package
 
 Clone the repository from GitHub or download the zip. Then create a virtual environment. If using Anaconda start the cmd.exe Prompt:
 
