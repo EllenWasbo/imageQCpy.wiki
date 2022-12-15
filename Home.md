@@ -139,6 +139,8 @@ WIKIDOC TOCXSL -->
 <h1>Preface</h1>
 WIKIDOC PDFONLY -->
 
+NB - UNDER CONSTRUCTION
+
 ImageQC - a tool for the medical physicist for working with DICOM images and information from medical imaging devices.
 
 ImageQC was previously only available coded in IDL ([here is the IDL version](https://github.com/EllenWasbo/imageQC/wiki)), but from version 3 this software is converted and will continue using Python. Currently an alpha-version is available with some functions missing still and not fully validated. Get notified on new versions by sending me an e-mail (ellen.wasbo(-the-curly-a-)sus.no and I'll put you on the notify-list. User configurable settings can be converted from the IDL version to the Python version.
