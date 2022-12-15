@@ -1,15 +1,4 @@
-## CT tests
-
-* [Homogeneity]()
-* [Noise]()
-* [Slice thickness]()
-* [MTF]()
-* [CT number linearity]()
-* [HU water]()
-* [Header info]()
-* [ROI]()
-* [NPS]()
-* [Linear dimensions]()
+## Tests for all modalities
 
 ### DCM
 Extract information from the DICOM header. Which DICOM-tags to be extracted can be defined by a tag list.
@@ -17,6 +6,7 @@ Extract information from the DICOM header. Which DICOM-tags to be extracted can 
 ### ROI
 Define a rectangular or circular ROI to calculated average and standard deviation.
 
+## CT tests
 ### Homogeneity
 Mean value and standard deviation is calculated for one central and four periferal circular ROIs. The ROI radius and position can be edited.
 
@@ -70,3 +60,14 @@ Noise Power Spectrum is calculated from ROIs at a given distance from center. Se
 CatPhan module CTP401 or CTP404 is used to measure the distance between the air and Teflon rods. The actual distance is 50mm. Also the diagonal distance is calculated (actual distance=sqrt(2*50mm^2)=70.71mm).
 
 <img src="https://cloud.githubusercontent.com/assets/16964680/21636878/ae323f98-d264-11e6-9920-aebe280e8e88.png" width="200"> 
+
+## Xray tests
+### Homogeneity
+Circular ROIs are placed in center of image and in center of each quadrant where mean and standard deviation is calculated. Optionally define the position of the quadrant rois relative to image border.
+
+![xhomog](https://cloud.githubusercontent.com/assets/16964680/21641493/78a48792-d27c-11e6-8f04-b6d6bb06a1f4.png)
+
+### Noise
+A rectangle covering user specified % of the image to calculated mean and standard deviation (noise).
+
+![xnoise](https://cloud.githubusercontent.com/assets/16964680/21641498/7cbb0676-d27c-11e6-886c-f5ba74360679.png)
