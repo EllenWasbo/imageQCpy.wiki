@@ -153,4 +153,4 @@ The ambitions for imageQC
  * move DICOM-files out of nested folders
 * extract data from vendor QC reports (.pdf, .xml, .txt files)
 
-Use the sidebar to navigate to the different wiki-pages or download the manual as pdf (not ready yet).
+Download user manual as pdf (not ready yet)
