@@ -6,8 +6,7 @@ You can open DICOM images by drag and drop files onto the file list.
 
 Use the checkbox "Append" (top toolbar) to set whether the new files should be appended to the list of already opened images or replace them.
 
-<img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/open.png?raw=true" width="24px" height="30px" />
-
+<img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/open.png?raw=true" height="30px" />
 The standard option to select file(s) from one folder. By default it will filter files with the extension .dcm, but change to 'All files' to be able to select other extensions used for DICOM files.
 
 <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/openMulti.png?raw=true" width="30px" />
