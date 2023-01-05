@@ -14,9 +14,9 @@ Here are also a toolbar with some options:
 View the full DICOM header. (Currently not possible to search in text, but Ctrl+A to select all and copy to your favorite text editor).
 
 ![image](https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/copy2clipboard.png?raw=true)
-<Not implented yet> Copy user specified DICOM header info pr image to table in clipboard (can be pasted to Excel). Use saved lists of DICOM header informations and formats (Settings > Config folder - DICOM tags > Tag patterns - format) or create and/or save new patterns.
+!!Not implented yet!! Copy user specified DICOM header info pr image to table in clipboard (can be pasted to Excel). Use saved lists of DICOM header informations and formats (Settings > Config folder - DICOM tags > Tag patterns - format) or create and/or save new patterns.
 
 ![image](https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/fileCSV.png?raw=true)
-<Not implented yet> Same as above, but save to .csv file.
+!!Not implented yet!! Same as above, but save to .csv file.
 
 
