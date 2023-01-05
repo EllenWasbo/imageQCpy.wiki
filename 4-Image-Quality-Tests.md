@@ -1,3 +1,7 @@
+<!-- WIKIDOC PDFONLY
+<h2 class="breakbefore">###_WIKIDOC_TITLE_###</h2>
+WIKIDOC PDFONLY -->
+
 ## Tests for all modalities
 
 **DCM**: Extract information from the DICOM header. Which DICOM-tags to be extracted can be defined by a tag list.
