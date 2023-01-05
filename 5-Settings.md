@@ -6,7 +6,7 @@ NB - in alpha version - keep backups of the files if you have put effort into it
 
 In the Settings dialog window local settings (specific to user) and global settings available to multiple users can be viewed and edited.
 
-# Local settings (User Preferences)
+## Local settings (User Preferences)
 The main purpose of these settings is to give the system information about where to find the global settings = the config folder. The config folder can be shared between many users if located on a path available to all the users.
 In addition the user preferences can set font size for GUI and an option to use dark mode.
 Current annotation settings (font size, linewidth) will also be saved when the program is closed.
@@ -16,7 +16,7 @@ If imageQC cannot find user preferences in AppData or Temp you will be asked to 
 # Global settings (Config folder)
 While editing the default settings, changes will be saved to .yaml files in the Config folder. If multiple users save to the same files they will be warned (hopefully...not fully tested with multiple users yet).
 
-## DICOM tags
+### DICOM tags
 
 To make specific DICOM tags available in imageQC these need to be defined in Settings > DICOM tags. Any changes will be saved to tag_infos.yaml
 Each tag is given a name (typically the keyword as specified for the tag - see [dicom.innolitics.com](https://dicom.innolitics.com/)).
@@ -35,16 +35,14 @@ Save tag patterns to rename subfolders and files based on DICOM header data. See
 ### Tag pattens sort
 Save tag patterns with a sort flag (ascending ar descending) to be reused for sorting images based on DICOM header data.
 
-## Parameter sets / output
+### Parameter sets / output
 
-## QuickTest templates
+### QuickTest templates
 
-## Automation
+### Automation
 
 ### Import settings
 
 ### Templates DICOM
 
 ### Templates vendor files
-
-### 
