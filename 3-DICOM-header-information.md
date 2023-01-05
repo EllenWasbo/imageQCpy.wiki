@@ -1,5 +1,5 @@
 <!-- WIKIDOC PDFONLY
-<h2 class="breakbefore">###_WIKIDOC_TITLE_###</h2>
+<h1 class="breakbefore">###_WIKIDOC_TITLE_###</h1>
 WIKIDOC PDFONLY -->
 
 Some essential information from the DICOM header will always be read into memory (e.g. modality, frame number if multiframe, pixel size, image shape and more).
@@ -8,7 +8,7 @@ In Settings under DICOM tags you can edit how imageQC interpret and use the DICO
 
 Images will be **annotated** with DICOM information if the Annotate tag pattern is set for the current modality. The Annotate tag pattern can be edited in Settings > Config folder > DICOM tags > Special tag patterns > DICOM_display. Changes to the pattern will have no effect on already loaded images.
 
-To hide these annotations or change font size of the annotations edit this with ![image](https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/edit.png?raw=true) in the right upper image toolbar. This could also be set in your user preferences (Settings > Local settings).
+To hide these annotations or change font size of the annotations edit this with <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/edit.png?raw=true" width="30px" /> in the right upper image toolbar. This could also be set in your user preferences (Settings > Local settings).
 
 The file list can display each image as file path or a combination of DICOM header information. Select "file path" or "Format Pattern" from the dropdown "List files as" in the top toolbar. The DICOM header information to display will be according to Settings > Config folder > DICOM tags > Special tag patterns > File_list_display. Changes to the pattern will have no effect on already loaded images.
 
@@ -16,13 +16,13 @@ In the lower left corner DICOM header information is displayed. Which informatio
 
 Here are also a toolbar with some options:
 
-![image](https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/tags.png?raw=true)
+<img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/tags.png?raw=true" width="30px" />
 View the full DICOM header. (Currently not possible to search in text, but Ctrl+A to select all and copy to your favorite text editor).
 
-![image](https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/copy2clipboard.png?raw=true)
+<img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/copy2clipboard.png?raw=true" width="30px" />
 Copy user specified DICOM header info pr image to table in clipboard (can be pasted to Excel). Use saved lists of DICOM header informations and formats (Settings > Config folder - DICOM tags > Tag patterns - format) or create and/or save new patterns.
 
-![image](https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/fileCSV.png?raw=true)
+<img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/fileCSV.png?raw=true" width="30px" />
 Same as above, but save to .csv file.
 
 

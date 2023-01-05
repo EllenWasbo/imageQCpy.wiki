@@ -1,5 +1,5 @@
 <!-- WIKIDOC PDFONLY
-<h2 class="breakbefore">###_WIKIDOC_TITLE_###</h2>
+<h1 class="breakbefore">###_WIKIDOC_TITLE_###</h1>
 WIKIDOC PDFONLY -->
 
 NB - in alpha version - keep backups of the files if you have put effort into it. I've seen issues saving empty files on changes, but have not succeeded reproduce the error to find a fix for it. 
@@ -13,7 +13,7 @@ Current annotation settings (font size, linewidth) will also be saved when the p
 The settings is saved as user_perferences.yaml (can be read in any text editor) in C:\Users\username\AppData\Roaming\imageQC (or similar path - might differ from system to system) or at startup you can choose to save it to C:\temp\imageQC (if sharing computer with others and/or the username folder is deleted on log off).
 If imageQC cannot find user preferences in AppData or Temp you will be asked to generate a new user preferences file and link to the config folder.
 
-# Global settings (Config folder)
+## Global settings (Config folder)
 While editing the default settings, changes will be saved to .yaml files in the Config folder. If multiple users save to the same files they will be warned (hopefully...not fully tested with multiple users yet).
 
 ### DICOM tags
@@ -36,13 +36,28 @@ Save tag patterns to rename subfolders and files based on DICOM header data. See
 Save tag patterns with a sort flag (ascending ar descending) to be reused for sorting images based on DICOM header data.
 
 ### Parameter sets / output
+Parameters for tests (e.g. ROI sizes, ROI postions, selected methods specific to each test) can be saved in parameter sets. 
+Output settings are also saved together with these parameters. The output settings define general settings for copy tables in GUI to clipboard 
+(e.g. decimal mark, include headers, transpose table). The output settings can alse specify how to output when [QuickTest]() option is used.
 
 ### QuickTest templates
+The QuickTest template define which tests to perform on a set of images - used for tests repeated periodically. All results are summed into one row
+or one column to facilitate plotting of trends.
 
 ### Automation
+Constancy testing generate frequent data in a repetitive manner. imageQC provide solutions to automate the analysis of these images/results. imageQC expect
+incoming images gathered in a specific folder.
 
-### Import settings
+**Import settings**
+Specify the folder where incoming DICOM-files are gathered. Define how to rename the incoming DICOM files based on DICOM header. 
+Optionally define DICOM parameters that will trigger deleting incoming files (e.g. SR files, Patient Protocol files).
+Define log options (append or overwrite).
+Define filter on old images (our autoforward function from PACS tend to send also old images from time to time).
 
-### Templates DICOM
+**Templates DICOM**
+Define settings for how to recognize images for a specific test (e.g. station name or more if different test regimes at the same
+equipment) and where to put those files during import of incoming DICOM files.
+Define parameterset and QuickTest template to define how to analyse the images, where and how to output the results.
 
-### Templates vendor files
+**Templates vendor files**
+These templates are meant for vendor-report inputs. Define where to find the reports, type of report and output path.
