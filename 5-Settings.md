@@ -21,16 +21,16 @@ Each tag is given a name (typically the keyword as specified for the tag - see [
 If there are multiple definitions for the same tag name, imageQC will try the different definitions until a value is found. imageQC uses [pydicom](https://pydicom.github.io/) which need information on both the tag number and the sequence if the tag is within a sequence.
 Some of the rows in DICOM tags are protected because imageQC rely on these to exist. If you edit the .yaml file in a text editor - be careful to remove tags with protected=True.
 
-# Special tag patterns
+### Special tag patterns
 Define which DICOM tags to display in file list (if list files as Format pattern), as annotations on images and in the list of DICOM header information at the bottom left panel.
 
-# Tag patterns format
+### Tag patterns format
 Save tag patterns optionally with formatting information to be reused for renaming files or exptracting tables of DICOM header data.
 
-# Rename patterns
+### Rename patterns
 Save tag patterns to rename subfolders and files based on DICOM header data. See also the subprogram [Rename DICOM]()
 
-# Tag pattens sort
+### Tag pattens sort
 Save tag patterns with a sort flag (ascending ar descending) to be reused for sorting images based on DICOM header data.
 
 ## Parameter sets / output
@@ -39,10 +39,10 @@ Save tag patterns with a sort flag (ascending ar descending) to be reused for so
 
 ## Automation
 
-# Import settings
+### Import settings
 
-# Templates DICOM
+### Templates DICOM
 
-# Templates vendor files
+### Templates vendor files
 
 ### 
