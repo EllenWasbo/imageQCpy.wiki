@@ -1,5 +1,5 @@
 <!-- WIKIDOC CONFIG
---filename ../imageQCpy/documentation/imageQCpy_manual.pdf
+--filename imageQCpy_user_manual.pdf
 --page-size A4
 --margin-top 2cm
 --margin-left 2cm
