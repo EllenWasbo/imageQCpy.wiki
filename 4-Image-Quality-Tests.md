@@ -35,7 +35,7 @@ CatPhan module CTP591 and the GE CT phantom have beaded ramps to measure slice t
 
 <img src="https://user-images.githubusercontent.com/16964680/43760321-fbca6164-9a21-11e8-9be6-e647474022b9.png" width="200">
 
-_*MTF**_<br>
+_**MTF**_<br>
 MTF can be calculated from
 * Bead - based on [J Appl Clin Med Phys, Vol 14. No4, 2013, pp216..](https://aapm.onlinelibrary.wiley.com/doi/full/10.1120/jacmp.v14i4.3905)
 * [Wire](https://github.com/EllenWasbo/ImageQC/wiki/MTF-from-wire-or-capillary-tube)
