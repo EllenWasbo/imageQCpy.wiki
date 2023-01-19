@@ -1,4 +1,6 @@
-
+<!-- WIKIDOC PDFONLY
+<h1 class="breakbefore">###_WIKIDOC_TITLE_###</h1>
+WIKIDOC PDFONLY -->
 
 Some vendors offer specified QC tests where some report file are generated. These reports contain information that could be extracted to follow trends. These are the current vendor specific files that imageQC can read:
 
