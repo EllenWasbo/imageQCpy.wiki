@@ -9,9 +9,9 @@ You can also right-click the file list for other marking options.
 
 ## Tests for all modalities
 
-**DCM**: Extract information from the DICOM header. Which DICOM-tags to be extracted can be defined by a tag list.
+_**DCM**_: Extract information from the DICOM header. Which DICOM-tags to be extracted can be defined by a tag list. If you miss a DICOM tag in the list of available tags, you can add tags in Settings > Config folder > DICOM tags.
 
-**ROI**: Define a rectangular or circular ROI to calculated average and standard deviation.
+_**ROI**_: Define a rectangular or circular ROI to calculate average and standard deviation.
 
 ## CT tests
 **Homogeneity**: Mean value and standard deviation is calculated for one central and four periferal circular ROIs. The ROI radius and position can be edited.
