@@ -4,7 +4,7 @@ WIKIDOC PDFONLY -->
 
 Some essential information from the DICOM header will always be read into memory (e.g. modality, frame number if multiframe, pixel size, image shape and more).
 
-In Settings <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/gears.png?raw=true" width="30px" /> under DICOM tags you can edit how imageQC interpret and use the DICOM tags. Read more about this in [Settings](#link)(link not ready).
+In Settings <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/gears.png?raw=true" width="30px" /> under DICOM tags you can edit how imageQC interpret and use the DICOM tags. Read more about this in [Settings](https://github.com/EllenWasbo/imageQCpy/wiki/5-Settings).
 
 Images will be **annotated** with DICOM information if the Annotate tag pattern is set for the current modality. The Annotate tag pattern can be edited in Settings > Config folder > DICOM tags > Special tag patterns > DICOM_display. Changes to the pattern will have no effect on already loaded images.
 
