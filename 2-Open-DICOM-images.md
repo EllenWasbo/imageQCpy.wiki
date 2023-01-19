@@ -10,4 +10,4 @@ Use the checkbox "Append" (top toolbar) to set whether the new files should be a
 
 * <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/openMulti.png?raw=true" width="30px" /> Advanced selection of files from a folder that might have multiple subfolders containing DICOM images. Read more about this option (link not ready).
 
-* <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/openAuto.png?raw=true" width="30" /> Open files using automation-templates for effectively analysing images on a routine basis (constancy controls). Read more about this (link not ready).
+* <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/play.png?raw=true" width="30" /> Open files using automation-templates for effectively analysing images on a routine basis (constancy controls). Read more about this (link not ready).
