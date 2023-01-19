@@ -10,6 +10,7 @@ Some vendors offer specified QC tests where some report file are generated. Thes
 Coming soonish:
 * Siemens PET-MR Daily QC (xml)
 * GE Xray QAP test (txt)
+* Reading and analysing energy spectrum curves exported from Siemens gamma camera to get energy resolution (not quite a vendor QC file, but this was regarded the best spot for this analysis).
 
 Planned for:
 * GE mammography (txt)
