@@ -2,7 +2,7 @@
 <h1 class="breakbefore">###_WIKIDOC_TITLE_###</h1>
 WIKIDOC PDFONLY -->
 
-You can open DICOM images by drag and drop files onto the file list.
+You can open DICOM images by drag and drop files onto the file list. (Currently not working on all computers....)
 
 Use the checkbox "Append" (top toolbar) to set whether the new files should be appended to the list of already opened images or replace them.
 
