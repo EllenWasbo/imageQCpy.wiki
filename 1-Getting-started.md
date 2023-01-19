@@ -2,17 +2,26 @@
 <h1 class="breakbefore">###_WIKIDOC_TITLE_###</h1>
 WIKIDOC PDFONLY -->
 
+* [Download and run as exe (not yet)][#exe-file]
+* [Download and run as python code][#install-the-python-package]
+ * [Run the python code in dedicated virtual environment](#run-the-python-code-in-dedicated-virtual-environment)
+ * [Run the python code without dedicated virtual environment](#run-the-python-code-without-dedicated-virtual-environment)
+ * [Run python code with Spyder](#run-python-code-with-spyder)
+
 ## Exe file
 
 An exe version is coming...
 
 ## Install the python package
+From [Code](https://github.com/EllenWasbo/imageQCpy) press the Code button and find the link to download the zip in the dropdown menu (or clone the repository if you are familiar with that). 
+
 NB - I have experienced a very slow startup of imageQC from Spyder on my hospital computer if the files are started from a network disk. Try copying the imageQCpy-main folder locally and run the program from there.
 To reduce the size of the folder you could delete the imageQCpy-main/tests folder with test images (which is ~50MB of the total of ~55MB).
 
 ### Run the python code in dedicated virtual environment
+NB - I am for some reason not allowed to do this on my hospital computer after the latest upgrade of Anaconda, though it will be the more secure way to do this. Before that I had other issues (setuptools complaining). If you are not allowed to create a virtual environment or have other issues - try the [other options below](#run-the-python-code-without-dedicated-virtual-environment).
 
-Clone the repository from GitHub or download the zip. Then create a virtual environment. If using Anaconda start the cmd.exe Prompt:
+If using Anaconda start the cmd.exe Prompt:
 
 ```bash
 conda create --name viQC python=3.9.7
@@ -34,11 +43,6 @@ python -m imageQC.imageQC [-i/-import [-ndays=n] [-a/-auto | -v/-vendor | -d/-di
 ```
 
 ### Run the python code without dedicated virtual environment
-
-Even though virtual environment should be the preferred way to run imageQC, some might have trouble running the code this way. I have issues on my
-hospital computer - first I ran into trouble with setuptools using ```bash pip install -e .``` as above. I tried upgrading to latest Python version 
-and then I was no longer allowed to create virtual environment.
-
 If you run other Python programs than imageQC, please make sure that the required python packages (requirements.txt) are not in conflict with your other
 Python programs. You could try deleting those lines from requirements.txt. (This is the reason why virtual environment is preferred).
 
