@@ -4,9 +4,9 @@ WIKIDOC PDFONLY -->
 
 * [Download and run as exe (not yet)](#exe-file)
 * [Download and run as python code](#install-the-python-package)
-> * [Run the python code in dedicated virtual environment](#run-the-python-code-in-dedicated-virtual-environment)
-> * [Run the python code without dedicated virtual environment](#run-the-python-code-without-dedicated-virtual-environment)
-> * [Run python code with Spyder](#run-python-code-with-spyder)
+  * [Run the python code in dedicated virtual environment](#run-the-python-code-in-dedicated-virtual-environment)
+* [Run the python code without dedicated virtual environment](#run-the-python-code-without-dedicated-virtual-environment)
+* [Run python code with Spyder](#run-python-code-with-spyder)
 
 ## Exe file
 
