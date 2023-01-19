@@ -2,6 +2,11 @@
 <h1 class="breakbefore">###_WIKIDOC_TITLE_###</h1>
 WIKIDOC PDFONLY -->
 
+## Mark images for testing
+All open images will be tested when you run a test unless you have marked specific images to test.
+To mark images you can doubleclick the image in the file list and the file list will display 'x' in the Tests column or the testcode (three letters) if in QuickTest mode. (In QuickTest mode no image will be tested unless they have been marked for testing).
+You can also right-click the file list for other marking options.
+
 ## Tests for all modalities
 
 **DCM**: Extract information from the DICOM header. Which DICOM-tags to be extracted can be defined by a tag list.
