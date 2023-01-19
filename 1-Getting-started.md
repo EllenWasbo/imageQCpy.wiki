@@ -18,7 +18,7 @@ From [Code](https://github.com/EllenWasbo/imageQCpy) press the Code button and f
 NB - I have experienced a very slow startup of imageQC from Spyder on my hospital computer if the files are started from a network disk. Try copying the imageQCpy-main folder locally and run the program from there.
 To reduce the size of the folder you could delete the imageQCpy-main/tests folder with test images (which is ~50MB of the total of ~55MB).
 
-### Run the python code in dedicated virtual environment
+## Run the python code in dedicated virtual environment
 NB - I am for some reason not allowed to do this on my hospital computer after the latest upgrade of Anaconda, though it will be the more secure way to do this. Before that I had other issues (setuptools complaining). If you are not allowed to create a virtual environment or have other issues - try the [other options below](#run-the-python-code-without-dedicated-virtual-environment).
 
 If using Anaconda start the cmd.exe Prompt:
@@ -42,7 +42,7 @@ If automation templates are created (using the GUI version) import and/or automa
 python -m imageQC.imageQC [-i/-import [-ndays=n] [-a/-auto | -v/-vendor | -d/-dicom] [<modality>] [<modality>/<template_label>]
 ```
 
-### Run the python code without dedicated virtual environment
+## Run the python code without dedicated virtual environment
 If you run other Python programs than imageQC, please make sure that the required python packages (requirements.txt) are not in conflict with your other
 Python programs. You could try deleting those lines from requirements.txt. (This is the reason why virtual environment is preferred).
 
@@ -79,6 +79,6 @@ pip uninstall PyQt5
 Verify that you remove it from your user folder and accept with Y for yes. Then you can try running imageQC again.
 
 
-### Run python code with Spyder
+## Run python code with Spyder
 
 Do the same as above except for tha last bit on how to run imageQC. Open ...src\imageQC\imageQC.py in Spyder and run the file.
