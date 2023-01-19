@@ -2,7 +2,7 @@
 <h1 class="breakbefore">###_WIKIDOC_TITLE_###</h1>
 WIKIDOC PDFONLY -->
 
-NB - in alpha version - keep backups of the files if you have put effort into it. I've seen issues saving empty files on changes, but have not succeeded reproduce the error to find a fix for it. 
+NB - in alpha version - keep backups of the files if you have put effort into it. I've seen issues saving empty files on changes, but have not succeeded reproducing the error to find a fix for it. 
 
 In the Settings dialog window local settings (specific to user) and global settings available to multiple users can be viewed and edited.
 
