@@ -9,10 +9,10 @@ You can also right-click the file list for other marking options.
 
 ## Tests for all modalities
 
-_**DCM**_
+_**DCM**_<br>
 Extract information from the DICOM header. Which DICOM-tags to be extracted can be defined by a tag list. If you miss a DICOM tag in the list of available tags, you can add tags in Settings > Config folder > DICOM tags.
 
-_**ROI**_
+_**ROI**_<br>
 Define a rectangular or circular ROI to calculate average and standard deviation.
 
 ## CT tests
