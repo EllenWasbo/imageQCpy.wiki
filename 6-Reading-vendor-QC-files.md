@@ -2,7 +2,10 @@
 <h1 class="breakbefore">###_WIKIDOC_TITLE_###</h1>
 WIKIDOC PDFONLY -->
 
-Some vendors offer specified QC tests where some report file are generated. These reports contain information that could be extracted to follow trends. These are the current vendor specific files that imageQC can read:
+Some vendors offer specified QC tests where some report file are generated. These reports contain information that could be extracted to follow trends. 
+Select "Read vendor file" next to the modality selector (top right corner of main window) and/or create automation templates to extract and append results to txt files that could be used to visualize trends (that visualization is not included in imageQC yet, use Excel or Power BI or.. whatever you like).
+
+These are the current vendor specific files that imageQC can read:
 
 * Siemens CT Constancy and Daily QC reports (pdf)
 * Siemens PET-CT Daily QC (pdf)
