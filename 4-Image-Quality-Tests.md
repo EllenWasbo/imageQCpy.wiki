@@ -74,6 +74,11 @@ _**Noise**_<br>
 A rectangle covering user specified % of the image to calculated mean and standard deviation (noise).
 
 _**MTF**_<br>
+MTF is calculated from slanted edge. Note that the position of the MTF-ROI may have an extra offset or you may apply auto dect edges (rectangular object expected).
+
+To minimize effect of noise the LSF can be fitted to a gaussian or exponential. The discrete MTF is still visualized to evaluate how well the fitting works. Also the tails of the LSF can be cut to reduce noise outside the edge in addition to set a narrow ROI width (slanted edge may restrict the narrowing of the ROI).
+
+Using smoothed curves for the sorted pixel values (edge spread function ESF) and extracting from this the smoothed line spread function (LSF) will degrade the true LSF. But the smoothing is performed with at known filter and are corrected for in the final modulation transfer function (MTF).
 
 _**NPS**_<br>
 
