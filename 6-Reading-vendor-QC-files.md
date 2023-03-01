@@ -9,9 +9,9 @@ These are the current vendor specific files that imageQC can read:
 
 * Siemens CT Constancy and Daily QC reports (pdf)
 * Siemens PET-CT Daily QC (pdf)
+* Reading and analysing energy spectrum curves exported from Siemens gamma camera to get energy resolution (not quite a vendor QC file, but this was regarded the best spot for this analysis).
 
 Not fully tested yet / coming soonish:
-* Reading and analysing energy spectrum curves exported from Siemens gamma camera to get energy resolution (not quite a vendor QC file, but this was regarded the best spot for this analysis).
 * Siemens PET-MR Daily QC (xml)
 * GE Xray QAP test (txt)
 
