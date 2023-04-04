@@ -2,7 +2,7 @@
 <h1 class="breakbefore">###_WIKIDOC_TITLE_###</h1>
 WIKIDOC PDFONLY -->
 
-* [Download and run as exe (not yet)](#exe-file)
+* [Download and run as exe](#exe-file)
 * [Download and run as python code](#install-the-python-package)
   * [Run the python code in dedicated virtual environment](#run-the-python-code-in-dedicated-virtual-environment)
   * [Run the python code without dedicated virtual environment](#run-the-python-code-without-dedicated-virtual-environment)
@@ -15,7 +15,7 @@ Download [v3.0.11alpha](https://dl.orangedox.com/fHY4XJ1wltZCVtoBmb), unzip and 
 ## Install the python package
 From [Code](https://github.com/EllenWasbo/imageQCpy) press the Code button and find the link to download the zip in the dropdown menu (or clone the repository if you are familiar with that). 
 
-NB - I have experienced a very slow startup of imageQC from Spyder on my hospital computer if the files are started from a network disk. Try copying the imageQCpy-main folder locally and run the program from there.
+NB - I have experienced a very slow startup of imageQC from Spyder on my hospital computer if the files are started from a network disk (several minutes if from home office). Try copying the imageQCpy-main folder locally and run the program from there.
 To reduce the size of the folder you could delete the imageQCpy-main/tests folder with test images (which is ~50MB of the total of ~55MB).
 
 ## Run the python code in dedicated virtual environment
