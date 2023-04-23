@@ -15,7 +15,7 @@ WIKIDOC CONFIG -->
 <html>
 <head>
 <STYLE type='text/css'>
-	html { font-family: Verdana, Geneva, sans-serif; font-size: 13px; }
+	html { font-family: Verdana, Geneva, sans-serif; font-size: 20px; }
 	.covertitle { padding-top: 40%; text-align: right; font-size: 40px; }
 	.generated { font-size: 12px; }
 
