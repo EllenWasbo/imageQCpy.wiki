@@ -1,13 +1,33 @@
 <!-- WIKIDOC PDFONLY
 <h1 class="breakbefore">###_WIKIDOC_TITLE_###</h1>
 WIKIDOC PDFONLY -->
+_[code in scripts/calculate_qc.py]_
 
-## Mark images for testing
-All open images will be tested when you run a test unless you have marked specific images to test.
-To mark images you can doubleclick the image in the file list and the file list will display 'x' in the Tests column or the testcode (three letters) if in QuickTest mode. (In QuickTest mode no image will be tested unless they have been marked for testing).
-You can also right-click the file list for other marking options.
+* [Test without QuickTest option selected](#test-without-quicktest-option-selected)
+* [Using QuickTest](#using-quicktest)
+* [General tests (available for all modalities)](#general-tests)
+* [CT tests](#ct-tests)
+* [Xray tests](#xray-tests)
+* [NM planar tests](#nm-tests)
+* [SPECT tests](#spect-tests)
+* [PET tests](#pet-tests)
+* [MR tests](#mr-tests)
 
-## Tests for all modalities
+## Test without QuickTest option selected
+When the QuickTest option is deselected (default) you can mark images by doubleclick the image in the file list and the file list will display 'x' in the Tests column. To run the active test press the button at the bottom of the display of test parameters, typically with the text 'Calculate...' or 'Collect ...'. Then all images (unless you have marked specific images to test) will be tested using the active test. 
+
+## Using QuickTest
+The QuickTest option is created to test and output results from several tests at once and being able to save the pattern of which tests to perform on which image (assuming same order of the images when reused). The QuickTest settings are used in the automation templates, but can also be used alone in the main windown.
+
+When the QuickTest option is selected the file list will display the testcode(s) (three letters) for all tests to run on each image. When the images are marked as you like all actual tests can be run by the play button in the QuickTest toolbar. In QuickTest mode no image will be tested unless they have been marked for testing.
+You can also right-click the file list for other marking options (selecting multiple tests for multiple images at once).
+
+How QuickTest is used in Stavanger:
+
+We use the automation templates with links to QuickTest templates for constancy testing, but we use the QuickTest templates directly, not via automation templates for annual tests where we accept and prefer a bit more manual selection of files. For the annual tests we have a standardized setup in Excel to paste all results from the QuickTest output into one column to automatically generate the refreshed report (in Excel). 
+
+
+## General tests
 
 _**DCM**_<br>
 Extract information from the DICOM header. Which DICOM-tags to be extracted can be defined by a tag list. If you miss a DICOM tag in the list of available tags, you can add tags in Settings > Config folder > DICOM tags.
@@ -120,3 +140,9 @@ MTF can be calulated from
 
 _**Geometric mean**_<br>
 With this test you can view or save the geometric mean of AP + PA images. NB - this is only tested with images from our Siemens Intevo system with our protocol. Please verify and/or report an [issue](https://github.com/EllenWasbo/imageQCpy/issues).
+
+## SPECT tests
+
+## PET tests
+
+## MR tests
