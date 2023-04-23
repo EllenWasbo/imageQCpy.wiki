@@ -1,6 +1,7 @@
 <!-- WIKIDOC PDFONLY
 <h1 class="breakbefore">###_WIKIDOC_TITLE_###</h1>
 WIKIDOC PDFONLY -->
+(code in ui/open_multi.py)
 
 * <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/open.png?raw=true" height="30px" /> The standard option to select file(s) from one folder. By default it will filter files with the extension .dcm, but change to 'All files' to be able to select other extensions used for DICOM files.
 
@@ -11,3 +12,8 @@ WIKIDOC PDFONLY -->
 You can also open DICOM images by drag and drop files onto the file list. (Might not work if you run using Spyder and not as administrator....)
 
 Use the checkbox "Append" (top toolbar) to set whether the new files should be appended to the list of already opened images or replace them.
+
+## Advanced selection of files based on DICOM header
+With this option a dialog will open where you may select a folder that contain DICOM images. All images will then be sorted into series by the DICOM header tags Series Number and Series Description (as defined in Settings - DICOM tags). The series will be listed in the series list and the images for the selected serie will be listed in the image list. The images will be displayed in list by DICOM header information as defined per modality in Settings - DICOM tags - Special tag patterns - File_list_display (same as used in File list in main window if "Format pattern" is selected in the "List files as" dropdown menu).
+
+Now select one or more series and add images to the "images to open" list by using one of the selection patterns and press "Add images to list using pattern >>". You can also selecting the images manually and push with the >> button. The pattern with zpos can be used for tomographic images with z-position defined in the DICOM header.
