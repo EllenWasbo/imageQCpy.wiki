@@ -1,6 +1,7 @@
 <!-- WIKIDOC PDFONLY
 <h1 class="breakbefore">###_WIKIDOC_TITLE_###</h1>
 WIKIDOC PDFONLY -->
+_[code in scripts/read_vendor_QC_reports.py / gui in main window ui/ui_main_test_tabs_vendor.py]_
 
 Some vendors offer specified QC tests where some report file are generated. These reports contain information that could be extracted to follow trends. 
 Select "Read vendor file" next to the modality selector (top right corner of main window) and/or create automation templates to extract and append results to txt files that could be used to visualize trends (that visualization is not included in imageQC yet, use Excel or Power BI or.. whatever you like).
