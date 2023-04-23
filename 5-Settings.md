@@ -33,7 +33,7 @@ Define which DICOM tags to display in specific views. All tag patterns are defin
 Save tag patterns optionally with formatting information to be reused for renaming files or extracting tables of DICOM header data.
 
 ### Rename patterns
-Save tag patterns to rename subfolders and files based on DICOM header data. See also the subprogram [Rename DICOM]()
+Save tag patterns to rename subfolders and files based on DICOM header data. See also the subprogram [Rename DICOM](https://github.com/EllenWasbo/imageQCpy/wiki/7-Rename-DICOM-files)
 
 ### Tag pattens sort
 Save tag patterns with a sort flag (ascending ar descending) to be reused for sorting images based on DICOM header data.
