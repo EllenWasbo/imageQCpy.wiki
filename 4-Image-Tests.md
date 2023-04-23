@@ -45,11 +45,11 @@ Mean value and standard deviation is calculated for one central, circular ROI. T
 _**Slice thickness**_<br>
 <table>
 <tr>
-<td>_Axial slice thickness_<br>
+<td><b>Axial slice thickness</b><br>
 CTP401/CTP404 and CTP682 have 23deg wire ramps to measure slice thickness for axial sequences. CTP682 (CatPhan 700) have only two horisontal ramps. Ignore the vertical results for this module.</td>
 <td></td>
 </tr>
-<td>_Helical slice thickness_<br>
+<td><b>Helical slice thickness</b><br>
 CatPhan module CTP591 and the GE CT phantom have beaded ramps to measure slice thickness for helical series. For the CatPhan module the distance to these beaded ramps are for now hard coded. I'm not sure if this will work for CTP682 (CatPhan 700) or others. For the GE phantom the beads are not beads but drilled holes so a lower density is expected. The distance can be user defined.</td>
 <td><img src="https://user-images.githubusercontent.com/16964680/43760321-fbca6164-9a21-11e8-9be6-e647474022b9.png" width="200">
 </td>
