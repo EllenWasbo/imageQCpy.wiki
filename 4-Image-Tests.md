@@ -43,17 +43,18 @@ _**Noise**_<br>
 Mean value and standard deviation is calculated for one central, circular ROI. The radius can be edited.
 
 _**Slice thickness**_<br>
-_Axial slice thickness_<br>
-CTP401/CTP404 and CTP682 have 23deg wire ramps to measure slice thickness for axial sequences. CTP682 (CatPhan 700) have only two horisontal ramps. Ignore the vertical results for this module.
-
-<img src="https://cloud.githubusercontent.com/assets/16964680/18046984/bd070060-6dda-11e6-8253-90989e5012fe.png" width="200">
-
-_Helical slice thickness_<br>
-CatPhan module CTP591 and the GE CT phantom have beaded ramps to measure slice thickness for helical series. For the CatPhan module the distance to these beaded ramps are for now hard coded. I'm not sure if this will work for CTP682 (CatPhan 700) or others. For the GE phantom the beads are not beads but drilled holes so a lower density is expected. The distance can be user defined.
-
-<img src="https://cloud.githubusercontent.com/assets/16964680/18046980/bd02eb7e-6dda-11e6-8b7a-31266aa496de.png" width="200">
-
-<img src="https://user-images.githubusercontent.com/16964680/43760321-fbca6164-9a21-11e8-9be6-e647474022b9.png" width="200">
+<table>
+<tr>
+<td>_Axial slice thickness_<br>
+CTP401/CTP404 and CTP682 have 23deg wire ramps to measure slice thickness for axial sequences. CTP682 (CatPhan 700) have only two horisontal ramps. Ignore the vertical results for this module.</td>
+<td></td>
+</tr>
+<td>_Helical slice thickness_<br>
+CatPhan module CTP591 and the GE CT phantom have beaded ramps to measure slice thickness for helical series. For the CatPhan module the distance to these beaded ramps are for now hard coded. I'm not sure if this will work for CTP682 (CatPhan 700) or others. For the GE phantom the beads are not beads but drilled holes so a lower density is expected. The distance can be user defined.</td>
+<td><img src="https://user-images.githubusercontent.com/16964680/43760321-fbca6164-9a21-11e8-9be6-e647474022b9.png" width="200">
+</td>
+</tr>
+</table>
 
 _**MTF**_<br>
 MTF can be calculated from
