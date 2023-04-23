@@ -3,7 +3,8 @@
 WIKIDOC PDFONLY -->
 _[gui code in folder config and for settings manager gui: ui/settings.. (many files) ]_
 
-In the Settings manager local settings (specific to user) and global settings available to multiple users can be viewed and edited.
+The Settings manager can be used to view and edit [local settings](#local-settings-user-references) (specific to user) and [global settings](#global-settings-config-folder)) (available to multiple users through a shared config folder).
+![image](https://user-images.githubusercontent.com/16964680/233841927-a07bb401-ae94-4fa4-875d-60b162f938ff.png)
 
 ## Local settings (User Preferences)
 The main purpose of the local settings is to give the system information about where to find the global settings = the config folder. The config folder can be shared between many users if located on a path available to all the users.
