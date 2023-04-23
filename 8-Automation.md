@@ -5,14 +5,14 @@ _[code in scripts/automation.py, ui/open_automation.py (dialog for running autom
 
 Constancy controls have a repetitive nature. The Automation-template option is created to facilitate an effective analysis to minimize time spent on repetitive tasks.
 
-* [Set up standardized test protocols at you labs](#set-up-standardized-test-protocols-at-you-labs)
+* [Set up standardized test protocols at you labs](#set-up-test-protocols)
 * [Importing new DICOM files from image pool](#import-incoming-dicom-files)
-* [Creating automation templates for DICOM images](#creating-automation-templates-for-dicom-images)
-* [Creating automation templates for reading vendor report files](#creating-automation-templates-for-vendor-report-files)
+* [Creating automation templates for DICOM images](#automation-templates-for-dicom-images)
+* [Creating automation templates for reading vendor report files](#automation-templates-for-vendor-report-files)
 * [Running the templates](#running-the-templates)
 
-## Set up standardized test protocols at you labs
-For all our labs where we perform constancy testing we prefer a locally defined test protocol instead of a vendor specific test protocol (if not mandatory). The results from the vendor specific test protocol may be harder to auto-forward to a path and we are in general forced to collecting these files using a memory stick which is quite cumbersome if you have many labs. To our experience the locally defined test protocols in clinical mode also perform quicker and the technicians performing the tests in between patients are more familiar to the clinical mode/workflow.
+## Set up test protocols
+For all our labs where we perform constancy testing we prefer a locally defined test protocol instead of a vendor specific test protocol (if not mandatory). The results from the vendor specific test protocol (if any) may be harder to auto-forward to a path and we are in general forced to collecting these files using a memory stick which is quite cumbersome if you have many labs. To our experience the locally defined test protocols in clinical mode also perform quicker and the technicians performing the tests in between patients are more familiar to the clinical mode/workflow.
 
 How we did this in Stavanger:
 We have a physics image server (type [Conquest DICOM server](https://ingenium.home.xs4all.nl/dicom.html)). All DICOM images for our constancy tests are sent to this image server which is set up to save these images based on DICOM header information (patient name in our case) to a specific path on that server. In the dicom.ini file we define
@@ -36,7 +36,7 @@ The steps performed during the import process:
 Specific comments on settings in Stavanger:
 * SR files and Patient Protocol files with no value for the image analysis comes automatically with the auto-forward process fra Sectra PACS. So we have set up a auto delete rule deleting all files with Modality=SR and ProtocolName='Patient Protocol' (Siemens CT). Also from Siemens Auto QC we have the Collimator install images of no value. So we add a auto delete rule with ProtocolName='Collimator Install')
 
-## Creating automation templates for DICOM images
+## Automation templates for DICOM images
 
 Automation templates can be defined
 * <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/gears.png?raw=true" height="30px" /> from Settings - Automation
@@ -47,8 +47,8 @@ The Automation wizard <img src="https://github.com/EllenWasbo/imageQCpy/blob/mai
 
 ![image](https://user-images.githubusercontent.com/16964680/233825108-bd1e27be-596c-4247-a608-959f98cdaf6e.png)
 
-## Creating automation templates for vendor report files
-
+## Automation templates for vendor report files
+Automation templates for vendor specific report files can be defined from Settings - Automation - Templates vendor files.
 
 ## Running the templates
 The automation templates can be run
