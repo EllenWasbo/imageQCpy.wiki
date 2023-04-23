@@ -15,6 +15,7 @@ Constancy controls have a repetitive nature. The Automation-template option is c
 For all our labs where we perform constancy testing we prefer a locally defined test protocol instead of a vendor specific test protocol (if not mandatory). The results from the vendor specific test protocol (if any) may be harder to auto-forward to a path and we are in general forced to collecting these files using a memory stick which is quite cumbersome if you have many labs. To our experience the locally defined test protocols in clinical mode also perform quicker and the technicians performing the tests in between patients are more familiar to the clinical mode/workflow.
 
 How we did this in Stavanger:
+
 We have a physics image server (type [Conquest DICOM server](https://ingenium.home.xs4all.nl/dicom.html)). All DICOM images for our constancy tests are sent to this image server which is set up to save these images based on DICOM header information (patient name in our case) to a specific path on that server. In the dicom.ini file we define
 `ImportConverter0  = ifequal "%V0010,0010[0,11]","KONSTANSTEST"; {mkdir C:\conquestdicomserver\data\Konstanskontroller\%i\; save to C:\conquestdicomserver\data\Konstanskontroller\%i\%o.dcm;destroy;}`
 We have also set up a batch script to auto-move from C: on this server to a network disk with our folder serving as our image pool of unsorted incoming images. The batch script (using [robocopy](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/robocopy)) is set to autorun using Windows Task Scheduler. 
