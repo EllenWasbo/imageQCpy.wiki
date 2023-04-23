@@ -22,10 +22,9 @@ WIKIDOC CONFIG -->
 	table { border-collapse: collapse;  margin: 1em auto 1em auto; width: 90%;}	
 	table { border: 1px solid #ccc; }
 
-	tr td:first-child { border-right: 1px solid #ccc; width: 2.5cm !important;  }
+	tr td:first-child { border-right: 1px solid #ccc; }
 	tr.topborder td { border-top: 1px solid #ccc; }
-	table tr:first-child { background-color: #ddd; }
-	table td { font-family: Verdana,Geneva,sans-serif; font-size: 8pt; vertical-align: top; padding: 5px; }
+	table td { font-family: Verdana,Geneva,sans-serif; font-size: 15pt; vertical-align: top; padding: 5px; }
 
 	h1 { page-break-before: always; font-size: 26.6px; }
 	h2 { margin-top: 3ex; font-size: 20px; }
@@ -34,8 +33,6 @@ WIKIDOC CONFIG -->
 	table.datafifo td, table.combinedtime td { border:1px solid grey; text-align: center;}
 	table.datafifo td:first-child { text-align: left; }
 	table.datafifo tr:first-child td { font-weight: bold; }
-
-	table.combinedtime td { text-align: center;  width: auto !important; }
 
 	.green {background-color: #73e600;}
 	.yellow {background-color: yellow;}
