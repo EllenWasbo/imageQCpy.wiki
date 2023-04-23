@@ -4,7 +4,9 @@ WIKIDOC PDFONLY -->
 
 Constancy controls have a repetitive nature. The Automation-template option is created to facilitate an effective analysis to minimize time spent on repetitive tasks.
 
-Automation templates can be defined in Settings <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/gears.png?raw=true" height="30px" /> - Automation and you may also use the Automation wizard <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/playGears.png?raw=true" height="30px" />.
+Automation templates can be defined
+* from Settings <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/gears.png?raw=true" height="30px" /> - Automation
+* or using [the Automation wizard](#the-automation-wizard) <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/playGears.png?raw=true" height="30px" />.
 
 When automation templates are defined they will appear in the list of templates when using the "Run automation templates" option <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/play.png?raw=true" height="30px" />. (The run from codeline without GUI is not yet fully implemented/tested.)
 
