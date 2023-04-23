@@ -17,7 +17,9 @@ For all our labs where we perform constancy testing we prefer a locally defined 
 How we did this in Stavanger:
 
 We have a physics image server (type [Conquest DICOM server](https://ingenium.home.xs4all.nl/dicom.html)). All DICOM images for our constancy tests are sent to this image server which is set up to save these images based on DICOM header information (patient name in our case) to a specific path on that server. In the dicom.ini file we define
+
 `ImportConverter0  = ifequal "%V0010,0010[0,11]","KONSTANSTEST"; {mkdir C:\conquestdicomserver\data\Konstanskontroller\%i\; save to C:\conquestdicomserver\data\Konstanskontroller\%i\%o.dcm;destroy;}`
+
 We have also set up a batch script to auto-move from C: on this server to a network disk with our folder serving as our image pool of unsorted incoming images. The batch script (using [robocopy](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/robocopy)) is set to autorun using Windows Task Scheduler. 
 * For those labs where the constancy testing are performed weekly/monthly we prefer to have the test-patient poping up in the work-list from RIS as a reminder for the technicians to perform the test during the day. We have one test-patient defined and a study code for constancy testing. We use the Sectra PACS system and this study code is used for auto-forwarding the images to our physics image server node.
 * For other labs without RIS-connection or where the reminder is considered not needed we set up sending of the images directly to our physics image server node.
