@@ -5,7 +5,7 @@ _[code in ui/open_multi.py]_
 
 * <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/open.png?raw=true" height="30px" /> The standard option to select file(s) from one folder. By default it will filter files with the extension .dcm, but change to 'All files' to be able to select other extensions used for DICOM files.
 
-* <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/openMulti.png?raw=true" width="30px" /> Advanced selection of files from a folder that might have multiple subfolders containing DICOM images. [Read more about this option below](#advanced-selection-of-files-based-on-DICOM-header).
+* <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/openMulti.png?raw=true" width="30px" /> Advanced selection of files from a folder that might have multiple subfolders containing DICOM images. Read more about this option below.
 
 * <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/play.png?raw=true" width="30" /> Open files using automation-templates for effectively analysing images on a routine basis (constancy controls). Read more about this (link not ready).
 
@@ -17,3 +17,5 @@ Use the checkbox "Append" (top toolbar) to set whether the new files should be a
 With this option a dialog will open where you may select a folder that contain DICOM images. All images will then be sorted into series by the DICOM header tags Series Number and Series Description (as defined in Settings - DICOM tags). The series will be listed in the series list and the images for the selected serie will be listed in the image list. The images will be displayed in list by DICOM header information as defined per modality in Settings - DICOM tags - Special tag patterns - File_list_display (same as used in File list in main window if "Format pattern" is selected in the "List files as" dropdown menu).
 
 Now select one or more series and add images to the "images to open" list by using one of the selection patterns and press "Add images to list using pattern >>". You can also selecting the images manually and push with the >> button. The pattern with zpos can be used for tomographic images with z-position defined in the DICOM header.
+
+![image](https://user-images.githubusercontent.com/16964680/233824399-85ca13c8-62d4-475e-adcc-2963b9b926da.png)
