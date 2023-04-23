@@ -27,10 +27,10 @@ Some of the rows in DICOM tags are protected because imageQC rely on these to ex
 Define which DICOM tags to display in specific views. All tag patterns are defined per modality.
 * Annotate - These defined tags (if any) will be annotated to the image in the main window. You may turn on/off the annotation and set the font size of the annotation from the image toolbar (Edit annotations).
 * DICOM_display - These tags will be shown in the list in the lower left corner of the main window when an image is displayed. The tags will be displayed in the general attribute list or the modality attribute list depending on whether it is defined as a general tag or modality specific tag in Settings - DICOM tags. The default list of tags for DICOM_display is quite large. You may minimize and sort the list to have the most important parameters at top.
-* File_list_display - When the "Format pattern" option is selected (default) in the "List files as" dropdown menu, these tags will be used to generate the display string for the files. The same pattern is used in the file list display in the advanced   
+* File_list_display - When the "Format pattern" option is selected (default) in the "List files as" dropdown menu, these tags will be used to generate the display string for the files. The same pattern is used in the file list display in the [advanced selection of files dialog](https://github.com/EllenWasbo/imageQCpy/wiki/2-Open-DICOM-images#advanced-selection-of-files-based-on-dicom-header).
 
 ### Tag patterns format
-Save tag patterns optionally with formatting information to be reused for renaming files or exptracting tables of DICOM header data.
+Save tag patterns optionally with formatting information to be reused for renaming files or extracting tables of DICOM header data.
 
 ### Rename patterns
 Save tag patterns to rename subfolders and files based on DICOM header data. See also the subprogram [Rename DICOM]()
