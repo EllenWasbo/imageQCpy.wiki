@@ -2,6 +2,7 @@
 <h1 class="breakbefore">###_WIKIDOC_TITLE_###</h1>
 WIKIDOC PDFONLY -->
 _[gui code in folder config and for settings manager gui: ui/settings.. (many files) ]_
+
 In the Settings dialog window local settings (specific to user) and global settings available to multiple users can be viewed and edited.
 
 ## Local settings (User Preferences)
