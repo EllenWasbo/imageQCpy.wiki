@@ -1,6 +1,7 @@
 <!-- WIKIDOC PDFONLY
 <h1 class="breakbefore">###_WIKIDOC_TITLE_###</h1>
 WIKIDOC PDFONLY -->
+_[code in ui/rename_dicom.py and uses RenamePatternWidget from ui/settings_dicom_tags.py]_ 
 
 When exporting DICOM files from PACS or directly from the system, the file names tend to be cryptical. ImageQC offer the option to rename files (and folders of DICOM files) based on the DICOM header information.
 The Rename DICOM module <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/rename_dicom.png?raw=true" height="30px" /> can be reached from the File menu or from the top toolbar. 
