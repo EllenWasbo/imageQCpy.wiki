@@ -24,3 +24,6 @@ The automation templates can be run
 * <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/play.png?raw=true" height="30px" /> [Run automation templates dialog](#run-automation-templates-dialog)
 * from codeline (not fully implemented/tested yet)
 ### Run automation templates dialog
+To run the automation templates from GUI you find the <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/play.png?raw=true" height="30px" /> _Run automation templates_ button from the File menu or in upper left toolbar. A dialog will open and display all your defined automation templates (see screen shot below).
+![image](https://user-images.githubusercontent.com/16964680/233825806-d14375f4-ea3d-488a-890d-eac82067fd63.png)
+
