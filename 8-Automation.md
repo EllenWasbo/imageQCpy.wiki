@@ -48,7 +48,7 @@ The Automation wizard <img src="https://github.com/EllenWasbo/imageQCpy/blob/mai
 ![image](https://user-images.githubusercontent.com/16964680/233825108-bd1e27be-596c-4247-a608-959f98cdaf6e.png)
 
 ## Automation templates for vendor report files
-Automation templates for vendor specific report files can be defined from Settings - Automation - Templates vendor files.
+Automation templates for vendor specific report files can be defined from Settings - Automation - Templates vendor files. Read more about available vendor type files [here](https://github.com/EllenWasbo/imageQCpy/wiki/6-Reading-vendor-QC-files).
 
 ## Running the templates
 The automation templates can be run
