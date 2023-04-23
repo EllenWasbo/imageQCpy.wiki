@@ -19,7 +19,7 @@ NB - I have experienced a very slow startup of imageQC from Spyder on my hospita
 To reduce the size of the folder you could delete the imageQCpy-main/tests folder with test images (which is ~50MB of the total of ~55MB).
 
 ## Run the python code in dedicated virtual environment
-NB - I am for some reason not allowed to do this on my hospital computer after the latest upgrade of Anaconda, though it will be the more secure way to do this. Before that I had other issues (setuptools complaining). If you are not allowed to create a virtual environment or have other issues - try the [other options below](#run-the-python-code-without-dedicated-virtual-environment).
+This is how I prefer running the code on my private computer, but NB - I am for some reason not allowed to do this on my hospital computer after the latest upgrade of Anaconda, though it will be the more secure way to do this. Before that I had other issues on my hospital computer (setuptools complaining). If you are not allowed to create a virtual environment or have other issues with this option - try the [other options below](#run-the-python-code-without-dedicated-virtual-environment).
 
 If using Anaconda start the cmd.exe Prompt:
 
