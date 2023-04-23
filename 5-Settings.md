@@ -1,9 +1,7 @@
 <!-- WIKIDOC PDFONLY
 <h1 class="breakbefore">###_WIKIDOC_TITLE_###</h1>
 WIKIDOC PDFONLY -->
-
-NB - in alpha version - keep backups of the files if you have put effort into it. I've seen issues saving empty files on changes, but have not succeeded reproducing the error to find a fix for it. 
-
+_[gui code in folder config and for settings manager gui: ui/settings.. (many files) ]_
 In the Settings dialog window local settings (specific to user) and global settings available to multiple users can be viewed and edited.
 
 ## Local settings (User Preferences)
