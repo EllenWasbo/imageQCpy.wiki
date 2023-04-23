@@ -1,13 +1,14 @@
 <!-- WIKIDOC PDFONLY
 <h1 class="breakbefore">###_WIKIDOC_TITLE_###</h1>
 WIKIDOC PDFONLY -->
+_[code in scripts/automation.py, ui/open_automation.py (dialog for running automation) and ui/settings_automation.py for automation settings]_
 
 Constancy controls have a repetitive nature. The Automation-template option is created to facilitate an effective analysis to minimize time spent on repetitive tasks.
 
 * [Set up standardized test protocols at you labs](#set-up-standardized-test-protocols-at-you-labs)
 * [Importing new DICOM files from image pool](#import-incoming-dicom-files)
 * [Creating automation templates for DICOM images](#creating-automation-templates-for-dicom-images)
-* Creating automation templates for reading vendor report files
+* [Creating automation templates for reading vendor report files](#creating-automation-templates-for-vendor-report-files)
 * [Running the templates](#running-the-templates)
 
 ## Set up standardized test protocols at you labs
@@ -22,12 +23,18 @@ We have also set up a batch script to auto-move from C: on this server to a netw
 * For our Siemens gamma cameras with Auto QC we have tweeked the vendor specific protocol to send the images directly to our physics image server node.
 * For our Siemens PET CT we collect the PDF reports using a memory stick from the daily tests approximately monthly and copy these files manually into the input folder of the automation template in imageQC.
 
-
 ## Import incoming DICOM files
-To fully use the automation options of imageQC you should set up a service to have all your constancy images being sent to the same folder (the pool of incoming images). Read more about how we have done this at our hospital at the end of this chapter.
+When having set up the protocols to send images to the image pool as described above, imageQC comes into play to rename and sort those incoming images into the correct input paths defined for each automation template. The path to you image pool and other general configurable settings for automatic import of DICOM images is defined in Settings - Automation - Import settings.
 
-How we did this in Stavanger:
-We have a Conquest DICOM server recieving the images from PACS and directly from 
+The steps performed during the import process:
+* All files recognized as DICOM in the image pool will be renamed according to the naming template defined in the import settings. This makes it easier to handle the files later - knowing a bit of the content, not just a long cryptic name.
+* If you have set up auto delete rules (in the import settings) the files matching these rules will be deleted (the log will tell what was deleted).
+* If the station name found in the DICOM header match an automation template and the input path for that template is set, the file will be moved to the input path of that automation template.
+ * You may also add DICOM criteria other than the station name to specify more (fx if you have different tests performed at different frequencies at the same lab you could specify the protocol name or other DICOM tags specific for the test).
+ * If you have set a rule to ignore files older than a specific number of days, files older than this will be left (renamed) in the image pool (setting needed as we tended to have images sent more than once if a new study was not created for each test date).
+
+Specific comments on settings in Stavanger:
+* SR files and Patient Protocol files with no value for the image analysis comes automatically with the auto-forward process fra Sectra PACS. So we have set up a auto delete rule deleting all files with Modality=SR and ProtocolName='Patient Protocol' (Siemens CT). Also from Siemens Auto QC we have the Collimator install images of no value. So we add a auto delete rule with ProtocolName='Collimator Install')
 
 ## Creating automation templates for DICOM images
 
@@ -36,15 +43,26 @@ Automation templates can be defined
 * <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/playGears.png?raw=true" height="30px" /> using [the Automation wizard](#the-automation-wizard)
 
 ### The automation wizard
-The Automation wizard <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/playGears.png?raw=true" height="30px" /> can be found from the File menu or in upper left toolbar. The wizard will guide you through how to create an automation template for DICOM image based tests. To edit the template later you should use <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/gears.png?raw=true" height="30px" />Settings - Automation - Templates DICOM.
+The Automation wizard <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/playGears.png?raw=true" height="30px" /> can be found from the File menu or in upper left toolbar. The wizard will guide you through the process of creating an automation template using. It is recommended to aquire a test set of images for your standardized protocol for your lab, open these images in imageQC and decide which tests to perform and which parameters to use. Then start the wizard with these settings (or start te wizard before all is ready to get the hints on what is missing). To edit the template later you should use <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/gears.png?raw=true" height="30px" />Settings - Automation - Templates DICOM.
 
 ![image](https://user-images.githubusercontent.com/16964680/233825108-bd1e27be-596c-4247-a608-959f98cdaf6e.png)
+
+## Creating automation templates for vendor report files
+
 
 ## Running the templates
 The automation templates can be run
 * <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/play.png?raw=true" height="30px" /> [Run automation templates dialog](#run-automation-templates-dialog)
 * from codeline (not fully implemented/tested yet)
 ### Run automation templates dialog
-To run the automation templates from GUI you find the <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/play.png?raw=true" height="30px" /> _Run automation templates_ button from the File menu or in upper left toolbar. A dialog will open and display all your defined automation templates (see screen shot below).
+When the templates are run the script will:
+* look for new files in the input path
+* if automation template for DICOM files:
+ * sort the files based on date and study uid
+ * sort the files for one date/study uid based on the sorting pattern for the template (if specified)
+ * run the QuickTest template on the files
+ * append the output to the output file as a row for each date/study uid (if the output path is defined)
+
+To run the automation templates from GUI you find the <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/play.png?raw=true" height="30px" /> _Run automation templates_ button from the File menu or in upper left toolbar. A dialog will open and display all your defined automation templates (see screen shot below). You may run all or selected templates and you may select a template to run the automation template in the main window for specified files. The idea is if you have results to look more closely to you may run the test for these images having all the visualization tools of the main window to troubleshoot.
 ![image](https://user-images.githubusercontent.com/16964680/233825806-d14375f4-ea3d-488a-890d-eac82067fd63.png)
 
