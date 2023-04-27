@@ -3,8 +3,8 @@
 WIKIDOC PDFONLY -->
 _[code in scripts/calculate_roi.py and scripts/calculate_qc.py, gui in ui/ui_main_test_tabs.py]_
 
-* [Test without QuickTest option selected](#test-without-quicktest-option-selected)
-* [Using QuickTest](#using-quicktest)
+* [Mark images for testing](#mark-images-for-testing)
+ * [Using QuickTest](#using-quicktest)
 * [General tests (available for all modalities)](#general-tests)
 * [CT tests](#ct-tests)
 * [Xray tests](#xray-tests)
@@ -13,10 +13,10 @@ _[code in scripts/calculate_roi.py and scripts/calculate_qc.py, gui in ui/ui_mai
 * [PET tests](#pet-tests)
 * [MR tests](#mr-tests)
 
-## Test without QuickTest option selected
+## Mark images for testing
 When the QuickTest option is deselected (default) you can mark images by doubleclick the image in the file list and the file list will display 'x' in the Tests column. To run the active test press the button at the bottom of the display of test parameters, typically with the text 'Calculate...' or 'Collect ...'. Then all images (unless you have marked specific images to test) will be tested using the active test. 
 
-## Using QuickTest
+### Using QuickTest
 The QuickTest option is created to test and output results from several tests at once and being able to save the pattern of which tests to perform on which image (assuming same order of the images when reused). The QuickTest settings are used in the automation templates, but can also be used alone in the main windown.
 
 When the QuickTest option is selected the file list will display the testcode(s) (three letters) for all tests to run on each image. When the images are marked as you like all actual tests can be run by the play button in the QuickTest toolbar. In QuickTest mode no image will be tested unless they have been marked for testing.
