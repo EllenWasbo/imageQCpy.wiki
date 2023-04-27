@@ -44,7 +44,7 @@ _**Homogeneity**_<br>
 <table><tr>
 <td>
 Mean value and standard deviation is calculated for one central and four periferal circular ROIs. The ROI radius and position can be edited.</td>
-<td><img src="https://user-images.githubusercontent.com/16964680/234792009-94c6e6be-cc13-4d2d-a2f9-3475254f371f.png" width="200" height="200"></td>
+<td><img src="https://user-images.githubusercontent.com/16964680/234792009-94c6e6be-cc13-4d2d-a2f9-3475254f371f.png" width="200"></td>
 </tr></table>
 
 _**Noise**_<br>
