@@ -134,6 +134,16 @@ See also [this link about the SNI metric.](https://www.aapm.org/MedPhys30/articl
 
 For Siemens equipment you might have point source images at short distance. ImageQC allow for a curvature correction before calculating using the same algorithm as described above for Uniformity. The plots to verify the curvature correction will only be available for the uniformity test. The estimated quantum noise is taken from the uncorrected mean value for each ROI as the variance is expected to be equal to the counts. Inputs on wether there is better ways to subtract the quantum noise for these cases are welcome.
 
+_**Spatial resolution**_<br>
+The spatial resolution can be calulated from
+* Point-source
+* One line-source
+* Two perpendicular point sources
+For all source types the centering of the ROI can be found automatically.
+
+_**Scan speed**_<br>
+Plot a vertical profile for a whole body scan with source attached to the detector. The profile can be avareged over a given width and median filtered to remove noise.
+
 _**Bar phantom**_<br>
 <table><tr>
 <td>
@@ -144,21 +154,26 @@ The software find which ROI have the widest to smallest bar widths (based on var
 <td><img src="https://user-images.githubusercontent.com/16964680/234801443-2c32d5b1-cf62-4539-88b7-69749e3b5a59.png"></td>
 </tr></table>
 
-_**Scan speed**_<br>
-Plot a vertical profile for a whole body scan with source attached to the detector. The profile can be avareged over a given width and median filtered to remove noise.
-
-_**MTF**_<br>
-MTF can be calulated from
+## SPECT tests
+_**Spatial resolution**_<br>
+The spatial resolution can be calulated from
 * Point-source
 * Line-source
-* Edge (similar to what we do for Xray-detectors)
-* [Circular edge](https://github.com/EllenWasbo/ImageQC/wiki/MTF-from-circular-edge-on-CT-images) - have used this experimentally for the petri-dish we use for the sensitivity test.
+With the point source one image only is considered. With the line source the software consider all images and exclude those with maximum value more than x % different from three highest max values found for all images. x is defined by the user (default is 10). Plot the 'Line source max z-profile' to see the images that were included.
+<img width="907" alt="image" src="https://user-images.githubusercontent.com/16964680/234808701-9ca28a6d-e85f-43a3-807a-6ebab8cc2225.png">
 
-_**Geometric mean**_<br>
-With this test you can view or save the geometric mean of AP + PA images. NB - this is only tested with images from our Siemens Intevo system with our protocol. Please verify and/or report an [issue](https://github.com/EllenWasbo/imageQCpy/issues).
-
-## SPECT tests
+_**Contrast**_<br>
+Under construction
 
 ## PET tests
+_**Homogeneity**_<br>
+Mean values are calculated for one central and four periferal circular ROIs at 12, 15, 18 and 21 o'clock. Also the difference in % from mean of means are calculated. ROI radius and positions can be edited. Please find the plot of % differences for each ROI in the Results plot tab.
+
+_**Cross Calibration**_<br>
+NOT FULLY VALIDATED YET<br>
+Use images of a water phantom filled with F18. The software will read the injected activity from the DICOM header together with the time of activity and scan start. Images will be sorted by slice position during calculation and autoselection of slizes is possible setting a percentage within FWHM of the z-profile (assuming images outside the phantom is included). The included slices are visualized in Results plot showing average Bq/ml within the ROI.
+The Results table display the found values from DICOM header and calculated values as shown below.
+
+<img alt="image" src="https://user-images.githubusercontent.com/16964680/234811758-f5aabee1-5d6e-4b15-ab7a-c7fe0154bf1c.png">
 
 ## MR tests
