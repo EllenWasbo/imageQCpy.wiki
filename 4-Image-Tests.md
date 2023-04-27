@@ -181,7 +181,7 @@ Under construction (mimicing the EARL accreditation image quality test to valida
 
 ## MR tests
 _**SNR**_<br>
-The test of Signal noise ratio (SNR) is based on NEMA MS-1 2008. (SNR = S mean * sqrt(2) / stdev difference image)
+The test of Signal noise ratio (SNR) is based on NEMA MS-1 2008. (SNR = S mean * sqrt(2) / stdev difference image)<br>
 Center and size of phantom will be found from maximum x and y profiles. Difference images is calculated from image2 - image1, image4- image3 .. If marked images, only marked images are considered and if odd number of images, the last image will be ignored. 
 
 _**PIU**_<br>
@@ -189,11 +189,11 @@ The test of Percent Integral Uniformity (PIU) is based on NEMA MS-3 2008. Center
 
 _**Ghosting**_<br>
 The test is based on ACR MR Quality Control Manual, 2015.<br>
-Percent Signal Ghosting (PSG) = 100 * |(left + right) - (top + bottom)| / 2*center<br>
+   Percent Signal Ghosting (PSG) = 100 * |(left + right) - (top + bottom)| / 2*center<br>
 The user may select 'Optimize center' to have center and size of phantom found from maximum x and y profiles.
 
 _**Geometric Distortion**_<br>
-Test based on NEMA MS-2 2008<br><br>
-Geometric distortion = 100 * ABS(measured width - true width) / true width<br><br>
+Test based on NEMA MS-2 2008
+<div>Geometric distortion = 100 * ABS(measured width - true width) / true width</div>
 This is measured at 0, 90, 45 and 135 degrees.<br>
 NB! The Slice with grid is not a good option for these measurements. (A test of geometric distortion using the grid is on the TODO list.)
