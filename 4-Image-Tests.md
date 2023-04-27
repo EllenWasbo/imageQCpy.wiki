@@ -72,14 +72,12 @@ MTF can be calculated from
 * [Wire](https://github.com/EllenWasbo/ImageQC/wiki/MTF-from-wire-or-capillary-tube)
 * [Circular edge](https://github.com/EllenWasbo/ImageQC/wiki/MTF-from-circular-edge-on-CT-images)
 
-Note that the position of the MTF-ROI may have an extra offset or the center of the ROI may be found from the maximum value ine the image (useful for finding the bead/wire automatically).
+Note that the position of the MTF-ROI may have an extra offset or the center of the ROI may be found from the maximum value in the image (useful for finding the bead/wire automatically).
 
 If you are using the bead option with sharp kernels inspect the xy-profiles to check whether the image is generated with high enough HU-values. In my experience, to get the correct MTF for sharp kernels, you will need to have an extended CT scale (possible, but not default for Siemens scanners - NB - turn of iterative reconstruction to make it available).
 
 _**CT number linearity**_<br>
 Calculate mean value in user-defined ROIs. The material, size, position and density can be set by the user. The mean values are plotted against the user-defined density. The defined positions sets a search ROI and then the center of the cylinders is fine-tuned based on the sum of all (or selected) images. This fine-tuning can optionally be avoided.
-
-<img src="https://cloud.githubusercontent.com/assets/16964680/21638714/d65c4164-d26c-11e6-8010-84e4f420fc99.png" width="200">
 
 _**HU water**_<br>
 For this test the avarage HU in a circular ROI in a water phantom can be found.
