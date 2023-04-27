@@ -31,6 +31,7 @@ We use the automation templates with links to QuickTest templates for constancy 
 
 _**DCM**_<br>
 Extract information from the DICOM header. Which DICOM-tags to be extracted can be defined by a tag list. If you miss a DICOM tag in the list of available tags, you can add tags in Settings > Config folder > DICOM tags.
+<img width="347" alt="image" src="https://user-images.githubusercontent.com/16964680/234781153-a738b3f4-35bd-4ccc-9788-1ece598b7cbc.png">
 
 _**ROI**_<br>
 Define a rectangular or circular ROI to calculate average and standard deviation.
