@@ -61,6 +61,7 @@ WIKIDOC HTMLFOOT -->
 
 <!-- WIKIDOC COVER
 <div class='covertitle'><b>imageQCpy</b> User Manual<br><span class='generated'>generated from imageQCpy github wiki: ###_WIKIDOC_GENDATE_###</span></div>
+<div><img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/iQC_icon256.png?raw=true" align=right width="256"></div>
 WIKIDOC COVER -->
 
 <!-- WIKIDOC TOCXSL
