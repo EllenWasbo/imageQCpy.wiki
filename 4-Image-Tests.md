@@ -41,7 +41,11 @@ Define a circular or rectangular ROI to calculate average and standard deviation
 
 ## CT tests
 _**Homogeneity**_<br>
-Mean value and standard deviation is calculated for one central and four periferal circular ROIs. The ROI radius and position can be edited.
+<table><tr>
+<td>
+Mean value and standard deviation is calculated for one central and four periferal circular ROIs. The ROI radius and position can be edited.</td>
+<td><img src="" width="200"></td>
+</tr></table>
 
 _**Noise**_<br>
 Mean value and standard deviation is calculated for one central, circular ROI. The radius can be edited.
