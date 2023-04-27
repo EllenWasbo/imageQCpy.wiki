@@ -88,12 +88,8 @@ This is an attempt to quantify ring artifacts by the largest difference from bac
 _**NPS**_<br>
 Noise Power Spectrum is calculated from ROIs at a given distance from center. See fx ICRU87 for more details on how this is calculated. The user can set the ROI size, number of ROIs and distance from center. The user can also add smoothing to the NPS curve (careful) and set the sampling frequncy of the curve. There is also an option to plot the average of NPS for all slices or to have the results slice by slice.
 
-<img src="https://cloud.githubusercontent.com/assets/16964680/21609611/b2184a2c-d1c3-11e6-9cc1-a24fb4444c2e.png" width="200">
-
 _**Dimensions**_<br>
 CatPhan module CTP401 or CTP404 is used to measure the distance between the air and Teflon rods. The actual distance is 50mm. Also the diagonal distance is calculated (actual distance=sqrt(2*50mm^2)=70.71mm).
-
-<img src="https://cloud.githubusercontent.com/assets/16964680/21636878/ae323f98-d264-11e6-9920-aebe280e8e88.png" width="200"> 
 
 ## Xray tests
 _**Homogeneity**_<br>
@@ -110,9 +106,13 @@ To minimize effect of noise the LSF can be fitted to a gaussian or exponential. 
 Using smoothed curves for the sorted pixel values (edge spread function ESF) and extracting from this the smoothed line spread function (LSF) will degrade the true LSF. But the smoothing is performed with at known filter and are corrected for in the final modulation transfer function (MTF).
 
 _**NPS**_<br>
+Noise Power Spectrum is calculated from ROIs distributed on a quadratic area. The size of each ROI can be set and the total number of ROIs to analyse (setting the size of the quadratic area side length by number of ROIs).
+
+_**STP**_<br>
+STP = Signal Transfer Properties. Use this test to control that pixel values are proportional to dose. Currently there are no option to linearize images (as we always manage to get linear images from the equipment we have). You might put the linearizition option on the wish-list by posting it as an [Issue](https://github.com/EllenWasbo/imageQCpy/issues).
 
 _**Variance image**_<br>
-
+Calculate a variance image to reveal artifacts in the image. Adjust the ROI size to find artifacts of different sizes and ignore outer edges of the image by including less than 100% of the image. The variance image will be found in the Result image tab. Min, max and median variance are listed in the Results table.
 
 ## NM planar tests
 **Uniformity**_<br>
@@ -126,7 +126,7 @@ Structured Noise Index (SNI) is a measure of structured noise calculated from NP
 
 SNI is calculated for two large quadratic and six smaller quadratic ROIs defined in the paper by Nelson et al. The numbering of the ROIs are shown below.
 
-<img src="https://user-images.githubusercontent.com/16964680/38246015-a198ada2-3740-11e8-9d70-d82775d46ad8.png" width="256">
+<div align="center"><img width="254" alt="image" src="https://user-images.githubusercontent.com/16964680/234800826-073a0486-2276-4555-b304-220ab8c78007.png"></div>
 
 The maximum value of all SNI values is calculated as the SNI value for the image. A 256x256 matrix with 4 MCts were used with a flatfield-source. For uniform images the SNI values in the paper was about 0.12 which are very similar to our own results. The authors suggest a threshold of 0.5 for the SNI value.
 
@@ -135,7 +135,14 @@ See also [this link about the SNI metric.](https://www.aapm.org/MedPhys30/articl
 For Siemens equipment you might have point source images at short distance. ImageQC allow for a curvature correction before calculating using the same algorithm as described above for Uniformity. The plots to verify the curvature correction will only be available for the uniformity test. The estimated quantum noise is taken from the uncorrected mean value for each ROI as the variance is expected to be equal to the counts. Inputs on wether there is better ways to subtract the quantum noise for these cases are welcome.
 
 _**Bar phantom**_<br>
-Calculating FWHM from the bar phantom. Based on Hander et al. Med Phys 24(2) 1997; 327-334
+<table><tr>
+<td>
+Calculate FWHM from the bar phantom. Based on Hander et al. Med Phys 24(2) 1997; 327-334<br>
+A phantom with four quadrants is assumed and the user give the bar width specifications in mm for the imaged phantom and the ROI size to use.
+The software find which ROI have the widest to smallest bar widths (based on variance in the ROIs) and sort the results.
+</td>
+<td><img src="https://user-images.githubusercontent.com/16964680/234801443-2c32d5b1-cf62-4539-88b7-69749e3b5a59.png"></td>
+</tr></table>
 
 _**Scan speed**_<br>
 Plot a vertical profile for a whole body scan with source attached to the detector. The profile can be avareged over a given width and median filtered to remove noise.
