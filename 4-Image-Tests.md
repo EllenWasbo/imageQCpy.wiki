@@ -36,7 +36,8 @@ If you miss a DICOM tag in the list of available tags, you can add tags in [Sett
 <div align="center"><img width="347" alt="image" src="https://user-images.githubusercontent.com/16964680/234781153-a738b3f4-35bd-4ccc-9788-1ece598b7cbc.png"></div>
 
 _**ROI**_<br>
-Define a rectangular or circular ROI to calculate average and standard deviation.
+Define a circular or rectangular ROI to calculate average and standard deviation.
+<div align="center"><img width="859" alt="image" src="https://user-images.githubusercontent.com/16964680/234789949-4f6ee610-8b00-43ab-97a9-7d3afec51d4f.png"></div>
 
 ## CT tests
 _**Homogeneity**_<br>
