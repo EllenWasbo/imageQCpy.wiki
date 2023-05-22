@@ -10,7 +10,7 @@ WIKIDOC PDFONLY -->
 
 ## Exe file
 
-Download [v3.0.11alpha](https://dl.orangedox.com/fHY4XJ1wltZCVtoBmb), unzip and run imageQC.exe.
+Download [v3.0.0 -beta1](https://dl.orangedox.com/ZXTw44puC2LjRgMSCf), unzip and run imageQC.exe.
 
 ## Install the python package
 From [Code](https://github.com/EllenWasbo/imageQCpy) press the Code button and find the link to download the zip in the dropdown menu (or clone the repository if you are familiar with that). 
