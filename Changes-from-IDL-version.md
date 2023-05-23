@@ -1,6 +1,6 @@
 Changes imageQC v2 (IDL) to imageQC v3 (Python)
 
-Improvements
+[Improvements](#improvements)
 * User interface
 * Automation
 * Configuration
