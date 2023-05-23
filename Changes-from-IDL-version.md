@@ -6,16 +6,19 @@ Changes imageQC v2 (IDL) to imageQC v3 (Python)
 * [Configuration](#configuration)
 * [Renaming DICOM files](#renaming-dicom-files)
 * [DICOM header display](#dicom-header-display)
-* DICOM test
-* ROI test
-* Calculations
-Changes that might affect your established output
-* CT - ring artifact
+* [DICOM test](#dicom-test)
+* [ROI test](#roi-test)
+* [Calculations](#calculations)
+
+[Changes that might affect your established output](#changes-that-might-affect-your-established-output)
+* [CT - ring artifact](#ct-ring-artifact)
 * NM – SNI
 * NM – scan speed / whole body uniformity
 * MR – PIU
 * QuickTest – filename
 * Reading PDF from vendor QC tests
+
+[Currently missing](#currently-missing)
 
 ## Improvements
 ### User interface
@@ -83,4 +86,7 @@ To include filename in the QuickTest output is no longer an option (as it was qu
 Reports from VG60A had Time Alignment Residual (mm) and Time Alignment Fit x/y (mm) included. These parameters no longer exist in reports from VG80B.
 ImageQC v3+ now ignores these parameters from old files and replaces these three values with number of blocks out of range, noise, efficiency and image planes out of range efficiency. All other parameters are kept in place.
 Currently missing
+The dialog to calculate task based MTF/NPS is currently missing in the python version. There are plans to include this option in the python version too, but not yet decided how (probably included as a test together with the other tests – might be less automatic, but more flexible and less hidden).
+
+## Currently missing
 The dialog to calculate task based MTF/NPS is currently missing in the python version. There are plans to include this option in the python version too, but not yet decided how (probably included as a test together with the other tests – might be less automatic, but more flexible and less hidden).
