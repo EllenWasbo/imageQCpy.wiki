@@ -25,7 +25,7 @@ WIKIDOC PDFONLY -->
 ## Improvements
 ### User interface
 Most of the user interface are kept conceptually, just modernized with the options that Python give.
-Please not the blue lines which are sliders to click and drag different panels to enlarge or hide parts of the layout. Also find the reset button for the layout to get back to the original layout (from menu Layout or from the upper toolbar). Both the image panel and the Results panel have a enlarge/resize button on the upper left toolbar.
+Please not the blue lines which are sliders to click and drag different panels to enlarge or hide parts of the layout. Also find the reset button for the layout to get back to the original layout (from menu Layout or from the upper toolbar). Both the image panel and the Results panel have a enlarge <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/layout_maximg.png?raw=true" height="30px" />/resize <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/layout_resetimg.png?raw=true" height="30px" /> button on the upper left toolbar.
 
 ### Automation
 The python version is prepped (but not fully tested yet) for running automation from codeline i.e. make possible to initiate image import and run automation-templates at a given time interval (like automation for real).
@@ -43,7 +43,7 @@ The configuration is no saved as a set of YAML files in a configuration folder t
 Parameter sets in the IDL version cover all test parameters for all modalities. The parameter sets are now split into modalities. So when importing from config.dat the modality specific parameters are split into different parameter sets. Probably you can delete some of these from some of the modalities.
 QuickTest output templates are now located within the parameter set as output settings. The QuickTest Output templates from IDL without any link to a parameterset will be ignored (regareded as not used for automation at least).
 
-Rename templates are also categorized into modalities (but if you would like to keep all under the default CT that will work too). You may move the templates to other modalities. Find the   button in the templates toolbar (Settings – Rename patterns).
+Rename templates are also categorized into modalities (but if you would like to keep all under the default CT that will work too). You may move the templates to other modalities. Find the <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/move_to.png?raw=true" height="30px" /> button in the templates toolbar (Settings – Rename patterns).
 
 ### Renaming DICOM files
 The Rename DICOM dialog is quite similar, but with a bit more flexible layout to edit the rename templates and with more DICOM tags to choose from by default. To group files into subfolders the subfolder pattern is now used for more flexibility (used to be SeriesUID only in IDL version).
@@ -87,8 +87,6 @@ To include filename in the QuickTest output is no longer an option (as it was qu
 **Siemens PET (dailyQC)**
 Reports from VG60A had Time Alignment Residual (mm) and Time Alignment Fit x/y (mm) included. These parameters no longer exist in reports from VG80B.
 ImageQC v3+ now ignores these parameters from old files and replaces these three values with number of blocks out of range, noise, efficiency and image planes out of range efficiency. All other parameters are kept in place.
-Currently missing
-The dialog to calculate task based MTF/NPS is currently missing in the python version. There are plans to include this option in the python version too, but not yet decided how (probably included as a test together with the other tests – might be less automatic, but more flexible and less hidden).
 
 ## Currently missing
 The dialog to calculate task based MTF/NPS is currently missing in the python version. There are plans to include this option in the python version too, but not yet decided how (probably included as a test together with the other tests – might be less automatic, but more flexible and less hidden).
