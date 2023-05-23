@@ -6,9 +6,11 @@ _[code in scripts/read_vendor_QC_reports.py / gui in main window ui/ui_main_test
 Some vendors offer specified QC tests where some report file are generated. These reports contain information that could be extracted to follow trends. 
 Select "Read vendor file" next to the modality selector (top right corner of main window) and/or create automation templates to extract and append results to txt files that could be used to visualize trends (that visualization is not included in imageQC yet, use Excel or Power BI or.. whatever you like).
 
+For reading PDF reports the python package pdfplumber is used to find text.
+
 These are the current vendor specific files that imageQC can read:
 
-* Siemens CT Constancy and Daily QC reports (pdf)
+* [Siemens CT Constancy and Daily QC reports (pdf)](#siemens-ct-reports)
 * Siemens PET-CT Daily QC (pdf)
 * Reading and analysing energy spectrum curves exported from Siemens gamma camera to get energy resolution (not quite a vendor QC file, but this was regarded the best spot for this analysis).
 
@@ -20,4 +22,19 @@ Planned for:
 * GE mammography (txt)
 * Philips MR ACR test (pdf)
 
+## Siemens CT reports
+These parameters are read from the reports:
+* homogeneity
+* HU in water
+* noise
+* slice thickness
+* MTF
 
+Tested on English and Norwegian files - please tell to include other languages - example files are needed. Reports from these CT models and software combinations are tested:
+* DefinitionAS/Edge/Flash with VA48A
+* Drive/Force with VB20A
+* Intevo (see details below)
+
+For Intevo, unlike the “standard” CTs, tests at different kVs and collimations are performed. In general imageQC will extract the results for 130 kV and full collimation. (Noise – two last tests, Homogeneity – test 3 and 6, MTF – 3 first tests).
+
+The older Symbia has not been included due to time to end of life for this older machine. The IDL version can reed these files.
