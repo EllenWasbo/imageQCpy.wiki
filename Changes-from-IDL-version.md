@@ -1,5 +1,3 @@
-Changes imageQC v2 (IDL) to imageQC v3 (Python)
-
 [Improvements](#improvements)
 * [User interface](#user-interface)
 * [Automation](#automation)
@@ -11,12 +9,12 @@ Changes imageQC v2 (IDL) to imageQC v3 (Python)
 * [Calculations](#calculations)
 
 [Changes that might affect your established output](#changes-that-might-affect-your-established-output)
-* [CT - ring artifact](#ct-ring-artifact)
-* NM – SNI
-* NM – scan speed / whole body uniformity
-* MR – PIU
-* QuickTest – filename
-* Reading PDF from vendor QC tests
+* [CT - ring artifact](#ct---ring-artifact)
+* [NM – SNI](#nm---sni)
+* [NM – scan speed / whole body uniformity](#NM---scan-speed)
+* [MR – PIU](#nm---piu)
+* [QuickTest – filename](#quicktest---filename)
+* [Reading PDF from vendor QC tests](#reading-pdf-from-vendor-qc-tests)
 
 [Currently missing](#currently-missing)
 
@@ -72,7 +70,7 @@ Some changes to type of filtering. Will cause some changes to the results. Pleas
 ### NM – SNI
 The SNI (Structured Noise Index) calculations turned out to be incorrect in the IDL version (discovered as more of the calculation process is visualized). Changes were made on how to estimate quantum noise for curvature corrected image (Siemens AutoQC images with point source close to detector). Still not happy with this for calibration images as known visual artifacts are not detected. I will work further on this.
 
-### NM – scan speed (=whole body uniformity)
+### NM – scan speed
 Default settings wider ROI and median filter replaced with gaussian filter.
 
 ### MR – PIU
