@@ -1,3 +1,7 @@
+<!-- WIKIDOC PDFONLY
+<h1 class="breakbefore">###_WIKIDOC_TITLE_###</h1>
+WIKIDOC PDFONLY -->
+
 [Improvements](#improvements)
 * [User interface](#user-interface)
 * [Automation](#automation)
