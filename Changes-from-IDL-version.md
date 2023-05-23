@@ -12,7 +12,7 @@
 * [CT - ring artifact](#ct---ring-artifact)
 * [NM – SNI](#nm--sni)
 * [NM – scan speed](#nm--scan-speed)
-* [MR – PIU](#nm--piu)
+* [MR – PIU](#mr--piu)
 * [QuickTest – filename](#quicktest--filename)
 * [Reading PDF from vendor QC tests](#reading-pdf-from-vendor-qc-tests)
 
