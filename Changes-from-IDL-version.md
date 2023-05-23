@@ -1,11 +1,11 @@
 Changes imageQC v2 (IDL) to imageQC v3 (Python)
 
 [Improvements](#improvements)
-* User interface
-* Automation
-* Configuration
-* Renaming DICOM files
-* DICOM header display
+* [User interface](#user-interface)
+* [Automation](#automation)
+* [Configuration](#configuration)
+* [Renaming DICOM files](#renaming-dicom-files)
+* [DICOM header display](#dicom-header-display)
 * DICOM test
 * ROI test
 * Calculations
