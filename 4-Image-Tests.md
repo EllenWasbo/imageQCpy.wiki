@@ -8,7 +8,7 @@ _[code in scripts/calculate_roi.py and scripts/calculate_qc.py, gui in ui/ui_mai
 * [General tests (available for all modalities)](#general-tests)
 * [CT tests](#ct-tests)
 * [Xray tests](#xray-tests)
-* [NM planar tests](#nm-tests)
+* [NM planar tests](#nm-planar-tests)
 * [SPECT tests](#spect-tests)
 * [PET tests](#pet-tests)
 * [MR tests](#mr-tests)
@@ -130,11 +130,9 @@ SNI is calculated for two large quadratic and six smaller quadratic ROIs defined
 
 <div align="center"><img width="254" alt="image" src="https://user-images.githubusercontent.com/16964680/234800826-073a0486-2276-4555-b304-220ab8c78007.png"></div>
 
-The maximum value of all SNI values is calculated as the SNI value for the image. A 256x256 matrix with 4 MCts were used with a flatfield-source. For uniform images the SNI values in the paper was about 0.12 which are very similar to our own results. The authors suggest a threshold of 0.5 for the SNI value.
-
 See also [this link about the SNI metric.](https://www.aapm.org/MedPhys30/articles/QCNuclearImaging.asp)
 
-For Siemens equipment you might have point source images at short distance. ImageQC allow for a curvature correction before calculating using the same algorithm as described above for Uniformity. The plots to verify the curvature correction will only be available for the uniformity test. The estimated quantum noise is taken from the uncorrected mean value for each ROI as the variance is expected to be equal to the counts. Inputs on wether there is better ways to subtract the quantum noise for these cases are welcome.
+For Siemens equipment you might have point source images at short distance. ImageQC allow for a curvature correction before calculating using the same algorithm as described above for Uniformity, except that for Uniformity the correction is multiplicative and for SNI it is additive. The estimated quantum noise is simulated as poisson noise based on the varying counts in the image. An alternative to this simulated noise is to use a reference image to represent the expected noise. For Siemens calibration images the reference image option is recommended as the poisson noise based on counts is not sufficient to simulate this noise structure. (If someone could explain why this is not sufficient I'd be glad to hear from you. I guess it has somethint to do with which corrections that are off when aquiring the calibration images).
 
 _**Spatial resolution**_<br>
 The spatial resolution can be calulated from
@@ -143,8 +141,12 @@ The spatial resolution can be calulated from
 * Two perpendicular point sources
 For all source types the centering of the ROI can be found automatically.
 
-_**Scan speed**_<br>
-Plot a vertical profile for a whole body scan with source attached to the detector. The profile can be avareged over a given width and median filtered to remove noise.
+_**Scan speed / Whole body uniformity**_<br>
+Plot the longitudinal profile for a whole body scan with source attached to the detector. The profile can be averaged over a given width and gaussian filtered to remove noise.
+
+Test descriptions:
+ * [IAEA Human Health Series No.6](https://www.iaea.org/publications/8119/quality-assurance-for-spect-systems) Quality Assurance for SPECT Systems (2009), chapter 3.2.2 Test of scan speed
+ * [Richtlijnendatabase - Whole Body Gamma Camera](https://richtlijnendatabase.nl/gerelateerde_documenten/f/17299/Whole%20Body%20Gamma%20Camera.pdf) - Test: Whole body uniformity
 
 _**Bar phantom**_<br>
 <table><tr>
