@@ -139,6 +139,7 @@ The spatial resolution can be calulated from
 * Point-source
 * One line-source
 * Two perpendicular point sources
+
 For all source types the centering of the ROI can be found automatically.
 
 _**Scan speed / Whole body uniformity**_<br>
