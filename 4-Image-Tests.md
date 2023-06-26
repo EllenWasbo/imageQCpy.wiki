@@ -151,7 +151,8 @@ Test descriptions:
 _**Bar phantom**_<br>
 <table><tr>
 <td>
-Calculate FWHM from the bar phantom. Based on Hander et al. Med Phys 24(2) 1997; 327-334<br>
+Calculate FWHM from the bar phantom.<br>
+Based on Hander et al. Med Phys 24(2) 1997; 327-334<br>
 A phantom with four quadrants is assumed and the user give the bar width specifications in mm for the imaged phantom and the ROI size to use.
 The software find which ROI have the widest to smallest bar widths (based on variance in the ROIs) and sort the results.
 </td>
