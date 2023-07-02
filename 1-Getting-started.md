@@ -19,7 +19,7 @@ NB - I have experienced a very slow startup of imageQC from Spyder on my hospita
 To reduce the size of the folder you could delete the imageQCpy-main/tests folder with test images (which is ~50MB of the total of ~55MB).
 
 ## Run the python code in dedicated virtual environment
-This is how I prefer running the code on my private computer, but NB - I am for some reason not allowed to do this on my hospital computer after the latest upgrade of Anaconda, though it will be the more secure way to do this. Before that I had other issues on my hospital computer (setuptools complaining). If you are not allowed to create a virtual environment or have other issues with this option - try the [other options below](#run-the-python-code-without-dedicated-virtual-environment).
+This is how I prefer running the code. If you are not allowed to create a virtual environment or have other issues with this option due to restrictions on your hospital computer - try the [other options below](#run-the-python-code-without-dedicated-virtual-environment).
 
 If using Anaconda start the cmd.exe Prompt:
 
@@ -27,19 +27,21 @@ If using Anaconda start the cmd.exe Prompt:
 conda create --name viQC python=3.9.7
 conda activate viQC
 cd <to the folder above folder src>
+```
+Now, if you have Anaconda and Spyder you could delete the lines about PyQt5 and matplotlib from the file requirements.txt from the folder above src. Or you could try and see if the code below give any warnings and then uninstall pyqt5 and matplotlib after that.
+```bash
 pip install -e .
 ```
+(If warnings about pytq5: `pip uninstall pyqt5` and possibly `pip uninstall matplotlib`)
 
 To run the application:
-
 ```bash
 python -m imageQC.imageQC
 ```
-
-If automation templates are created (using the GUI version) import and/or automation can be started from codeline without the GUI version popping up:
-
-```bash
-python -m imageQC.imageQC [-i/-import [-ndays=n] [-a/-auto | -v/-vendor | -d/-dicom] [<modality>] [<modality>/<template_label>]
+The next time you want to start the program you can run this in the cmd.exe:
+ ```bash
+conda activate viQC
+python -m imageQC.imageQC
 ```
 
 ## Run the python code without dedicated virtual environment
