@@ -9,7 +9,7 @@ _[code in ui/open_multi.py]_
 
 * <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/play.png?raw=true" width="30" /> Open files using automation-templates for effectively analysing images on a routine basis (constancy controls). Read more about this in [chapter about automation](8-Automation).
 
-You can also open DICOM images by drag and drop files onto the file list. (Might not work if you run using Spyder and not as administrator....)
+You can also open DICOM images by drag and drop files onto the file list. (Might not work if you are not running as administrator? At least it does not work on my hospital computer....)
 
 Use the checkbox "Append" (top toolbar) to set whether the new files should be appended to the list of already opened images or replace them.
 
