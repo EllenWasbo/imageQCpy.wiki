@@ -24,7 +24,7 @@ You can also right-click the file list for other marking options (selecting mult
 
 How QuickTest is used in Stavanger:
 
-We use the automation templates with links to QuickTest templates for constancy testing, but we use the QuickTest templates directly, not via automation templates for annual tests where we accept and prefer a bit more manual selection of files. For the annual tests we have a standardized setup in Excel to paste all results from the QuickTest output into one column to automatically generate the refreshed report (in Excel). 
+We use the automation templates with links to QuickTest templates for constancy testing, but for annual tests we use the QuickTest templates directly, not via automation templates. For annual tests we accept and prefer a bit more manual selection of files and we have a standardized setup in Excel to paste all results from the QuickTest output into one column to automatically generate the refreshed report (in Excel). 
 
 
 ## General tests
@@ -36,8 +36,13 @@ If you miss a DICOM tag in the list of available tags, you can add tags in [Sett
 <div align="center"><img width="347" alt="image" src="https://user-images.githubusercontent.com/16964680/234781153-a738b3f4-35bd-4ccc-9788-1ece598b7cbc.png"></div>
 
 _**ROI**_<br>
-Define a circular or rectangular ROI to calculate average and standard deviation.
+Get average, standard deviation, min and max from defined ROIs. With one ROI you will have all the values available (average and standard deviation in the Results table and min/max in the Supplement table). With multiple ROIs you can choose one of the value (avg,std,min,max) to get for each ROIs in the Result table and one value for the Supplement table. With multiplse ROIs there are to options to chose for the shapes: 1) all ROIs having the same shape as defined for the single ROI or 2) define each ROI individually as rectangles. Use the arrow in the ROI table toolbar to get the 1) center position of the ROI from the last mouseclick position in the image or 2) the zoomed area as ROI shape (zoom to the region you want to use as ROI and then click the arrow).
 <div align="center"><img width="859" alt="image" src="https://user-images.githubusercontent.com/16964680/234789949-4f6ee610-8b00-43ab-97a9-7d3afec51d4f.png"></div>
+
+_**Num**_<br>
+Read numbers from image (typically save screens provided by different vendors). Use a Digit Template to define how the different digits look like from this vendor and define the ROIs where the number is located in your image. This is of good use if you for repeated tests get a number in the same location. Use Config - Config folder - Digit Template to add a template based on your sample images. 
+
+To read the numbers in QC savescreens from Siemens gamma camera you can import the Digit Template (template images) and Parameterset (preset ROI positions/sizes for test Num) from src\imageQC\config\config_defaults\NM_Siemens_AutoQC. Go to Settings-Config folder and select "Import from another config folder" and locate the folder.
 
 ## CT tests
 _**Homogeneity**_<br>
