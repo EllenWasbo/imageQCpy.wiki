@@ -43,6 +43,7 @@ The next time you want to start the program you can run this in the cmd.exe:
 conda activate viQC
 python -m imageQC.imageQC
 ```
+For simplify updates to later versions you could copy the contents of src\imageQC to C:\users\<username>\anaconda3\Lib\imageQC and just replace this folder with new versions. 
 
 ## Run the python code without dedicated virtual environment
 If you run other Python programs than imageQC, please make sure that the required python packages (requirements.txt) are not in conflict with your other
