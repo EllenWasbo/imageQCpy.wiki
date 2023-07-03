@@ -30,9 +30,10 @@ We use the automation templates with links to QuickTest templates for constancy 
 ## General tests
 
 _**DCM**_<br>
-Extract information from the DICOM header. Which DICOM-tags to be extracted can be defined by a tag list. Use the edit button to edit the list and optionally the formatting the number of decimals or number of characters in strings. [Demo-video in imageQC channel on youtube](https://youtu.be/BO9zPEvo4r4)<br>
+Extract information from the DICOM header. Which DICOM-tags to be extracted can be defined by a tag list. Use the edit button to edit the list and optionally the formatting the number of decimals or number of characters in strings.<br>
 You may also save patterns as "Tag pattern - format" or import patterns from saved patterns. See [chapter Settings](5-Settings) to read more about managing saved patterns.<br>
-If you miss a DICOM tag in the list of available tags, you can add tags in [Settings > Config folder > DICOM tags](5-Settings#dicom-tags).
+If you miss a DICOM tag in the list of available tags, you can add tags in [Settings > Config folder > DICOM tags](5-Settings#dicom-tags).<br>
+[Link to demo-video in imageQC channel on youtube.](https://youtu.be/BO9zPEvo4r4)
 <div align="center"><img width="347" alt="image" src="https://user-images.githubusercontent.com/16964680/234781153-a738b3f4-35bd-4ccc-9788-1ece598b7cbc.png"></div>
 
 _**ROI**_<br>
