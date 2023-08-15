@@ -155,3 +155,5 @@ The ambitions for imageQC
 * extract data from vendor QC reports (.pdf, .xml, .txt files)
 
 [Download user manual as pdf](https://dl.orangedox.com/lvIT5LGsAj6nZ3UlYl).
+
+And find demo videos on [youtube channel imageQC](https://www.youtube.com/@imageQC/playlists)
