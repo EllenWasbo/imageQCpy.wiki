@@ -10,9 +10,9 @@ Images will be **annotated** with DICOM information if the Annotate tag pattern 
 
 To hide these annotations or change font size of the annotations,  edit this with <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/edit.png?raw=true" width="30px" /> in the right upper image toolbar. These settings are saved as your user preferences when you close the program.
 
-The file list can display each image as file path or a combination of DICOM header information. Select "file path" or "Format Pattern" from the dropdown "List files as" in the top toolbar. The DICOM header information to display will be according to Settings > Config folder > DICOM tags > Special tag patterns > File_list_display. Changes to the pattern will have no effect on already loaded images.
+The **file list** can display each image as file path or a combination of DICOM header information. Select "file path" or "Format Pattern" from the dropdown "List files as" in the top toolbar. The DICOM header information to display will be according to Settings > Config folder > DICOM tags > Special tag patterns > File_list_display. Changes to the pattern will have no effect on already loaded images.
 
-In the lower left corner DICOM header information is displayed. Which information to display can be edited in Settings > Config folder > DICOM tags > Special tag patterns > DICOM_display. Changes to the pattern will have no effect on already loaded images. The default is all tags general to all modalities and tags for the given modality.
+In the lower left corner **DICOM header information** is displayed. Which information to display can be edited in Settings > Config folder > DICOM tags > Special tag patterns > DICOM_display. Changes to the pattern will have no effect on already loaded images. The default is all tags general to all modalities and tags for the given modality.
 
 In the DICOM header information panel you can also find a toolbar with some options:
 
