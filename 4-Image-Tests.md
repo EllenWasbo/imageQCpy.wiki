@@ -33,12 +33,12 @@ _**DCM**_<br>
 Extract information from the DICOM header. Which DICOM-tags to be extracted can be defined by a tag list. Use the edit button to edit the list and optionally the formatting the number of decimals or number of characters in strings.<br>
 You may also save patterns as "Tag pattern - format" or import patterns from saved patterns. See [chapter Settings](5-Settings) to read more about managing saved patterns.<br>
 If you miss a DICOM tag in the list of available tags, you can add tags in [Settings > Config folder > DICOM tags](5-Settings#dicom-tags).<br>
-[Link to demo-video in imageQC channel on youtube.](https://www.youtube.com/watch?v=BO9zPEvo4r4?version=3&vq=hd1080)
+[Watch demo-video in imageQC channel on youtube.](https://www.youtube.com/watch?v=BO9zPEvo4r4?version=3&vq=hd1080)
 <div align="center"><img width="347" alt="image" src="https://user-images.githubusercontent.com/16964680/234781153-a738b3f4-35bd-4ccc-9788-1ece598b7cbc.png"></div>
 
 _**ROI**_<br>
 Get average, standard deviation, min and max from defined ROIs. With one ROI you will have all the values available (average and standard deviation in the Results table and min/max in the Supplement table). With multiple ROIs you can choose one of the values (avg, std, min or max) to get for each ROIs in the Result table and one value for the Supplement table. With multiple ROIs there are to options to choose for the shapes: 1) all ROIs having the same shape as defined for the single ROI or 2) define each ROI individually as rectangles. Use the arrow in the ROI table toolbar to get the 1) center position of the ROI from the last mouseclick position in the image or 2) the zoomed area as ROI shape (zoom to the region you want to use as ROI and then click the arrow).
-<div align="center"><img width="859" alt="image" src="https://user-images.githubusercontent.com/16964680/234789949-4f6ee610-8b00-43ab-97a9-7d3afec51d4f.png"></div>
+[Watch demo-video in imageQC channel on youtube.](https://www.youtube.com/watch?v=3X8-P6k81JI?version=3&vq=hd1080)
 
 _**Num**_<br>
 Read numbers from image (typically save screens provided by different vendors). Use a Digit Template to define how the different digits look like from this vendor and define the ROIs where the number is located in your image. This is of good use if you for repeated tests get a number in the same location. Use Config - Config folder - Digit Template to add a template based on your sample images. 
