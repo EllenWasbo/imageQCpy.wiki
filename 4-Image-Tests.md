@@ -17,14 +17,14 @@ _[code in scripts/calculate_roi.py and scripts/calculate_qc.py, gui in ui/ui_mai
 When the QuickTest option is deselected (default) you can mark images by doubleclick the image in the file list and the file list will display 'x' in the Tests column. To run the active test press the button at the bottom of the display of test parameters, typically with the text 'Calculate...' or 'Collect ...'. Then all images (unless you have marked specific images to test) will be tested using the active test. 
 
 ### Using QuickTest
-The QuickTest option is created to test and output results from several tests at once and being able to save the pattern of which tests to perform on which image (assuming same order of the images when reused). The QuickTest settings are used in the automation templates, but can also be used alone in the main windown.
+The QuickTest option is created to test and output results from several tests at once and being able to save the pattern of which tests to perform on which image (assuming same order of the images when reused - create sort patterns based on DICOM header information to ensure the same order of the images). The QuickTest settings are used in the automation templates, but can also be used alone in the main windown.
 
 When the QuickTest option is selected the file list will display the testcode(s) (three letters) for all tests to run on each image. When the images are marked as you like all actual tests can be run by the play button in the QuickTest toolbar. In QuickTest mode no image will be tested unless they have been marked for testing.
 You can also right-click the file list for other marking options (selecting multiple tests for multiple images at once).
 
 How QuickTest is used in Stavanger:
 
-We use the automation templates with links to QuickTest templates for constancy testing, but for annual tests we use the QuickTest templates directly, not via automation templates. For annual tests we accept and prefer a bit more manual selection of files and we have a standardized setup in Excel to paste all results from the QuickTest output into one column to automatically generate the refreshed report (in Excel). 
+We use the automation templates with links to QuickTest templates for constancy testing, but for annual tests we use the QuickTest templates directly, not via automation templates. For annual tests we accept and prefer a bit more manual selection of files (via the advanced open option) and we have a standardized setup in Excel to paste all results from the QuickTest output into one column to automatically generate the refreshed report (in Excel). 
 
 
 ## General tests
