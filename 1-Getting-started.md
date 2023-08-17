@@ -34,17 +34,7 @@ Now, if you have Anaconda and Spyder you could delete the lines about PyQt5 and 
 pip install -e .
 ```
 (If warnings about pytq5: `pip uninstall pyqt5` and possibly `pip uninstall matplotlib`)
-On my hospital computer I need to edit the .condarc file to set the proxy settings before running pip install -e . I find the .condarc file in C:\Users\<username>. And my file looks like this:
-```bash
-ssl_verify: false
-channels:
-  - conda-forge
-  - defaults
-proxy_servers:
-  http: http://proxy.<path:port for my hospital>
-  https: http://proxy.<path:port for my hospital>
-channel_priority: strict
-```
+On my hospital computer I need to [edit the .condarc file](https://conda.io/projects/conda/en/latest/user-guide/configuration/use-condarc.html) to set the proxy_servers settings before running pip install -e .
 
 To run the application:
 ```bash
