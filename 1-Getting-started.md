@@ -29,11 +29,22 @@ conda create --name viQC python=3.9.7
 conda activate viQC
 cd <to the folder above folder src>
 ```
-Now, if you have Anaconda and Spyder you could delete the lines about PyQt5 and matplotlib from the file requirements.txt from the folder above src. Or you could try and see if the code below give any warnings and then uninstall pyqt5 and matplotlib after that.
+Now, if you have Anaconda and Spyder you could delete the lines about PyQt5 and matplotlib from the file setup.cfg from the folder above src. Edit setup.cfg in e.g. notepad. Or you could try and see if the code below give any warnings and then uninstall pyqt5 and matplotlib after that.
 ```bash
 pip install -e .
 ```
 (If warnings about pytq5: `pip uninstall pyqt5` and possibly `pip uninstall matplotlib`)
+On my hospital computer I need to edit the .condarc file to set the proxy settings before running pip install -e . I find the .condarc file in C:\Users\<username>. And my file looks like this:
+```bash
+ssl_verify: false
+channels:
+  - conda-forge
+  - defaults
+proxy_servers:
+  http: http://proxy.<path:port for my hospital>
+  https: http://proxy.<path:port for my hospital>
+channel_priority: strict
+```
 
 To run the application:
 ```bash
@@ -48,7 +59,7 @@ For simplify updates to later versions you could copy the contents of src\imageQ
 
 ## Run the python code without dedicated virtual environment
 If you run other Python programs than imageQC, please make sure that the required python packages (requirements.txt) are not in conflict with your other
-Python programs. You could try deleting those lines from requirements.txt. (This is the reason why virtual environment is preferred).
+Python programs. You could try deleting those lines from requirements.txt. If you are running Spyder you should probably remove PyQt5 and matplotlib from requirements.txt to avoid issues. (This is the reason why virtual environment is preferred).
 
 Clone the repository from GitHub or download the zip. Then using Anaconda start the cmd.exe Prompt:
 
@@ -56,8 +67,7 @@ Clone the repository from GitHub or download the zip. Then using Anaconda start 
 cd <to the folder above folder src>
 pip install --user --proxy=http://<proxyserver_name>:<port#> -r requirements.txt
 ```
-On my hospital computer I need the --proxy=http://<proxyserver_name>:<port#> as an argument to the pip install arguments. If your not behind a proxy server
-skip that argument.
+On my hospital computer I need the --proxy=http://<proxyserver_name>:<port#> as an argument to the pip install arguments. If your not behind a proxy server skip that argument.
 
 Now to run the code you will need to run a script to redefine import statements (they need to be different than in the solution installing imageQC as a package).
 
