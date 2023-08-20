@@ -21,7 +21,10 @@ While editing the default settings, changes will be saved to .yaml files in the 
 To make specific DICOM tags available in imageQC these need to be defined in Settings > DICOM tags. Any changes will be saved to tag_infos.yaml
 Each tag is given a name (typically the keyword as specified for the tag - see [dicom.innolitics.com](https://dicom.innolitics.com/)).
 If there are multiple definitions for the same tag name, imageQC will try the different definitions until a value is found. imageQC uses [pydicom](https://pydicom.github.io/) which need information on both the tag number and the sequence if the tag is within a sequence.
-Some of the rows in DICOM tags are protected because imageQC rely on these to exist. If you edit the .yaml file in a text editor - be careful to remove tags with protected=True.
+
+[Watch demo-video in imageQC channel on youtube with tutorial on how to add tags.](https://youtu.be/0IfqDrGQg4Q?version=3&vq=hd1080)
+
+Some of the rows in DICOM tags are protected because imageQC rely on these to exist. If you edit the .yaml file in a text editor - be careful not to remove tags with protected=True especially if that leaves no tag with that name.
 
 ### Special tag patterns
 Define which DICOM tags to display in specific views. All tag patterns are defined per modality.
