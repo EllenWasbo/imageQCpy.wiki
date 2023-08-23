@@ -182,7 +182,6 @@ _**Homogeneity**_<br>
 Mean values are calculated for one central and four periferal circular ROIs at 12, 15, 18 and 21 o'clock. Also the difference in % from mean of means are calculated. ROI radius and positions can be edited. Please find the plot of % differences for each ROI in the Results plot tab.
 
 _**Cross Calibration**_<br>
-NOT FULLY VALIDATED YET<br>
 Use images of a water phantom filled with F18. The software will read the injected activity from the DICOM header together with the time of activity and scan start. Images will be sorted by slice position during calculation and autoselection of slizes is possible setting a percentage within FWHM of the z-profile (assuming images outside the phantom is included). The included slices are visualized in Results plot showing average Bq/ml within the ROI.
 The Results table display the found values from DICOM header and calculated values as shown below.
 
