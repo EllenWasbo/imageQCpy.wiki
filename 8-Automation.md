@@ -76,9 +76,9 @@ To fully automate imageQC you may run imageQC from codeline and set up a batch f
 * `-a {all,dicom,vendor} [mod mod/temp]`: to run the automation templates.
 
 Examples:
-`python -m imageQC.imageQC -i -a all` will import all new files from image pool with age restriction saved in settings and run all automation templates, both DICOM based and from vendor files
-`python -m imageQC.imageQC -i -a dicom CT Xray\lab1` will import all new files from image pool with age restriction saved in settings and run all automation DICOM based templates of modality CT + the template named lab1 in modality Xray
-`python -m imageQC.imageQC -a vendor PET` will skip import of new files and run all vendor templates with modality PET
+* `python -m imageQC.imageQC -i -a all` will import all new files from image pool with age restriction saved in settings and run all automation templates, both DICOM based and from vendor files
+* `python -m imageQC.imageQC -i -a dicom CT Xray\lab1` will import all new files from image pool with age restriction saved in settings and run all automation DICOM based templates of modality CT + the template named lab1 in modality Xray
+* `python -m imageQC.imageQC -a vendor PET` will skip import of new files and run all vendor templates with modality PET
 
  
 
