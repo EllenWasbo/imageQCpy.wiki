@@ -187,6 +187,7 @@ Use images of a water phantom filled with F18. The software will read the inject
 The Results table display the found values from DICOM header and calculated values as shown below.
 
 <img alt="image" src="https://user-images.githubusercontent.com/16964680/234811758-f5aabee1-5d6e-4b15-ab7a-c7fe0154bf1c.png">
+
 [Watch demo-video in imageQC channel on youtube.](https://www.youtube.com/watch?v=9ttQTeb4ygI?version=3&vq=hd1080)
 
 _**Recovery curve**_<br>
