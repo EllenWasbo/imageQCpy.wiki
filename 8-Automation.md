@@ -23,7 +23,7 @@ We have a physics image server (type [Conquest DICOM server](https://ingenium.ho
 We have also set up a batch script to auto-move from C: on this server to a network disk with our folder serving as our image pool of unsorted incoming images. The batch script (using [robocopy](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/robocopy)) is set to autorun using Windows Task Scheduler. 
 * For those labs where the constancy testing are performed weekly/monthly we prefer to have the test-patient poping up in the work-list from RIS as a reminder for the technicians to perform the test during the day. We have one test-patient defined and a study code for constancy testing. We use the Sectra PACS system and this study code is used for auto-forwarding the images to our physics image server node.
 * For other labs without RIS-connection or where the reminder is considered not needed we set up sending of the images directly to our physics image server node.
-* For our Siemens gamma cameras with Auto QC we have tweeked the vendor specific protocol to send the images directly to our physics image server node.
+* For our Siemens gamma cameras with Auto QC we have tweeked the vendor specific protocol to send the images directly to our physics image server node. To read results from the savescreens try the predefined templates [(watch demo on youtube)](https://youtu.be/RGqG9ZPWPKs). Station name is not within the DICOM header of the savescreens so it is recommended to use specific test-patient id or name when running these tests if you have more than one camera. Also use the tag ImageComments to sort the different types of savescreens.
 * For our Siemens PET CT we collect the PDF reports using a memory stick from the daily tests approximately monthly and copy these files manually into the input folder of the automation template in imageQC.
 
 ## Import incoming DICOM files
@@ -56,7 +56,7 @@ Automation templates for vendor specific report files can be defined from Settin
 ## Running the templates
 The automation templates can be run
 * <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/play.png?raw=true" height="30px" /> [Run automation templates dialog](#run-automation-templates-dialog)
-* from codeline (not fully implemented/tested yet)
+* [from codeline](#run-automation-from-codeline)
 ### Run automation templates dialog
 When the templates are run the script will:
 * look for new files in the input path
@@ -68,4 +68,8 @@ When the templates are run the script will:
 
 To run the automation templates from GUI you find the <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/play.png?raw=true" height="30px" /> _Run automation templates_ button from the File menu or in upper left toolbar. A dialog will open and display all your defined automation templates (see screen shot below). You may run all or selected templates and you may select a template to run the automation template in the main window for specified files. The idea is if you have results to look more closely to you may run the test for these images having all the visualization tools of the main window to troubleshoot.
 ![image](https://user-images.githubusercontent.com/16964680/233825806-d14375f4-ea3d-488a-890d-eac82067fd63.png)
+
+### Run automation from codeline
+To fully automate imageQC you may run imageQC from codeline and set up a batch file to run on scheduled time intervals. This should also work with the .exe version (though not fully tested with real data yet as exe is a bit cumbersome in my hospital). To run imageQC automation from codeline you will add some arguments to the startup command. Add `-h` to get help on this.
+
 
