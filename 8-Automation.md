@@ -70,6 +70,18 @@ To run the automation templates from GUI you find the <img src="https://github.c
 ![image](https://user-images.githubusercontent.com/16964680/233825806-d14375f4-ea3d-488a-890d-eac82067fd63.png)
 
 ### Run automation from codeline
-To fully automate imageQC you may run imageQC from codeline and set up a batch file to run on scheduled time intervals. This should also work with the .exe version (though not fully tested with real data yet as exe is a bit cumbersome in my hospital). To run imageQC automation from codeline you will add some arguments to the startup command. Add `-h` to get help on this.
+To fully automate imageQC you may run imageQC from codeline and set up a batch file to run on scheduled time intervals. This should also work with the .exe version (though not fully tested with real data yet as exe is a bit cumbersome in my hospital). To run imageQC automation from codeline you will add some arguments to the startup command. Arguments to add:
+* `-h`: to get help about the options available
+* `-i`: to import new files from the image pool. By default the age restriction is kept as saved in settings. Optionally use -n NDAYS to override the number of days. -1 to use no restriction. E.g. `python -m imageQC.imageQC -i -ndays 30` will import images acquired 30 days ago or less.
+* `-a {all,dicom,vendor} [mod mod/temp]`: to run the automation templates.
+
+Examples:
+`python -m imageQC.imageQC -i -a all` will import all new files from image pool with age restriction saved in settings and run all automation templates, both DICOM based and from vendor files
+`python -m imageQC.imageQC -i -a dicom CT Xray\lab1` will import all new files from image pool with age restriction saved in settings and run all automation DICOM based templates of modality CT + the template named lab1 in modality Xray
+`python -m imageQC.imageQC -a vendor PET` will skip import of new files and run all vendor templates with modality PET
+
+ 
+
+
 
 
