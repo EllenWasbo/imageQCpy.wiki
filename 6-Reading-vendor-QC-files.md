@@ -37,4 +37,4 @@ Tested on English and Norwegian files - please tell to include other languages -
 
 For Intevo, unlike the “standard” CTs, tests at different kVs and collimations are performed. In general imageQC will extract the results for 130 kV and full collimation. (Noise – two last tests, Homogeneity – test 3 and 6, MTF – 3 first tests).
 
-The older Symbia has not been included due to time to end of life for this older machine. The IDL version can reed these files.
+The older Symbia has not been included due to time to end of life for this older machine. The IDL version can read these files.
