@@ -194,6 +194,8 @@ The Results table display the found values from DICOM header and calculated valu
 _**Recovery curve**_<br>
 The test is mimicing the EARL accreditation image quality test to validate results locally. The sphere ROIs are found automatically and which images to include for background is found automatically. A few background ROIs are added by default. The list of background ROI positions can be edited and expanded. Plots to compare against the EARL1 and 2 tolerances are provided for quick test of results before sending to EARL.
 
+[Watch demo-video in imageQC channel on youtube.](https://www.youtube.com/watch?v=FegMRxrDPRk?version=3&vq=hd1080)
+
 ## MR tests
 _**SNR**_<br>
 The test of Signal noise ratio (SNR) is based on NEMA MS-1 2008. (SNR = S mean * sqrt(2) / stdev difference image)<br>
