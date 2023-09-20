@@ -11,11 +11,10 @@ For reading PDF reports the python package pdfplumber is used to find text.
 These are the current vendor specific files that imageQC can read:
 
 * [Siemens CT Constancy and Daily QC reports (pdf)](#siemens-ct-reports)
-* Siemens PET-CT Daily QC (pdf)
+* Siemens PET-CT Daily QC (pdf) + Siemens PET-MR Daily QC (xml)
 * Reading and analysing energy spectrum curves exported from Siemens gamma camera to get energy resolution (not quite a vendor QC file, but this was regarded the best spot for this analysis).
 
 Not fully tested yet / coming soonish:
-* Siemens PET-MR Daily QC (xml)
 * GE Xray QAP test (txt)
 
 Planned for:
