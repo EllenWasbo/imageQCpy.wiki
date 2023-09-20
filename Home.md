@@ -139,9 +139,7 @@ WIKIDOC PDFONLY -->
 
 ImageQC - a tool for the medical physicist for working with DICOM images and information from medical imaging devices.
 
-ImageQC was previously only available coded in IDL ([link to the IDL version](https://github.com/EllenWasbo/imageQC/wiki)), but from version 3 this software is converted and will continue using Python. Currently an beta-version is available (still detecting bugs). Get notified on new versions by sending me an e-mail (ellen.wasbo(-the-curly-a-)sus.no and I'll put you on the notify-list. User configurable settings can be converted from the IDL version to the Python version.
-
-Follow the update comments for the different versions [here](https://github.com/EllenWasbo/imageQCpy/commits/main). Press the dots behind the version number/header to see a short description of the changes for that version.
+ImageQC was previously only available coded in IDL ([link to the IDL version](https://github.com/EllenWasbo/imageQC/wiki)), but version 3 and further will use Python. Get notified on new versions by sending me an e-mail (ellen.wasbo(-the-curly-a-)sus.no and I'll put you on the notify-list. User configurable settings can be converted from the IDL version to the Python version.
 
 The ambitions for imageQC
 * implement a wide specter of image quality tests with flexible test parameters for CT, Xray, MR and nuclear medicine (planar, SPECT, PET)
