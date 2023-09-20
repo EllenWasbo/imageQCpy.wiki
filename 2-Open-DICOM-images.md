@@ -14,9 +14,9 @@ You can also open DICOM images by drag and drop files onto the file list. (Might
 Use the checkbox "Append" (top toolbar) to set whether the new files should be appended to the list of already opened images or replace them.
 
 ## Advanced selection of files based on DICOM header
-With this option a dialog will open where you may select a folder that contain DICOM images. All images will then be sorted into series by the DICOM header tags Series Number and Series Description (as defined in Settings - DICOM tags). The series will be listed in the series list and the images for the selected series will be listed in the image list. The images will be displayed in list by DICOM header information as defined per modality in Settings - DICOM tags - Special tag patterns - File_list_display (same as used in File list in main window if "Format pattern" is selected in the "List files as" dropdown menu).
+With this option a dialog will open where you may select a folder that contain DICOM images. All images will then be sorted into groups defined by the DICOM header tag pattern. The groups will be listed in the groups list and the images for the selected group will be listed in the image list. The images will be displayed in list by DICOM header information as defined per modality in Settings - DICOM tags - Special tag patterns - File_list_display (same as used in File list in main window if "Format pattern" is selected in the "List files as" dropdown menu).
 
-Now select one or more series and add images to the "images to open" list by using one of the selection patterns and press "Add images to list using pattern >>". You can also selecting the images manually and push with the >> button. The pattern with zpos can be used for tomographic images with z-position defined in the DICOM header.
+Now select one or more groups and add images to the "images to open" list by using one of the selection patterns and press "Add images to list using pattern >>". You can also selecting the images manually and push with the >> button. The pattern with zpos can be used for tomographic images with z-position defined in the DICOM header.
 
 ![image](https://github.com/EllenWasbo/imageQCpy/assets/16964680/bdf2addc-81dd-4ada-8e7c-27ffef16828c)
 
