@@ -10,13 +10,13 @@ WIKIDOC PDFONLY -->
 
 ## Exe file
 
-I would recommend to run the Python version to better report errors, but if that is not an option or too unfamiliar to you, please feel free to use the exe version. The exe version will not be updated as frequent as the Python version so that would be another drawback to consider.
+It is recommended to run the Python version to better report errors, but if that is not an option or too unfamiliar to you, please feel free to use the exe version. The exe version will not be updated as frequent as the Python version so that would be another drawback to consider.
 Download [v3.0.0-beta12](https://dl.orangedox.com/KSz6nCSnHOay3oC8dg), unzip and run imageQC.exe from the imageQC folder.
 
 ## Install the python package
 From [Code](https://github.com/EllenWasbo/imageQCpy) press the Code button and find the link to download the zip in the dropdown menu (or clone the repository if you are familiar with that). 
 
-NB - I have experienced a very slow startup of imageQC from Spyder on my hospital computer if the files are started from a network disc (several minutes if from home office). Try copying the imageQCpy-main folder locally and run the program from there. The configuration settings may still be on a shared network disc.
+NB - I have experienced a slow startup of imageQC if the files are started from a network disc. Try copying the imageQCpy-main folder locally and run the program from there. The configuration settings may still be on a shared network disc.
 To reduce the size of the folder you could delete the imageQCpy-main/tests folder with test images (which is ~50MB of the total of ~55MB).
 
 ## Run the python code in dedicated virtual environment
@@ -29,7 +29,7 @@ conda create --name viQC python=3.9.7
 conda activate viQC
 cd <to the folder above folder src>
 ```
-Now, if you have Anaconda and Spyder you could delete the lines about PyQt5 and matplotlib from the file setup.cfg from the folder above src. Edit setup.cfg in e.g. notepad. Or you could try and see if the code below give any warnings and then uninstall pyqt5 and matplotlib after that.
+Now, if you have Anaconda and Spyder you should delete the lines about PyQt5 and matplotlib from the file setup.cfg from the folder above src. Edit setup.cfg in e.g. notepad. Or you could try and see if the code below give any warnings and then uninstall pyqt5 and matplotlib after that.
 ```bash
 pip install -e .
 ```
@@ -49,7 +49,7 @@ For simplify updates to later versions you could copy the contents of src\imageQ
 
 ## Run the python code without dedicated virtual environment
 If you run other Python programs than imageQC, please make sure that the required python packages (requirements.txt) are not in conflict with your other
-Python programs. You could try deleting those lines from requirements.txt. If you are running Spyder you should probably remove PyQt5 and matplotlib from requirements.txt to avoid issues. (This is the reason why virtual environment is preferred).
+Python programs. You could try deleting those lines from requirements.txt. If you are running Spyder you should probably remove PyQt5 and matplotlib from requirements.txt to avoid issues.
 
 Clone the repository from GitHub or download the zip. Then using Anaconda start the cmd.exe Prompt:
 
