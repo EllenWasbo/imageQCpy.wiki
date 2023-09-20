@@ -18,4 +18,5 @@ With this option a dialog will open where you may select a folder that contain D
 
 Now select one or more series and add images to the "images to open" list by using one of the selection patterns and press "Add images to list using pattern >>". You can also selecting the images manually and push with the >> button. The pattern with zpos can be used for tomographic images with z-position defined in the DICOM header.
 
-![image](https://user-images.githubusercontent.com/16964680/233824399-85ca13c8-62d4-475e-adcc-2963b9b926da.png)
+![image](https://github.com/EllenWasbo/imageQCpy/assets/16964680/bdf2addc-81dd-4ada-8e7c-27ffef16828c)
+
