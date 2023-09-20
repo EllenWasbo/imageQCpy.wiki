@@ -20,7 +20,7 @@ When the QuickTest option is deselected (default) you can mark images by doublec
 The QuickTest option is created to test and output results from several tests at once and being able to save the pattern of which tests to perform on which image (assuming same order of the images when reused - create sort patterns based on DICOM header information to ensure the same order of the images). The QuickTest settings are used in the automation templates, but can also be used alone in the main windown.
 
 When the QuickTest option is selected the file list will display the testcode(s) (three letters) for all tests to run on each image. When the images are marked as you like all actual tests can be run by the play button in the QuickTest toolbar. In QuickTest mode no image will be tested unless they have been marked for testing.
-You can also right-click the file list for other marking options (selecting multiple tests for multiple images at once).
+Right-click the file list to find different options for marking, selections and, with QuickTest, naming image or group. The naming can be used to indicate what type of image to expect and is used in header of QuickTest output (default naming is img1..., group1...).
 
 How QuickTest is used in Stavanger:
 
@@ -44,6 +44,8 @@ _**Num**_<br>
 Read numbers from image (typically save screens provided by different vendors). Use a Digit Template to define how the different digits look like from this vendor and define the ROIs where the number is located in your image. This is of good use if you for repeated tests get a number in the same location. Use Config - Config folder - Digit Template to add a template based on your sample images. 
 
 To read the numbers in QC savescreens from Siemens gamma camera you can import the Digit Template (template images) and Parameterset (preset ROI positions/sizes for test Num) from src\imageQC\config\config_defaults\NM_Siemens_AutoQC. Go to Settings-Config folder and select "Import from another config folder" and locate the folder.
+
+[Watch demo-video in imageQC channel on youtube.](https://www.youtube.com/watch?v=RGqG9ZPWPKs?version=3&vq=hd1080)
 
 ## CT tests
 _**Homogeneity**_<br>
