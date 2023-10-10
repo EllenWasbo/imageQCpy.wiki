@@ -207,7 +207,7 @@ The test of Percent Integral Uniformity (PIU) is based on NEMA MS-3 2008. Center
 
 _**Ghosting**_<br>
 The test is based on ACR MR Quality Control Manual, 2015.<br><br>
-Percent Signal Ghosting (PSG) = 100 * |(left + right) - (top + bottom)| / 2*center<br><br<
+Percent Signal Ghosting (PSG) = 100 * |(left + right) - (top + bottom)| / 2*center<br><br>
 The user may select 'Optimize center' to have center and size of phantom found from maximum x and y profiles.
 
 _**Geometric Distortion**_<br>
