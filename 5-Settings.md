@@ -14,7 +14,7 @@ The settings is saved in user_perferences.yaml (can be opened in any text editor
 If imageQC cannot find user preferences in AppData or Temp you will be asked to generate a new user preferences file and link to the config folder.
 
 ## Global settings (Config folder)
-While editing the default settings, changes will be saved to .yaml files in the Config folder. If multiple users save to the same files they will be warned (hopefully...not fully tested with multiple users yet).
+While editing the default settings, changes will be saved to .yaml files in the Config folder. If multiple users save to the same files they will be warned (hopefully...or if there are syncing issues with OneDrive/Sharepoint there might be added versions with your PCnumber appended to the file - not fully explored yet).
 
 ### DICOM tags
 
@@ -44,7 +44,9 @@ Save tag patterns with a sort flag (ascending ar descending) to be reused for so
 ### Parameter sets / output
 Parameters for tests (e.g. ROI sizes, ROI postions, selected methods specific to each test) can be saved in parameter sets. 
 Output settings are also saved together with these parameters. The output settings define general settings for copy tables in GUI to clipboard 
-(e.g. decimal mark, include headers, transpose table). The output settings can alse specify how to output when [QuickTest]() option is used.
+(e.g. decimal mark, include headers, transpose table). The output settings can also specify how to output when [QuickTest](https://github.com/EllenWasbo/imageQCpy/wiki/4-Image-Tests#using-quicktest) option is used.
+
+[Watch demo-video in imageQC channel on youtube with tutorial on how to configure output from QuickTest.](https://youtu.be/uAvOPBkcsqQ?version=3&vq=hd1080)
 
 ### QuickTest templates
 The QuickTest template define which tests to perform on a set of images - used for tests repeated periodically. All results are summed into one row
