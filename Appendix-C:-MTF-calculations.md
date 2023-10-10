@@ -4,10 +4,10 @@ WIKIDOC PDFONLY -->
 
 _[code in scripts/calculate_qc.py]_
 
-* (MTF from point in 2d matrix)[https://github.com/EllenWasbo/imageQCpy/wiki/Appendix-C:-MTF-calculations#mtf-from-point-in-2d-matrix]
-* (MTF from 2d line or edge)[https://github.com/EllenWasbo/imageQCpy/wiki/Appendix-C:-MTF-calculations#mtf-from-2d-line-or-edge]
-* (MTF from 3d line)[https://github.com/EllenWasbo/imageQCpy/wiki/Appendix-C:-MTF-calculations#mtf-from-3d-line]
-* (MTF from circular edge)[https://github.com/EllenWasbo/imageQCpy/wiki/Appendix-C:-MTF-calculations#mtf-from-circular-edge]
+* [MTF from point in 2d matrix](https://github.com/EllenWasbo/imageQCpy/wiki/Appendix-C:-MTF-calculations#mtf-from-point-in-2d-matrix)
+* [MTF from 2d line or edge](https://github.com/EllenWasbo/imageQCpy/wiki/Appendix-C:-MTF-calculations#mtf-from-2d-line-or-edge)
+* [MTF from 3d line](https://github.com/EllenWasbo/imageQCpy/wiki/Appendix-C:-MTF-calculations#mtf-from-3d-line)
+* [MTF from circular edge](https://github.com/EllenWasbo/imageQCpy/wiki/Appendix-C:-MTF-calculations#mtf-from-circular-edge)
 
 ## MTF from point in 2d matrix
 _[scripts/calculate_qc.py/def calculate_MTF_point]_
