@@ -6,6 +6,7 @@ _[code in scripts/calculate_qc.py]_
 
 ## MTF from point in 2d matrix
 _[scripts/calculate_qc.py/def calculate_MTF_point]_
+
 Imaging a small bead (CT) or point source (NM) can be used to calculate MTF or FWHM. These methods will have limited data resolution depending on exactly how the bead/point hits the pixels. Thus, the line/edge methods would provide more accurate and reproducable results.
 * Background is subtracted by averaging an outer rim defined by the user. (If NM modality the background is assumed to be zero).
 * LSF in x and y direction is found from summing the columns and rows of the ROI.
@@ -16,6 +17,7 @@ Imaging a small bead (CT) or point source (NM) can be used to calculate MTF or F
 
 ## MTF from 2d line or edge
 _[scripts/calculate_qc.py/def calculate_MTF_2d_line_edge]_
+
 The 2d image of a slanted line or edge is used to calculate MTF for different modalities. The following steps are used:
 * Find position of edge/line for each row in ROI. Linear fit these positions to find theoretical line/edge.
 * Sort all pixels by distance to the linear fitted line.
@@ -26,6 +28,7 @@ The 2d image of a slanted line or edge is used to calculate MTF for different mo
 
 ## MTF from 3d line
 _[scripts/calculate_qc.py/def calculate_MTF_3d_line]_
+
 To calculate MTF from a wire (in CT) or a capillary tube (SPECT) the following method is used:
 
 * The images are sorted by z-position and the 3d ROI matrix is summed in x and y direction to form 2d matrixes.
@@ -47,12 +50,10 @@ Read about others implementation of this principle for CT phantoms and iterative
 * [_Richard et al, Towards task-based assessment of CT performance, Med Phys 39:7 (2012), pp4115-22_](http://www.ncbi.nlm.nih.gov/pubmed/22830744)
 * [_Takenaga et al, MTF measurement of CT images by use of a circular edge method with a logistic curve-fitting technique, Radiol Phys Technol (2015) 8:53-59_](http://www.ncbi.nlm.nih.gov/pubmed/25142743)
 
-## Minimizing noise in ImageQC
-
-To minimize noise in the MTF measurements from circular edge there are several options that all can be used alone or in combination:
-* [Sampling from more than one slice]()
-* [Curvefitting of a smoothed LSF and subsequent correction of this smoothing]()
-* [Removing noise from the tails of LSF]()
+To minimize noise in the MTF measurements from circular edge there are several options that all can be used alone or in combination in imageQC:
+* [Sampling from more than one slice](https://github.com/EllenWasbo/imageQCpy/wiki/Appendix-C:-MTF-calculations#sampling-from-more-than-one-slice)
+* [Curvefitting of a smoothed LSF and subsequent correction of this smoothing](https://github.com/EllenWasbo/imageQCpy/wiki/Appendix-C:-MTF-calculations#curvefitting-of-LSF)
+* [Removing noise from the tails of LSF](https://github.com/EllenWasbo/imageQCpy/wiki/Appendix-C:-MTF-calculations#removing-noise-from-the-tails-of-LSF)
 
 ### Sampling from more than one slice
 Data from all marked images or all images (if none marked) are sampled together. If you want MTF slice by slice you will need to repeat for each image and keep only one image marked at the time.
@@ -65,7 +66,7 @@ The edge spread function (ESF) is temporarly smoothed by a gaussian smoothing fi
 ### Removing noise from the tails of LSF
 To remove noise from the tails of the discrete LSF one can fade out and cut the curve. The curve starts to fade out a distance (A x FWHM) from the center of LSF and fades gradually off an additional distance (B x FWHM). A and B is set by the user.
 
-## Warning
+### Warning
 With a cylinder of air or cylinder in air: Note that with a very noisy image and/or edge enhancement you might get a cutoff in your signal for pixels supposed to have values lower than -1024. Watch the sorted pixel values to detect truncated signal (see illulstration) and don't use those results. The LSF will be asymmetric, though fitted to a symmetric double gaussian. The MTF will be underestimated. We tend to use the Teflon insert when cheching the MTF routinely.
 
 In this figure the white dots are sorted pixelvales for the air cylinder in Catphan imaged with thin slices and sharp filter. The image is noisy, but the noise is truncated in air for values lower than -1024 HU. The edge spread function is affected by this and the results should not be used.
