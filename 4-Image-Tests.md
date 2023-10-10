@@ -76,14 +76,11 @@ CatPhan module CTP591 and the GE CT phantom have beaded ramps to measure slice t
 </table>
 
 _**MTF**_<br>
-MTF can be calculated from
-* Bead - based on [J Appl Clin Med Phys, Vol 14. No4, 2013, pp216..](https://aapm.onlinelibrary.wiley.com/doi/full/10.1120/jacmp.v14i4.3905)
-* [Wire](https://github.com/EllenWasbo/ImageQC/wiki/MTF-from-wire-or-capillary-tube)
-* [Circular edge](https://github.com/EllenWasbo/ImageQC/wiki/MTF-from-circular-edge-on-CT-images)
+MTF can be calculated from bead, wire or circular edge. Read more about these methods in [Appendix C](https://github.com/EllenWasbo/imageQCpy/wiki/Appendix-C:-MTF-calculations)
 
 Note that the position of the MTF-ROI may have an extra offset or the center of the ROI may be found from the maximum value in the image (useful for finding the bead/wire automatically).
 
-If you are using the bead option with sharp kernels inspect the xy-profiles to check whether the image is generated with high enough HU-values. In my experience, to get the correct MTF for sharp kernels, you will need to have an extended CT scale (possible, but not default for Siemens scanners - NB - turn of iterative reconstruction to make it available).
+If you are using the bead option with sharp kernels inspect the xy-profiles to check whether the image is generated with high enough HU-values. With sharp kernels and a maximum of 3071 HU (12 bit pixel representation) you might need to set the extended CT scale if possible. On Siemens scanners you might have to turn off iterative reconstruction to make it available.
 
 _**CT number linearity**_<br>
 Calculate mean value in user-defined ROIs. The material, size, position and density can be set by the user. The mean values are plotted against the user-defined density. The defined positions sets a search ROI and then the center of the cylinders is fine-tuned based on the sum of all (or selected) images. This fine-tuning can optionally be avoided.
@@ -114,6 +111,7 @@ To minimize effect of noise the LSF can be fitted to a double gaussian. The disc
 
 Using smoothed curves for the sorted pixel values (edge spread function ESF) and extracting from this the smoothed line spread function (LSF) will degrade the true LSF. But the smoothing is performed with at known filter and are corrected for in the final modulation transfer function (MTF).
 <img src="https://user-images.githubusercontent.com/16964680/234820594-71129e60-c02b-410d-8fc4-a4beae135589.png">
+Read more about these methods in [Appendix C](https://github.com/EllenWasbo/imageQCpy/wiki/Appendix-C:-MTF-calculations)
 
 _**NPS**_<br>
 Noise Power Spectrum is calculated from ROIs distributed on a quadratic area. The size of each ROI can be set and the total number of ROIs to analyse (setting the size of the quadratic area side length by number of ROIs).
@@ -149,6 +147,7 @@ The spatial resolution can be calulated from
 * Two perpendicular point sources
 
 For all source types the centering of the ROI can be found automatically.
+Read more about these methods in [Appendix C](https://github.com/EllenWasbo/imageQCpy/wiki/Appendix-C:-MTF-calculations)
 
 _**Scan speed / Whole body uniformity**_<br>
 Plot the longitudinal profile for a whole body scan with source attached to the detector. The profile can be averaged over a given width and gaussian filtered to remove noise.
@@ -175,6 +174,7 @@ The spatial resolution can be calulated from
 * Line-source
 With the point source one image only is considered. With the line source the software consider all images and exclude those with maximum value more than x % different from three highest max values found for all images. x is defined by the user (default is 10). Plot the 'Line source max z-profile' to see the images that were included.
 <img width="907" alt="image" src="https://user-images.githubusercontent.com/16964680/234808701-9ca28a6d-e85f-43a3-807a-6ebab8cc2225.png">
+Read more about these methods in [Appendix C](https://github.com/EllenWasbo/imageQCpy/wiki/Appendix-C:-MTF-calculations)
 
 _**Contrast**_<br>
 Under construction
