@@ -3,6 +3,10 @@
 WIKIDOC PDFONLY -->
 
 _[code in scripts/calculate_qc.py]_
+* (MTF from point in 2d matrix)[https://github.com/EllenWasbo/imageQCpy/wiki/Appendix-C:-MTF-calculations#mtf-from-point-in-2d-matrix]
+* (MTF from 2d line or edge)[https://github.com/EllenWasbo/imageQCpy/wiki/Appendix-C:-MTF-calculations#mtf-from-2d-line-or-edge]
+* (MTF from 3d line)[https://github.com/EllenWasbo/imageQCpy/wiki/Appendix-C:-MTF-calculations#mtf-from-3d-line]
+* (MTF from circular edge)[https://github.com/EllenWasbo/imageQCpy/wiki/Appendix-C:-MTF-calculations#mtf-from-circular-edge]
 
 ## MTF from point in 2d matrix
 _[scripts/calculate_qc.py/def calculate_MTF_point]_
@@ -52,8 +56,8 @@ Read about others implementation of this principle for CT phantoms and iterative
 
 To minimize noise in the MTF measurements from circular edge there are several options that all can be used alone or in combination in imageQC:
 * [Sampling from more than one slice](https://github.com/EllenWasbo/imageQCpy/wiki/Appendix-C:-MTF-calculations#sampling-from-more-than-one-slice)
-* [Curvefitting of a smoothed LSF and subsequent correction of this smoothing](https://github.com/EllenWasbo/imageQCpy/wiki/Appendix-C:-MTF-calculations#curvefitting-of-LSF)
-* [Removing noise from the tails of LSF](https://github.com/EllenWasbo/imageQCpy/wiki/Appendix-C:-MTF-calculations#removing-noise-from-the-tails-of-LSF)
+* [Curvefitting of a smoothed LSF and subsequent correction of this smoothing](https://github.com/EllenWasbo/imageQCpy/wiki/Appendix-C:-MTF-calculations#curvefitting-of-lsf)
+* [Removing noise from the tails of LSF](https://github.com/EllenWasbo/imageQCpy/wiki/Appendix-C:-MTF-calculations#removing-noise-from-the-tails-of-lsf)
 
 ### Sampling from more than one slice
 Data from all marked images or all images (if none marked) are sampled together. If you want MTF slice by slice you will need to repeat for each image and keep only one image marked at the time.
