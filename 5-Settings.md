@@ -5,7 +5,7 @@ _[gui code in folder config and for settings manager gui: ui/settings.. (many fi
 
 The Settings manager can be used to view and edit [local settings](#local-settings-user-references) (specific to user) and [global settings](#global-settings-config-folder)) (available to multiple users through a shared config folder).
 [Watch startup demo-video in imageQC channel on youtube showing how local and global settings are saved.](https://youtu.be/7ZsV5jduXf8?si=Mu5v0PxWA1iOlCbI)
-![image](https://github.com/EllenWasbo/imageQCpy/assets/16964680/290efdfe-7497-45dc-9a7d-ae3faad6b62e)
+![image](https://github.com/EllenWasbo/imageQCpy/assets/16964680/e87a3ec5-2534-4e30-9daa-3e628ec84eb3)
 
 ## Local settings (User Preferences)
 The main purpose of the local settings is to give the system information about where to find the global settings = the config folder. The config folder can be shared between many users if located on a path available to all the users.
