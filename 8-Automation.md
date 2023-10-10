@@ -3,9 +3,7 @@
 WIKIDOC PDFONLY -->
 _[code in scripts/automation.py, ui/open_automation.py (dialog for running automation) and ui/settings_automation.py for automation settings]_
 
-Constancy controls have a repetitive nature. The Automation-template option is created to facilitate an effective analysis to minimize time spent on repetitive tasks.
-
-[Watch this video on the imageQC youtube channel to get an impression on how automation can be used.](https://youtu.be/ZFQDnkMCVf4?si=sU6-b0LWRIwf2aaa)
+Constancy controls have a repetitive nature. The Automation-template option is created to facilitate an effective analysis to minimize time spent on repetitive tasks. [Watch this video on the imageQC youtube channel to get an impression on how automation can be used.](https://youtu.be/ZFQDnkMCVf4?si=sU6-b0LWRIwf2aaa)
 
 * [Set up standardized test protocols at you labs](#set-up-test-protocols)
 * [Set up autoforwarding to an image server (optional)](#set-up-autoforwarding-to-an-image-server-optional)
