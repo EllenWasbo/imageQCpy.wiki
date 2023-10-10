@@ -4,7 +4,8 @@ WIKIDOC PDFONLY -->
 _[gui code in folder config and for settings manager gui: ui/settings.. (many files) ]_
 
 The Settings manager can be used to view and edit [local settings](#local-settings-user-references) (specific to user) and [global settings](#global-settings-config-folder)) (available to multiple users through a shared config folder).
-![image](https://user-images.githubusercontent.com/16964680/233841927-a07bb401-ae94-4fa4-875d-60b162f938ff.png)
+[Watch startup demo-video in imageQC channel on youtube showing how local and global settings are saved.](https://youtu.be/7ZsV5jduXf8?si=Mu5v0PxWA1iOlCbI)
+![image](https://github.com/EllenWasbo/imageQCpy/assets/16964680/290efdfe-7497-45dc-9a7d-ae3faad6b62e)
 
 ## Local settings (User Preferences)
 The main purpose of the local settings is to give the system information about where to find the global settings = the config folder. The config folder can be shared between many users if located on a path available to all the users.
@@ -41,6 +42,11 @@ Save tag patterns to rename subfolders and files based on DICOM header data. See
 ### Tag pattens sort
 Save tag patterns with a sort flag (ascending ar descending) to be reused for sorting images based on DICOM header data.
 
+### Digit templates
+This is used for configuring a simple version of text recognition for the purpose of reading text from QC savescreens on Siemens gamma cameras. It might work for other pixelated fonts too. More complex text recognition methods could have been used, but so far the ones I have found involve more complicated imports and installations/configuration possibly not available to all depending on how strict your IT-department is. So for now I've kept this simple to fulfil the one known purpose.
+
+[Watch demo-video in imageQC channel on youtube with tutorial on using such templates.](https://youtu.be/RGqG9ZPWPKs?si=ZeD3kwTyGCDCsl1s)
+
 ### Parameter sets / output
 Parameters for tests (e.g. ROI sizes, ROI postions, selected methods specific to each test) can be saved in parameter sets. 
 Output settings are also saved together with these parameters. The output settings define general settings for copy tables in GUI to clipboard 
@@ -69,3 +75,12 @@ Define parameterset and QuickTest template to define how to analyse the images, 
 
 **Templates vendor files**
 These templates are meant for vendor-report inputs. Define where to find the reports, type of report and output path.
+
+**Dashboard settings**
+Configure the url (host and port) for displaying trends from Automation results in dashboard. You may also configure displayed text and add your hospital logo.
+
+**Limits and plot templates**
+Configure tolerance limits and plot settings for the Automation results. The template is based on the headers found in the output files of the Automation templates. <br>
+If tolerance limits are violated this will be stated in the Automation log and also appended to a warning file if defined. The warning file, if on SharePoint, could be used with the ['Alert me'](https://support.microsoft.com/en-us/office/create-an-alert-to-get-notified-when-a-file-or-folder-changes-in-sharepoint-e5a79e7b-a146-46da-a9ef-d65409ba8918) functionality to trigger notifications to you or other users.<br>
+The plot settings can be used to set Y-range for the trendline using dashboard, group parameter together in one plot or hide parameters from the plot.
+
