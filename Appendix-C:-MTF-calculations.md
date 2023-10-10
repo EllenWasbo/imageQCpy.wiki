@@ -67,10 +67,10 @@ The edge spread function (ESF) is temporarly smoothed by a gaussian smoothing fi
 To remove noise from the tails of the discrete LSF one can fade out and cut the curve. The curve starts to fade out a distance (A x FWHM) from the center of LSF and fades gradually off an additional distance (B x FWHM). A and B is set by the user.
 
 ### Warning
-With a cylinder of air or cylinder in air: Note that with a very noisy image and/or edge enhancement you might get a cutoff in your signal for pixels supposed to have values lower than -1024. Watch the sorted pixel values to detect truncated signal (see illulstration) and don't use those results. The LSF will be asymmetric, though fitted to a symmetric double gaussian. The MTF will be underestimated. We tend to use the Teflon insert when cheching the MTF routinely.
+With a cylinder of air (or cylinder in air): Note that with a very noisy image and/or with edge enhancement you might get a cutoff in your signal for pixels supposed to have values lower than -1024. Watch the sorted pixel values to detect truncated signal (see illustration below) and don't use those results. The LSF will be asymmetric, though fitted to a symmetric double gaussian. The MTF will be underestimated. We tend to use the Teflon insert when checking the MTF routinely with this method.
 
-In this figure the white dots are sorted pixelvales for the air cylinder in Catphan imaged with thin slices and sharp filter. The image is noisy, but the noise is truncated in air for values lower than -1024 HU. The edge spread function is affected by this and the results should not be used.
-![airtruncated](https://cloud.githubusercontent.com/assets/16964680/21638143/525fd2b0-d26a-11e6-8e55-2d02c52e9bac.png)
+In the figure below the sorted pixelvales are plotted for the air cylinder in Catphan imaged with thin slices and sharp filter. The image is noisy, but the noise is truncated in air for values lower than -1024 HU. The edge spread function is affected by this and the results should not be used.
+![image](https://github.com/EllenWasbo/imageQCpy/assets/16964680/55ccbe32-2245-4e71-a368-9ea029f3563d)
 
 
 
