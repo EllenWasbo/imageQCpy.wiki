@@ -5,7 +5,10 @@ _[code in scripts/automation.py, ui/open_automation.py (dialog for running autom
 
 Constancy controls have a repetitive nature. The Automation-template option is created to facilitate an effective analysis to minimize time spent on repetitive tasks.
 
+[Watch this video on the imageQC youtube channel to get an impression on how automation can be used.](https://youtu.be/ZFQDnkMCVf4?si=sU6-b0LWRIwf2aaa)
+
 * [Set up standardized test protocols at you labs](#set-up-test-protocols)
+* [Set up autoforwarding to an image server (optional)](#set-up-autoforwarding-to-an-image-server-optional)
 * [Importing new DICOM files from image pool](#import-incoming-dicom-files)
 * [Creating automation templates for DICOM images](#automation-templates-for-dicom-images)
 * [Creating automation templates for reading vendor report files](#automation-templates-for-vendor-report-files)
@@ -14,6 +17,11 @@ Constancy controls have a repetitive nature. The Automation-template option is c
 ## Set up test protocols
 For all our labs where we perform constancy testing we prefer a locally defined test protocol instead of a vendor specific test protocol (if not mandatory). The results from the vendor specific test protocol (if any) may be harder to auto-forward to a path and we are in general forced to collecting these files using a memory stick which is quite cumbersome if you have many labs. To our experience the locally defined test protocols in clinical mode also perform quicker and the technicians performing the tests in between patients are more familiar to the clinical mode/workflow.
 
+For those labs where the constancy testing are performed weekly/monthly we prefer to have the test-patient popping up in the work-list from RIS as a reminder for the technicians to perform the test during the day. We have one test-patient defined and a study code for constancy testing. 
+
+## Set up autoforwarding to an image server (optional)
+With many labs it will save you a lot of time if all constancy control images are automatically forwarded to one pool of images. The manual alternative is to manually download/collect all images to one image pool. imageQC will still sort the images into folders for you.
+
 How we did this in Stavanger:
 
 We have a physics image server (type [Conquest DICOM server](https://ingenium.home.xs4all.nl/dicom.html)). All DICOM images for our constancy tests are sent to this image server which is set up to save these images based on DICOM header information (patient name in our case) to a specific path on that server. In the dicom.ini file we define
@@ -21,13 +29,13 @@ We have a physics image server (type [Conquest DICOM server](https://ingenium.ho
 `ImportConverter0  = ifequal "%V0010,0010[0,11]","KONSTANSTEST"; {mkdir C:\conquestdicomserver\data\Konstanskontroller\%i\; save to C:\conquestdicomserver\data\Konstanskontroller\%i\%o.dcm;destroy;}`
 
 We have also set up a batch script to auto-move from C: on this server to a network disk with our folder serving as our image pool of unsorted incoming images. The batch script (using [robocopy](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/robocopy)) is set to autorun using Windows Task Scheduler. 
-* For those labs where the constancy testing are performed weekly/monthly we prefer to have the test-patient poping up in the work-list from RIS as a reminder for the technicians to perform the test during the day. We have one test-patient defined and a study code for constancy testing. We use the Sectra PACS system and this study code is used for auto-forwarding the images to our physics image server node.
+* For labs using a test-patient in RIS, we use the Sectra PACS system and the constancy study code is used for auto-forwarding the images to our physics image server node.
 * For other labs without RIS-connection or where the reminder is considered not needed we set up sending of the images directly to our physics image server node.
 * For our Siemens gamma cameras with Auto QC we have tweeked the vendor specific protocol to send the images directly to our physics image server node. To read results from the savescreens try the predefined templates [(watch demo on youtube)](https://youtu.be/RGqG9ZPWPKs). Station name is not within the DICOM header of the savescreens so it is recommended to use specific test-patient id or name when running these tests if you have more than one camera. Also use the tag ImageComments to sort the different types of savescreens.
-* For our Siemens PET CT we collect the PDF reports using a memory stick from the daily tests approximately monthly and copy these files manually into the input folder of the automation template in imageQC.
+* For our Siemens PET CT we collect the PDF reports using a memory stick from the daily tests approximately monthly (autoforward is not possible) and copy these files manually into the input folder of the automation template in imageQC.
 
 ## Import incoming DICOM files
-When having set up the protocols to send images to the image pool as described above, imageQC comes into play to rename and sort those incoming images into the correct input paths defined for each automation template. The path to you image pool and other general configurable settings for automatic import of DICOM images is defined in Settings - Automation - Import settings.
+When having set up the protocols and gathered images in the image pool as described above, imageQC comes into play to rename and sort those incoming images into the correct input paths defined for each automation template. The path to your image pool (and other general configurable settings for automatic import of DICOM images) is defined in Settings - Automation - Import settings.
 
 The steps performed during the import process:
 * All files recognized as DICOM in the image pool will be renamed according to the naming template defined in the import settings. This makes it easier to handle the files later - knowing a bit of the content, not just a long cryptic name.
