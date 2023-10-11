@@ -56,9 +56,9 @@ Read about others implementation of this principle for CT phantoms and iterative
 * [_Takenaga et al, MTF measurement of CT images by use of a circular edge method with a logistic curve-fitting technique, Radiol Phys Technol (2015) 8:53-59_](http://www.ncbi.nlm.nih.gov/pubmed/25142743)
 
 To minimize noise in the MTF measurements from circular edge there are several options that all can be used alone or in combination in imageQC:
-* [Sampling from more than one slice](https://github.com/EllenWasbo/imageQCpy/wiki/Appendix-C:-MTF-calculations#sampling-from-more-than-one-slice)
-* [Curvefitting of a smoothed LSF and subsequent correction of this smoothing](https://github.com/EllenWasbo/imageQCpy/wiki/Appendix-C:-MTF-calculations#curvefitting-of-lsf)
-* [Removing noise from the tails of LSF](https://github.com/EllenWasbo/imageQCpy/wiki/Appendix-C:-MTF-calculations#removing-noise-from-the-tails-of-lsf)
+* [Sampling from more than one slice](#sampling-from-more-than-one-slice)
+* [Curvefitting of a smoothed LSF and subsequent correction of this smoothing](#curvefitting-of-lsf)
+* [Removing noise from the tails of LSF](#removing-noise-from-the-tails-of-lsf)
 
 ### Sampling from more than one slice
 Data from all marked images or all images (if none marked) are sampled together. If you want MTF slice by slice you will need to repeat for each image and keep only one image marked at the time.
