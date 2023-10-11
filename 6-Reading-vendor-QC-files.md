@@ -4,7 +4,7 @@ WIKIDOC PDFONLY -->
 _[code in scripts/read_vendor_QC_reports.py / gui in main window ui/ui_main_test_tabs_vendor.py]_
 
 Some vendors offer specified QC tests where some report file are generated. These reports contain information that could be extracted to follow trends. 
-Select "Read vendor file" next to the modality selector (top right corner of main window) and/or create automation templates to extract and append results to txt files that could be used to visualize trends (that visualization is not included in imageQC yet, use Excel or Power BI or.. whatever you like).
+Select "Read vendor file" next to the modality selector (top right corner of main window) and/or create automation templates to extract and append results to txt files. Extracting such parameters is useful for studying trend lines. Use the dashboard <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/globe.png?raw=true" height="30px" /> (or e.g. Excel) to plot the trend lines.
 
 For reading PDF reports the python package pdfplumber is used to find text.
 
