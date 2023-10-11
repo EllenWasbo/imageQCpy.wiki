@@ -58,13 +58,13 @@ Each modality now have a test called DICOM which extract values from the DICOM h
 Now available for all modalities, extracting mean and standard deviation from the ROIs.
 
 ### Calculations
-**Finding center of profile **- an algorithm that is used for quite a few tests. This algorithm is now less prone to noise (finding the largest group of values above the given threshold).
+**Finding center of profile**- an algorithm that is used for quite a few tests. This algorithm is now less prone to noise (finding the largest group of values above the given threshold).
 
 **CT - MTF from circular disc**
-•	Now using a circular ROI = better avoiding details from other structures within unimportant part of ROI.
-•	Finding optimized center based on heavily smoothed image = better especially on noisy data with low contrast
+- Now using a circular ROI = better avoiding details from other structures within unimportant part of ROI.
+- Finding optimized center based on heavily smoothed image = better especially on noisy data with low contrast
 
-**MTF from bead / point source **- Background ROI now rim rather than neighbour square with same size.
+**MTF from bead / point source**- Background ROI now rim rather than neighbour square with same size.
 
 ## Changes that might affect your established output
 
