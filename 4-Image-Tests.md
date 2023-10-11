@@ -113,7 +113,7 @@ MTF is calculated from slanted edge. Note that the position of the MTF-ROI may h
 To minimize effect of noise the LSF can be fitted to a double gaussian. The discrete MTF is still visualized to evaluate how well the fitting works. Also the tails of the LSF can be cut to reduce noise outside the edge in addition to set a narrow ROI width (slanted edge may restrict the narrowing of the ROI).
 
 Using smoothed curves for the sorted pixel values (edge spread function ESF) and extracting from this the smoothed line spread function (LSF) will degrade the true LSF. But the smoothing is performed with at known filter and are corrected for in the final modulation transfer function (MTF).
-<img src="https://user-images.githubusercontent.com/16964680/234820594-71129e60-c02b-410d-8fc4-a4beae135589.png">
+<img width="1000" src="https://user-images.githubusercontent.com/16964680/234820594-71129e60-c02b-410d-8fc4-a4beae135589.png">
 Read more about these methods in [Appendix C](Appendix-C-_-MTF-calculations)
 
 _**NPS**_<br>
