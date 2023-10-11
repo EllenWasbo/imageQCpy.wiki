@@ -56,7 +56,7 @@ _**Homogeneity**_<br>
 <td>
 Mean value and standard deviation is calculated for one central and four periferal circular ROIs at 12, 15, 18 and 21 o'clock. ROI radius and positions can be edited. The results table will show the mean values and the difference from center for the four periferal ROIs. The supplement table contain the standard deviations. <br>
 </td>
-<td><img src="https://user-images.githubusercontent.com/16964680/234792009-94c6e6be-cc13-4d2d-a2f9-3475254f371f.png"></td>
+<td><img width="200" src="https://user-images.githubusercontent.com/16964680/234792009-94c6e6be-cc13-4d2d-a2f9-3475254f371f.png"></td>
 </tr></table>
 
 _**Noise**_<br>
@@ -69,12 +69,12 @@ NB - please find the plot of the profiles used to calculate FWHM in the Results 
 <td><b>Axial slice thickness</b><br>
 CTP401/CTP404 and CTP682 have 23deg wire ramps to measure slice thickness for axial sequences. CTP682 (CatPhan 700) have only two horisontal ramps. Ignore the vertical results for this module.</td>
 <td>
-<img src="https://user-images.githubusercontent.com/16964680/234794592-571d6ccb-a2a4-4901-85e7-423e6bdd1ffe.png">
+<img width="200" src="https://user-images.githubusercontent.com/16964680/234794592-571d6ccb-a2a4-4901-85e7-423e6bdd1ffe.png">
 </td>
 </tr>
 <td><b>Helical slice thickness</b><br>
 CatPhan module CTP591 and the GE CT phantom have beaded ramps to measure slice thickness for helical series. For the CatPhan module the distance to these beaded ramps are for now hard coded. Please tell if this is not correct for CTP682 (CatPhan 700) or others. For the GE phantom the beads are not beads but drilled holes so a lower density is expected. The distance can be user defined.</td>
-<td><img src="https://user-images.githubusercontent.com/16964680/234796071-4bc2a079-906b-4a6d-9eb4-52052b968e8d.png"></td>
+<td><img width="200" src="https://user-images.githubusercontent.com/16964680/234796071-4bc2a079-906b-4a6d-9eb4-52052b968e8d.png"></td>
 </tr>
 </table>
 
@@ -113,7 +113,7 @@ MTF is calculated from slanted edge. Note that the position of the MTF-ROI may h
 To minimize effect of noise the LSF can be fitted to a double gaussian. The discrete MTF is still visualized to evaluate how well the fitting works. Also the tails of the LSF can be cut to reduce noise outside the edge in addition to set a narrow ROI width (slanted edge may restrict the narrowing of the ROI).
 
 Using smoothed curves for the sorted pixel values (edge spread function ESF) and extracting from this the smoothed line spread function (LSF) will degrade the true LSF. But the smoothing is performed with at known filter and are corrected for in the final modulation transfer function (MTF).
-<img width="1300" src="https://user-images.githubusercontent.com/16964680/234820594-71129e60-c02b-410d-8fc4-a4beae135589.png"><br>
+<img width="1200" src="https://user-images.githubusercontent.com/16964680/234820594-71129e60-c02b-410d-8fc4-a4beae135589.png"><br>
 Read more about these methods in [Appendix C](Appendix-C-_-MTF-calculations)
 
 _**NPS**_<br>
@@ -137,7 +137,7 @@ Structured Noise Index (SNI) is a measure of structured noise calculated from NP
 
 SNI is calculated for two large quadratic and six smaller quadratic ROIs defined in the paper by Nelson et al. The numbering of the ROIs are shown below.
 
-<div align="center"><img width="254" alt="image" src="https://user-images.githubusercontent.com/16964680/234800826-073a0486-2276-4555-b304-220ab8c78007.png"></div>
+<div align="center"><img width="400" alt="image" src="https://user-images.githubusercontent.com/16964680/234800826-073a0486-2276-4555-b304-220ab8c78007.png"></div>
 
 See also [this link about the SNI metric.](https://www.aapm.org/MedPhys30/articles/QCNuclearImaging.asp)
 
@@ -176,7 +176,7 @@ The spatial resolution can be calulated from
 * Point-source
 * Line-source
 With the point source one image only is considered. With the line source the software consider all images and exclude those with maximum value more than x % different from three highest max values found for all images. x is defined by the user (default is 10). Plot the 'Line source max z-profile' to see the images that were included. Read more about these methods in [Appendix C](Appendix-C-_-MTF-calculations).
-<img width="907" alt="image" src="https://user-images.githubusercontent.com/16964680/234808701-9ca28a6d-e85f-43a3-807a-6ebab8cc2225.png">
+<img width="1200" alt="image" src="https://user-images.githubusercontent.com/16964680/234808701-9ca28a6d-e85f-43a3-807a-6ebab8cc2225.png">
 
 _**Ring artifacts**_<br>
 This is an attempt to quantify ring artifacts by the largest difference from background of a radial profile. In [IAEA, Quality Assurance for SPECT systems, 2009](https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1394_web.pdf) it is proposed to estimate tomographic non-uniformity by the ‘contrast’ of a circular (ring) artefact with respect to the uniform background, for example, by plotting a profile and estimating the depth or height of the ‘notch’ created in the profile by the artefact. Instead of this proposed method imageQC proceed a little further by doing the same by plotting the summed radial profile.
@@ -197,6 +197,7 @@ The Results table display the found values from DICOM header and calculated valu
 
 _**Recovery curve**_<br>
 The test is mimicing the EARL accreditation image quality test to validate results locally. The sphere ROIs are found automatically and which images to include for background is found automatically. A few background ROIs are added by default. The list of background ROI positions can be edited and expanded. Plots to compare against the EARL1 and 2 tolerances are provided for quick test of results before sending to EARL.
+Read more about the validation of this test in [Appendix B](Appendix-B-_-Validation) 
 
 [Watch demo-video in imageQC channel on youtube.](https://www.youtube.com/watch?v=FegMRxrDPRk?version=3&vq=hd1080)
 
@@ -229,7 +230,7 @@ Test based on NEMA MS-5 2018 and ACR MR Quality Control Manual, 2015. Two ROIs a
 Slice thickness ACR = 1/10 * harmonic mean of FWHM upper and lower = 0.2 * upper * lower / (upper + lower)<br><br>
 FWHM will be calculated for the averaged profile within each ROI, max is found from medianfiltered profile. Please find the profile plots in the Results plot tab to validate the results.
 Center of phantom can be found automatically.
-<img width="1000" src="https://user-images.githubusercontent.com/16964680/234818596-9f4dd646-17ea-448f-8910-b2c903725796.png">
+<img width="1200" src="https://user-images.githubusercontent.com/16964680/234818596-9f4dd646-17ea-448f-8910-b2c903725796.png">
 
 _**MTF**_<br>
 For experimenting ....<br>
