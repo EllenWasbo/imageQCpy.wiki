@@ -4,7 +4,7 @@ WIKIDOC PDFONLY -->
 
 One of the ambitions with imageQC is to provide the user with the options to validate the results. The user may inspect the pixel values in the image, setting window levels, zooming and plotting profiles. The user may also select different plots that visualize the calculation process. imageQC is provided with the warranty that the programmer has done her best to get everything correct, but no warranty that everything works correctly and without bugs. As a user you are strongly encouraged to report issues to help us all to get it right.
 
-When adding or optimizing tests, litterture about the tests are studied to find the most accurate, robust, effective and userful methods. Optimization never ends, but if optimization result in changed output the users will be warned via the [commit messages](https://github.com/EllenWasbo/imageQCpy/blob/main/commit_messages.md)(~release notes).
+When adding or optimizing tests, litterture about the tests are studied to find the most accurate, robust, effective and userful methods. Optimization never ends, but if optimization result in changed output the users will be warned via the [commit messages](https://github.com/EllenWasbo/imageQCpy/blob/main/commit_messages.md) (as ~ release notes).
 
 In general, validation of tests are performed by comparing the intermediate calculations to expected outcomes.
 
