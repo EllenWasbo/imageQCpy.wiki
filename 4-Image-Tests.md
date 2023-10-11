@@ -22,7 +22,7 @@ The QuickTest option is created to test and output results from several tests at
 When the QuickTest option is selected the file list will display the testcode(s) (three letters) for all tests to run on each image. When the images are marked as you like all actual tests can be run by the play button in the QuickTest toolbar. In QuickTest mode no image will be tested unless they have been marked for testing.
 Right-click the file list to find different options for marking, selections and, with QuickTest, naming image or group. The naming can be used to indicate what type of image to expect and is used in header of QuickTest output (default naming is img1..., group1...).
 
-In real life, one or a few images might be missing on a bad day. Dummy images can be added <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/add_dummy.png?raw=true" height="30px" /> to ignore the missing images, but keeping the QuickTest-pattern. Position the dummy image where the missing image should have been and reload <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/refresh.png?raw=true" height="30px" />the QuickTest template to get set the saved template on the loaded images + dummies.
+In real life, one or a few images might be missing on a bad day. Dummy images can be added <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/add_dummy.png?raw=true" height="30px" /> to ignore the missing images, but keeping the QuickTest-pattern. Position the dummy image where the missing image should have been and reload <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/refresh.png?raw=true" height="30px" /> the QuickTest template.
 
 How QuickTest is used in Stavanger:
 
