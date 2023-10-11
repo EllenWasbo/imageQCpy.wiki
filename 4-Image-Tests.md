@@ -37,7 +37,7 @@ You may also save patterns as "Tag pattern - format" or import patterns from sav
 If you miss a DICOM tag in the list of available tags, you can add tags in [Settings > Config folder > DICOM tags](5-Settings#dicom-tags).<br>
 To plot numeric values found with this test, select the tag to plot in the tag list and select the Results plot tab.<br>
 [Watch demo-video in imageQC channel on youtube.](https://www.youtube.com/watch?v=BO9zPEvo4r4?version=3&vq=hd1080)
-<div align="center"><img width="347" alt="image" src="https://user-images.githubusercontent.com/16964680/234781153-a738b3f4-35bd-4ccc-9788-1ece598b7cbc.png"></div>
+<div align="center"><img width="500" alt="image" src="https://user-images.githubusercontent.com/16964680/234781153-a738b3f4-35bd-4ccc-9788-1ece598b7cbc.png"></div>
 
 _**ROI**_<br>
 Get average, standard deviation, min and max from defined ROIs. With one ROI you will have all the values available (average and standard deviation in the Results table and min/max in the Supplement table). With multiple ROIs you can choose one of the values (avg, std, min or max) to get for each ROIs in the Result table and one value for the Supplement table. With multiple ROIs there are to options to choose for the shapes: 1) all ROIs having the same shape as defined for the single ROI or 2) define each ROI individually as rectangles. Use the arrow in the ROI table toolbar to get the 1) center position of the ROI from the last mouseclick position in the image or 2) the zoomed area as ROI shape (zoom to the region you want to use as ROI and then click the arrow).
@@ -56,7 +56,7 @@ _**Homogeneity**_<br>
 <td>
 Mean value and standard deviation is calculated for one central and four periferal circular ROIs at 12, 15, 18 and 21 o'clock. ROI radius and positions can be edited. The results table will show the mean values and the difference from center for the four periferal ROIs. The supplement table contain the standard deviations. <br>
 </td>
-<td><img width="200" src="https://user-images.githubusercontent.com/16964680/234792009-94c6e6be-cc13-4d2d-a2f9-3475254f371f.png"></td>
+<td><img width="250" src="https://user-images.githubusercontent.com/16964680/234792009-94c6e6be-cc13-4d2d-a2f9-3475254f371f.png"></td>
 </tr></table>
 
 _**Noise**_<br>
@@ -69,12 +69,12 @@ NB - please find the plot of the profiles used to calculate FWHM in the Results 
 <td><b>Axial slice thickness</b><br>
 CTP401/CTP404 and CTP682 have 23deg wire ramps to measure slice thickness for axial sequences. CTP682 (CatPhan 700) have only two horisontal ramps. Ignore the vertical results for this module.</td>
 <td>
-<img width="200" src="https://user-images.githubusercontent.com/16964680/234794592-571d6ccb-a2a4-4901-85e7-423e6bdd1ffe.png">
+<img width="250" src="https://user-images.githubusercontent.com/16964680/234794592-571d6ccb-a2a4-4901-85e7-423e6bdd1ffe.png">
 </td>
 </tr>
 <td><b>Helical slice thickness</b><br>
 CatPhan module CTP591 and the GE CT phantom have beaded ramps to measure slice thickness for helical series. For the CatPhan module the distance to these beaded ramps are for now hard coded. Please tell if this is not correct for CTP682 (CatPhan 700) or others. For the GE phantom the beads are not beads but drilled holes so a lower density is expected. The distance can be user defined.</td>
-<td><img width="200" src="https://user-images.githubusercontent.com/16964680/234796071-4bc2a079-906b-4a6d-9eb4-52052b968e8d.png"></td>
+<td><img width="250" src="https://user-images.githubusercontent.com/16964680/234796071-4bc2a079-906b-4a6d-9eb4-52052b968e8d.png"></td>
 </tr>
 </table>
 
@@ -135,9 +135,7 @@ The correction will be performed by first fitting the image center (optional) to
 _**SNI**_<br>
 Structured Noise Index (SNI) is a measure of structured noise calculated from NPS. The test is based on the works by [_Nelson et al., J Nucl Med 2014; 55:169-174_](https://www.ncbi.nlm.nih.gov/pubmed/24212975)
 
-SNI is calculated for two large quadratic and six smaller quadratic ROIs defined in the paper by Nelson et al. The numbering of the ROIs are shown below.
-
-<div align="center"><img width="400" alt="image" src="https://user-images.githubusercontent.com/16964680/234800826-073a0486-2276-4555-b304-220ab8c78007.png"></div>
+SNI is calculated for two large quadratic and six smaller quadratic ROIs defined in the paper by Nelson et al. There is also an option to set a grid of equally sized ROIs and SNI max, median and mean is calculated. 
 
 See also [this link about the SNI metric.](https://www.aapm.org/MedPhys30/articles/QCNuclearImaging.asp)
 
