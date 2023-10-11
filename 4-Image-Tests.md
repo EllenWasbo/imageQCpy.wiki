@@ -79,7 +79,7 @@ CatPhan module CTP591 and the GE CT phantom have beaded ramps to measure slice t
 </table>
 
 _**MTF**_<br>
-MTF can be calculated from bead, wire or circular edge. Read more about these methods in [Appendix C](https://github.com/EllenWasbo/imageQCpy/wiki/Appendix-C:-MTF-calculations)
+MTF can be calculated from bead, wire or circular edge. Read more about these methods in [Appendix C](Appendix-C-_-MTF-calculations)
 
 Note that the position of the MTF-ROI may have an extra offset or the center of the ROI may be found from the maximum value in the image (useful for finding the bead/wire automatically).
 
@@ -150,7 +150,7 @@ The spatial resolution can be calulated from
 * Two perpendicular point sources
 
 For all source types the centering of the ROI can be found automatically.
-Read more about these methods in [Appendix C](https://github.com/EllenWasbo/imageQCpy/wiki/Appendix-C:-MTF-calculations)
+Read more about these methods in [Appendix C](Appendix-C-_-MTF-calculations)
 
 _**Scan speed / Whole body uniformity**_<br>
 Plot the longitudinal profile for a whole body scan with source attached to the detector. The profile can be averaged over a given width and gaussian filtered to remove noise.
@@ -175,7 +175,7 @@ _**Spatial resolution**_<br>
 The spatial resolution can be calulated from
 * Point-source
 * Line-source
-With the point source one image only is considered. With the line source the software consider all images and exclude those with maximum value more than x % different from three highest max values found for all images. x is defined by the user (default is 10). Plot the 'Line source max z-profile' to see the images that were included. Read more about these methods in [Appendix C](https://github.com/EllenWasbo/imageQCpy/wiki/Appendix-C:-MTF-calculations).
+With the point source one image only is considered. With the line source the software consider all images and exclude those with maximum value more than x % different from three highest max values found for all images. x is defined by the user (default is 10). Plot the 'Line source max z-profile' to see the images that were included. Read more about these methods in [Appendix C](Appendix-C-_-MTF-calculations).
 <img width="907" alt="image" src="https://user-images.githubusercontent.com/16964680/234808701-9ca28a6d-e85f-43a3-807a-6ebab8cc2225.png">
 
 _**Ring artifacts**_<br>
