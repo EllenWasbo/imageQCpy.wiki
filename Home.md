@@ -155,3 +155,5 @@ The ambitions for imageQC
 [Download user manual as pdf](https://dl.orangedox.com/lvIT5LGsAj6nZ3UlYl).
 
 And find demo videos on [youtube channel imageQC](https://www.youtube.com/@imageQC/playlists)
+
+The software is licensed under the terms of [GPL v2](http://choosealicense.com/licenses/gpl-2.0/) which include the text 'BECAUSE THE PROGRAM IS LICENSED FREE OF CHARGE, THERE IS NO WARRANTY FOR THE PROGRAM .... THE ENTIRE RISK AS TO THE QUALITY AND PERFORMANCE OF THE PROGRAM IS WITH YOU'. So no warranty, but with a promise that I have done my best and will continue optimize it in the foreseeable future.
