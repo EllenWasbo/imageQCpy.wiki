@@ -114,7 +114,7 @@ To minimize effect of noise the LSF can be fitted to a double gaussian. The disc
 
 Using smoothed curves for the sorted pixel values (edge spread function ESF) and extracting from this the smoothed line spread function (LSF) will degrade the true LSF. But the smoothing is performed with at known filter and are corrected for in the final modulation transfer function (MTF).
 <img src="https://user-images.githubusercontent.com/16964680/234820594-71129e60-c02b-410d-8fc4-a4beae135589.png">
-Read more about these methods in [Appendix C](https://github.com/EllenWasbo/imageQCpy/wiki/Appendix-C:-MTF-calculations)
+Read more about these methods in [Appendix C](Appendix-C-_-MTF-calculations)
 
 _**NPS**_<br>
 Noise Power Spectrum is calculated from ROIs distributed on a quadratic area. The size of each ROI can be set and the total number of ROIs to analyse (setting the size of the quadratic area side length by number of ROIs).
