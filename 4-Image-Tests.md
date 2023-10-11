@@ -229,7 +229,7 @@ Test based on NEMA MS-5 2018 and ACR MR Quality Control Manual, 2015. Two ROIs a
 Slice thickness ACR = 1/10 * harmonic mean of FWHM upper and lower = 0.2 * upper * lower / (upper + lower)<br><br>
 FWHM will be calculated for the averaged profile within each ROI, max is found from medianfiltered profile. Please find the profile plots in the Results plot tab to validate the results.
 Center of phantom can be found automatically.
-<img src="https://user-images.githubusercontent.com/16964680/234818596-9f4dd646-17ea-448f-8910-b2c903725796.png">
+<img width="1000" src="https://user-images.githubusercontent.com/16964680/234818596-9f4dd646-17ea-448f-8910-b2c903725796.png">
 
 _**MTF**_<br>
 For experimenting ....<br>
