@@ -146,8 +146,9 @@ The spatial resolution can be calulated from
 * Point-source
 * One line-source
 * Two perpendicular point sources
+* edge
 
-For all source types the centering of the ROI can be found automatically.
+For all methods except for the edge method, the centering of the ROI can be found automatically.
 Read more about these methods in [Appendix C](Appendix-C-_-MTF-calculations)
 
 _**Scan speed / Whole body uniformity**_<br>
