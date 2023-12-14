@@ -13,13 +13,14 @@ These are the current vendor specific files that imageQC can read:
 * [Siemens CT Constancy and Daily QC reports (pdf)](#siemens-ct-reports)
 * Siemens PET-CT Daily QC (pdf) + Siemens PET-MR Daily QC (xml)
 * Reading and analysing energy spectrum curves exported from Siemens gamma camera to get energy resolution (not quite a vendor QC file, but this was regarded the best spot for this analysis).
+* [Philips MR ACR test (pdf)](#philips-mr-acr-test)
 
 Not fully tested yet / coming soonish:
 * GE Xray QAP test (txt)
 
 Planned for:
 * GE mammography (txt)
-* Philips MR ACR test (pdf)
+
 
 ## Siemens CT reports
 These parameters are read from the reports:
@@ -37,3 +38,7 @@ Tested on English and Norwegian files - please tell to include other languages -
 For Intevo, unlike the “standard” CTs, tests at different kVs and collimations are performed. In general imageQC will extract the results for 130 kV and full collimation. (Noise – two last tests, Homogeneity – test 3 and 6, MTF – 3 first tests).
 
 The older Symbia has not been included due to time to end of life for this older machine. The IDL version can read these files.
+
+## Philips MR ACR test (pdf)
+The test is meant for the weekly reports, but may also read the same results from other types of reports if similar structured text. 
+These parameters are read from the reports: date, test type (weekly or other), table position, center frequency, transmit gain, phantom size (geometric accuracy for Slice 5, top-bottom/left-right/Diag-UL/Diag-UR), high contrast horizontally/vertically 1mm and 0.9mm, low contrast # resolved for the slices.
