@@ -127,13 +127,14 @@ _**Variance image**_<br>
 Calculate a variance image to reveal artifacts in the image. Adjust the ROI size to find artifacts of different sizes and ignore outer edges of the image by including less than 100% of the image. The variance image will be found in the Result image tab. Min, max and median variance are listed in the Results table.
 
 ## Mammo tests
-(Included from v3.0.6 - not yet fully validated against established methods)
+(Included from v3.0.6)
 The methods described below are based on [European guidelines for quality assurance in breast cancer screening and diagnosis - Fourth edition supplements (2013)](https://op.europa.eu/en/publication-detail/-/publication/4e74ee9b-df80-4c91-a5fb-85efb0fdda2b).
 
 _**SDNR**_<br>
 Signal-difference-to-noise ratio (SDNR) extract average and standard deviation from a central (signal) and four surrounding ROIs (background). If Auto center is used, an object will be searched for, optionally ignoring an outer rim of specified width (default 30mm). If the found object has a width of 10 +/- 2mm it will be regarded as the expected object. 
 
 _**Homogeneity**_<br>
+(Not yet fully validated against established methods)<br>
 Homogeneity per pixel and pr ROIs are calculated according to the European guidelines (see above). Please find the different options to display in the Result image tab using the dropdown list. Also be aware that the window level of the image can be temporarly adjusted from the toolbar figure options (Images, etc. - set min and max and colormap).
 
 _**Ghost**_<br>
