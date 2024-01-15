@@ -140,6 +140,13 @@ Homogeneity per pixel and pr ROIs are calculated according to the European guide
 _**Ghost**_<br>
 Three ROIs will be placed relative to the left or right image border according to the distances given in the ROI table. Calculations as described in the European guidelines (see above).
 
+_**MTF**_<br>
+Share algorithms with Xray MTF test except for frequencies tabulated are 1, 2, 3, 4, 5 cy/mm.
+
+_**NPS**_<br>
+Share algorithms with Xray NPS test.
+
+
 ## NM planar tests
 _**Uniformity**_<br>
 Calculate uniformity according to NEMA NU-1 2007.
