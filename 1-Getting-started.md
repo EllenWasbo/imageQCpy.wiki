@@ -11,7 +11,7 @@ WIKIDOC PDFONLY -->
 ## Exe file
 
 It is recommended to run the Python version to better report errors, but if that is not an option or too unfamiliar to you, please feel free to use the exe version. The exe version will not be updated as frequent as the Python version so that would be another drawback to consider.
-Download [v3.0.3](https://dl.orangedox.com/7ESb3KSMCbjMPzsR1s), unzip and run imageQC.exe from the imageQC folder.
+Download [v3.0.6](https://dl.orangedox.com/me6gEdjIOOzRw1P1F3), unzip and run imageQC.exe from the imageQC folder.
 
 ## Install the python package
 From [Code](https://github.com/EllenWasbo/imageQCpy) press the Code button and find the link to download the zip in the dropdown menu (or clone the repository if you are familiar with that). 
