@@ -33,7 +33,9 @@ Now, if you have Anaconda and Spyder you should delete the lines about PyQt5 and
 ```bash
 pip install -e .
 ```
-(If warnings about pytq5: `pip uninstall pyqt5` and possibly `pip uninstall matplotlib`)
+(If you did not remove pyqt5 from setup.cfg and get warnings about pytq5 try: `pip uninstall pyqt5` and possibly `pip uninstall matplotlib`)
+(If trouble starting spyder after this and uninstall pyqt5 fails to fix this problem you could open another cmd.exe and create another virtual environment f.x. called 'spy' and ```conda install spyder```. You could then start spyder from this by typing spyder. At least that is how I have ended up for some computers where I have messed up and are not competent enough to solve the problem.)
+
 On my hospital computer I need to [edit the .condarc file](https://conda.io/projects/conda/en/latest/user-guide/configuration/use-condarc.html) to set the proxy_servers settings before running pip install -e .
 
 To run the application:
