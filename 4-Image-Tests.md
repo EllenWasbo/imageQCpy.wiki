@@ -134,8 +134,10 @@ _**SDNR**_<br>
 Signal-difference-to-noise ratio (SDNR) extract average and standard deviation from a central (signal) and four surrounding ROIs (background). If Auto center is used, an object will be searched for, optionally ignoring an outer rim of specified width (default 30mm). If the found object has a width of 10 +/- 2mm it will be regarded as the expected object. 
 
 _**Homogeneity**_<br>
-(Not yet fully validated against established methods)<br>
 Homogeneity per pixel and pr ROIs are calculated according to the European guidelines (see above). Please find the different options to display in the Result image tab using the dropdown list. Also be aware that the window level of the image can be temporarly adjusted from the toolbar figure options (Images, etc. - set min and max and colormap).
+
+_**ROI right/left**_<br>
+Place an ROI at specified distance (in mm) relative to left or right image border. Differs from the standard ROI test where ROIs are defined relative to center of image or a specified offset.
 
 _**Ghost**_<br>
 Three ROIs will be placed relative to the left or right image border according to the distances given in the ROI table. Calculations as described in the European guidelines (see above).
