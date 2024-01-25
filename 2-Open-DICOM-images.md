@@ -13,6 +13,8 @@ You can also open DICOM images by drag and drop files onto the file list. (Might
 
 Use the checkbox "Append" (top toolbar) to set whether the new files should be appended to the list of already opened images or replace them.
 
+imageQC will switch to the modality defined in the DICOM header of the first selected image. If the modality is type Xray, but with a slice thickness given in the DICOM header, CT modality is assumed (typically CBCT). If the modality is type NM with a slice thickness, SPECT is assumed.
+
 ## Advanced selection of files based on DICOM header
 With this option a dialog will open where you may select a folder that contain DICOM images. All images will then be sorted into groups defined by the DICOM header tag pattern. The groups will be listed in the groups list and the images for the selected group will be listed in the image list. The images will be displayed in list by DICOM header information as defined per modality in Settings - DICOM tags - Special tag patterns - File_list_display (same as used in File list in main window if "Format pattern" is selected in the "List files as" dropdown menu).
 
