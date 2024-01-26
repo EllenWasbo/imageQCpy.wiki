@@ -18,5 +18,5 @@ Intrinsic calibration at a short distance, as it is performed on Siemens gamma c
 <img width="1200" src="https://github.com/EllenWasbo/imageQCpy/assets/16964680/2c5bf2ce-739f-4214-92ce-69f0ed384e8d">
 
 ## PET - recovery curves
-For EARL accreditation image results are sent for validation of recovery coefficients. imageQC offer the option to validate the images before uploading the images to the accreditation portal. The results from imageQC were compared to the results found in the online portal for our local PET scanner. SUVmean and SUVpeak results were very similar to results calculated by EARL (differences within 1-2%).
+For EARL accreditation image results are sent for validation of recovery coefficients. imageQC offer the option to validate the images before uploading the images to the accreditation portal. The results from imageQC were compared to the results found in the online portal for our local PET scanner. SUVmean and SUVpeak results were very similar to results calculated by EARL (differences within 1-2%). Changes were made to the method of calculating SUVpeak from v3.0.7 of imageQC. Earlier versions may show discrepancies to SUVpeak calculated by EARL. The method used and discribed by EARL is now replicated by imageQC.
 <img width="1200" src="https://github.com/EllenWasbo/imageQCpy/assets/16964680/739b6168-382b-4237-b8ab-b0aa011a2b18">
