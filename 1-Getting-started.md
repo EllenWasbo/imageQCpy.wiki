@@ -25,14 +25,14 @@ This is how I prefer running the code. If you are not allowed to create a virtua
 Start a project in PyCharm to activate a virtual environment or if using Anaconda start the cmd.exe Prompt:
 
 ```bash
-conda create --name viQC python=3.9.7
+conda create --name viQC
 conda activate viQC
 ```
 Change directory to the folder above the folder called src.
 ```bash
 cd <to the folder above folder src>
 ```
-Now, if you have use Spyder with Anaconda you should consider deleting the lines about PyQt5 and matplotlib from the file setup.cfg from the folder above src. (This depend probably also on which version of Anaconda you are on).
+Now, if you use Spyder with Anaconda you should consider deleting the lines about PyQt5 and matplotlib from the file setup.cfg from the folder above src. (This depend probably also on which version of Anaconda you are on).
 ```bash
 pip install -e .
 ```
