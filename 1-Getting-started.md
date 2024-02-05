@@ -22,14 +22,17 @@ To reduce the size of the folder you could delete the imageQCpy-main/tests folde
 ## Run the python code in dedicated virtual environment
 This is how I prefer running the code. If you are not allowed to create a virtual environment or have other issues with this option due to restrictions on your hospital computer - try the [other options below](#run-the-python-code-without-dedicated-virtual-environment).
 
-If using Anaconda start the cmd.exe Prompt:
+Start a project in PyCharm to activate a virtual environment or if using Anaconda start the cmd.exe Prompt:
 
 ```bash
 conda create --name viQC python=3.9.7
 conda activate viQC
+```
+Change directory to the folder above the folder called src.
+```bash
 cd <to the folder above folder src>
 ```
-Now, if you have Anaconda and Spyder you should delete the lines about PyQt5 and matplotlib from the file setup.cfg from the folder above src. Edit setup.cfg in e.g. notepad. Or you could try and see if the code below give any warnings and then uninstall pyqt5 and matplotlib after that.
+Now, if you have use Spyder with Anaconda you should consider deleting the lines about PyQt5 and matplotlib from the file setup.cfg from the folder above src. (This depend probably also on which version of Anaconda you are on).
 ```bash
 pip install -e .
 ```
