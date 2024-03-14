@@ -152,7 +152,7 @@ The ambitions for imageQC
  * extract specified DICOM-header data
 * extract data from vendor QC reports (.pdf, .xml, .txt files)
 
-[Download user manual as pdf](https://dl.orangedox.com/lvIT5LGsAj6nZ3UlYl).
+[Download user manual as pdf](https://www.dropbox.com/s/sz62zje2wwepxd0/imageQCpy_user_manual.pdf?dl=0).
 
 And find demo videos on [youtube channel imageQC](https://www.youtube.com/@imageQC/playlists)
 
