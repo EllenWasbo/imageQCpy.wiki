@@ -30,7 +30,10 @@ The second (right) toolbar:
 * <img src="https://github.com/EllenWasbo/imageQCpy/blob/v3.0.8_temp/src/imageQC/icons/projections.png?raw=true" height="30px" /> Projections tool are made for tomographic images and generate intensity projections (average or maximum) from the images and if any results per image can be found in the results table, these can be displayed along with this AIP or MIP. Useful for displaying mAs or CTDI profile for CT images when studying behavior of automatic exposure control. Images will automatically be sorted by the z-position.
 ![image](https://github.com/EllenWasbo/imageQCpy/assets/16964680/c9ea6eaa-fb9d-4f46-9a39-fda846e60c01)
 
-
+* <img src="https://github.com/EllenWasbo/imageQCpy/blob/v3.0.8_temp/src/imageQC/icons/profile.png?raw=true" height="30px" /> Activate the profile tool to be able to draw a line in the image and the pixel value profile for this will pop up in a new window.
+* <img src="https://github.com/EllenWasbo/imageQCpy/blob/v3.0.8_temp/src/imageQC/icons/sigma.png?raw=true" height="30px" /> <img src="https://github.com/EllenWasbo/imageQCpy/blob/v3.0.8_temp/src/imageQC/icons/xmean.png?raw=true" height="30px" /> Activate this tool to display a sum or an average of the selected images.
+* <img src="https://github.com/EllenWasbo/imageQCpy/blob/v3.0.8_temp/src/imageQC/icons/edit.png?raw=true" height="30px" /> Edit annotations (font size, line thickness, turn on/off annotations, turn on/off axis).
+* <img src="https://github.com/EllenWasbo/imageQCpy/blob/v3.0.8_temp/src/imageQC/icons/layout_maximg.png?raw=true" height="30px" /> <img src="https://github.com/EllenWasbo/imageQCpy/blob/v3.0.8_temp/src/imageQC/icons/layout_resetimg.png?raw=true" height="30px" /> Set layout to maximize the image. Note also that all blue lines are dragable to adjust the size of different panels.
 
 ## Edit DICOM header display
 Some essential information from the DICOM header will always be read into memory (e.g. modality, frame number if multiframe, pixel size, image shape and more).
