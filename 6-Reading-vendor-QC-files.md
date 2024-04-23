@@ -15,8 +15,6 @@ These are the current vendor specific files that imageQC can read:
 * Reading and analysing energy spectrum curves exported from Siemens gamma camera to get energy resolution (not quite a vendor QC file, but this was regarded the best spot for this analysis).
 * [Philips MR ACR test (pdf)](#philips-mr-acr-test)
 * GE Xray QAP test (txt)
-
-Planned for:
 * GE mammography (txt)
 
 
