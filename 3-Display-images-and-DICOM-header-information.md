@@ -2,12 +2,17 @@
 <h1 class="breakbefore">###_WIKIDOC_TITLE_###</h1>
 WIKIDOC PDFONLY -->
 
-* Edit image display
-* Edit DICOM header display
+* [Edit image display](https://github.com/EllenWasbo/imageQCpy/wiki/3-Display-images-and-DICOM-header-information#edit-image-display)
+* [Edit DICOM header display](https://github.com/EllenWasbo/imageQCpy/wiki/3-Display-images-and-DICOM-header-information#edit-dicom-header-display)
 
 ![image](https://github.com/EllenWasbo/imageQCpy/assets/16964680/e1321ddd-a9df-4624-b6ce-caaf83e3b5d6)
 
 ## Edit image display
+### Edit window level
+By default the window level is set to the window level settings defined in the DICOM header. The pixel value histogram will display the frequency of pixel values and can be used to limit the window level for optimal contrast using the sliders.
+* <img src="https://github.com/EllenWasbo/imageQCpy/blob/v3.0.8_temp/src/imageQC/icons/minmax.png?raw=true" height="30px" /> Set window level to min/max in image.
+* <img src="https://github.com/EllenWasbo/imageQCpy/blob/v3.0.8_temp/src/imageQC/icons/range.png?raw=true" height="30px" /> Set window level to average +/- one stdev from the image.
+To select a specific region of the image to set the window level above, use <img src="https://github.com/EllenWasbo/imageQCpy/blob/v3.0.8_temp/src/imageQC/icons/rectangle.png?raw=true" height="30px" /> from the toolbar above the image to define the region of interest.
 
 ## Edit DICOM header display
 Some essential information from the DICOM header will always be read into memory (e.g. modality, frame number if multiframe, pixel size, image shape and more).
