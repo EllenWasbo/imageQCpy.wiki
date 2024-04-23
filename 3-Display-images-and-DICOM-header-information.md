@@ -12,7 +12,20 @@ WIKIDOC PDFONLY -->
 By default the window level is set to the window level settings defined in the DICOM header. The pixel value histogram will display the frequency of pixel values and can be used to limit the window level for optimal contrast using the sliders.
 * <img src="https://github.com/EllenWasbo/imageQCpy/blob/v3.0.8_temp/src/imageQC/icons/minmax.png?raw=true" height="30px" /> Set window level to min/max in image.
 * <img src="https://github.com/EllenWasbo/imageQCpy/blob/v3.0.8_temp/src/imageQC/icons/range.png?raw=true" height="30px" /> Set window level to average +/- one stdev from the image.
+
 To select a specific region of the image to set the window level above, use <img src="https://github.com/EllenWasbo/imageQCpy/blob/v3.0.8_temp/src/imageQC/icons/rectangle.png?raw=true" height="30px" /> from the toolbar above the image to define the region of interest.
+
+* <img src="https://github.com/EllenWasbo/imageQCpy/blob/v3.0.8_temp/src/imageQC/icons/fileDCM.png?raw=true" height="30px" /> Will set window level back to the window level settings defined in the DICOM header (if found).
+* <img src="https://github.com/EllenWasbo/imageQCpy/blob/v3.0.8_temp/src/imageQC/icons/edit.png?raw=true" height="30px" /> Open a dialog box to set window level by numbers.
+
+Selecting the "Lock WL" will set the same window level for each image displayed after set.
+
+### Edit view
+The first (left) toolbar above the image have standard buttons from the matplotlib library. Read more about these in [here](https://matplotlib.org/3.2.2/users/navigation_toolbar.html)
+
+The second (right) toolbar:
+* <img src="https://github.com/EllenWasbo/imageQCpy/blob/v3.0.8_temp/src/imageQC/icons/refresh.png?raw=true" height="30px" /> Force refresh of image if needed.
+* <img src="https://github.com/EllenWasbo/imageQCpy/blob/v3.0.8_temp/src/imageQC/icons/colorbar.png?raw=true" height="30px" /> Select colorbar for the image from a typical list. A longer list of colormaps can be found from the "Figure options" button in the left toolbar (tab "Images, etc.", Colormap).
 
 ## Edit DICOM header display
 Some essential information from the DICOM header will always be read into memory (e.g. modality, frame number if multiframe, pixel size, image shape and more).
