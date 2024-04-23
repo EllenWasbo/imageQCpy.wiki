@@ -26,6 +26,10 @@ The first (left) toolbar above the image have standard buttons from the matplotl
 The second (right) toolbar:
 * <img src="https://github.com/EllenWasbo/imageQCpy/blob/v3.0.8_temp/src/imageQC/icons/refresh.png?raw=true" height="30px" /> Force refresh of image if needed.
 * <img src="https://github.com/EllenWasbo/imageQCpy/blob/v3.0.8_temp/src/imageQC/icons/colorbar.png?raw=true" height="30px" /> Select colorbar for the image from a typical list. A longer list of colormaps can be found from the "Figure options" button in the left toolbar (tab "Images, etc.", Colormap).
+* <img src="https://github.com/EllenWasbo/imageQCpy/blob/v3.0.8_temp/src/imageQC/icons/rectangle.png?raw=true" height="30px" /> Activate this rectangle tool to define a rectangular part of the image for setting window level or when defining ROIs in test ROI or Num.
+* <img src="https://github.com/EllenWasbo/imageQCpy/blob/v3.0.8_temp/src/imageQC/icons/projections.png?raw=true" height="30px" /> Projections tool are made for tomographic images and generate intensity projections (average or maximum) from the images and if any results per image can be found in the results table, these can be displayed along with this AIP or MIP. Useful for displaying mAs or CTDI profile for CT images when studying behavior of automatic exposure control. Images will automatically be sorted by the z-position.
+
+
 
 ## Edit DICOM header display
 Some essential information from the DICOM header will always be read into memory (e.g. modality, frame number if multiframe, pixel size, image shape and more).
