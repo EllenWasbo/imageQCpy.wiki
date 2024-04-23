@@ -2,6 +2,14 @@
 <h1 class="breakbefore">###_WIKIDOC_TITLE_###</h1>
 WIKIDOC PDFONLY -->
 
+* Edit image display
+* Edit DICOM header display
+
+![image](https://github.com/EllenWasbo/imageQCpy/assets/16964680/e1321ddd-a9df-4624-b6ce-caaf83e3b5d6)
+
+## Edit image display
+
+## Edit DICOM header display
 Some essential information from the DICOM header will always be read into memory (e.g. modality, frame number if multiframe, pixel size, image shape and more).
 
 In Settings <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/gears.png?raw=true" width="30px" /> under DICOM tags you can edit how imageQC interpret and use the DICOM tags. Read more about this in [Settings](https://github.com/EllenWasbo/imageQCpy/wiki/5-Settings).
