@@ -26,9 +26,9 @@ WIKIDOC CONFIG -->
 	tr.topborder td { border-top: 1px solid #ccc; }
 	table td { font-family: Verdana,Geneva,sans-serif; font-size: 15pt; vertical-align: top; padding: 5px; }
 
-	h1 { page-break-before: always; font-size: 26.6px; }
-	h2 { margin-top: 3ex; font-size: 20px; }
-	h3 { margin-top: 3ex; font-size: 13.3px}
+	h1 { page-break-before: always; font-size: 30px; }
+	h2 { margin-top: 3ex; font-size: 24px; }
+	h3 { margin-top: 3ex; font-size: 20px}
 
 	table.datafifo td, table.combinedtime td { border:1px solid grey; text-align: center;}
 	table.datafifo td:first-child { text-align: left; }
