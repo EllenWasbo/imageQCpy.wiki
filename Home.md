@@ -148,10 +148,10 @@ The ambitions for imageQC
 * having flexible visualization options to facilitate troubleshooting
 * options to save test-settings and output-settings to automate repetitive tasks (both fully automated and semi automated with options to manual input)
 * tool to handle DICOM-related issues
- * rename DICOM-files based on header content
- * move DICOM-files into folders based on header content
- * move DICOM-files out of nested folders
- * extract specified DICOM-header data
+  * rename DICOM-files based on header content
+  * move DICOM-files into folders based on header content
+  * move DICOM-files out of nested folders
+  * extract specified DICOM-header data
 * extract data from vendor QC reports (.pdf, .xml, .txt files)
 
 [Download user manual as pdf](https://www.dropbox.com/s/sz62zje2wwepxd0/imageQCpy_user_manual.pdf?dl=0).
