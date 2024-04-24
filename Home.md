@@ -28,7 +28,7 @@ WIKIDOC CONFIG -->
 
 	h1 { page-break-before: always; font-size: 26.6px; }
 	h2 { margin-top: 3ex; font-size: 20px; }
-	h3 { margin-top: 3ex; 13.3px}
+	h3 { margin-top: 3ex; font-size: 13.3px}
 
 	table.datafifo td, table.combinedtime td { border:1px solid grey; text-align: center;}
 	table.datafifo td:first-child { text-align: left; }
