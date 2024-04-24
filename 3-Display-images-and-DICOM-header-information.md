@@ -2,8 +2,8 @@
 <h1 class="breakbefore">###_WIKIDOC_TITLE_###</h1>
 WIKIDOC PDFONLY -->
 
-* [Edit image display](https://github.com/EllenWasbo/imageQCpy/wiki/3-Display-images-and-DICOM-header-information#edit-image-display)
-* [Edit DICOM header display](https://github.com/EllenWasbo/imageQCpy/wiki/3-Display-images-and-DICOM-header-information#edit-dicom-header-display)
+* [Edit image display](#edit-image-display)
+* [Edit DICOM header display](#edit-dicom-header-display)
 
 ![image](https://github.com/EllenWasbo/imageQCpy/assets/16964680/e1321ddd-a9df-4624-b6ce-caaf83e3b5d6)
 
