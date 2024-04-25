@@ -10,13 +10,13 @@ WIKIDOC PDFONLY -->
 ## Edit image display
 ### Edit window level
 By default the window level is set to the window level settings defined in the DICOM header. The pixel value histogram will display the frequency of pixel values and can be used to limit the window level for optimal contrast using the sliders.
-* <img src="https://github.com/EllenWasbo/imageQCpy/blob/v3.0.8/src/imageQC/icons/minmax.png?raw=true" height="30px" /> Set window level to min/max in image.
-* <img src="https://github.com/EllenWasbo/imageQCpy/blob/v3.0.8/src/imageQC/icons/range.png?raw=true" height="30px" /> Set window level to average +/- one stdev from the image.
+* <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/minmax.png?raw=true" height="30px" /> Set window level to min/max in image.
+* <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/range.png?raw=true" height="30px" /> Set window level to average +/- one stdev from the image.
 
-To select a specific region of the image to set the window level above, use <img src="https://github.com/EllenWasbo/imageQCpy/blob/v3.0.8/src/imageQC/icons/rectangle.png?raw=true" height="30px" /> from the toolbar above the image to define the region of interest.
+To select a specific region of the image to set the window level above, use <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/rectangle.png?raw=true" height="30px" /> from the toolbar above the image to define the region of interest.
 
-* <img src="https://github.com/EllenWasbo/imageQCpy/blob/v3.0.8/src/imageQC/icons/fileDCM.png?raw=true" height="30px" /> Will set window level back to the window level settings defined in the DICOM header (if found).
-* <img src="https://github.com/EllenWasbo/imageQCpy/blob/v3.0.8/src/imageQC/icons/edit.png?raw=true" height="30px" /> Open a dialog box to set window level by numbers.
+* <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/fileDCM.png?raw=true" height="30px" /> Will set window level back to the window level settings defined in the DICOM header (if found).
+* <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/edit.png?raw=true" height="30px" /> Open a dialog box to set window level by numbers.
 
 Selecting the "Lock WL" will set the same window level for each image displayed after set.
 
@@ -24,16 +24,16 @@ Selecting the "Lock WL" will set the same window level for each image displayed 
 The first (left) toolbar above the image have standard buttons from the matplotlib library. Read more about these in [here](https://matplotlib.org/3.2.2/users/navigation_toolbar.html)
 
 The second (right) toolbar:
-* <img src="https://github.com/EllenWasbo/imageQCpy/blob/v3.0.8/src/imageQC/icons/refresh.png?raw=true" height="30px" /> Force refresh of image if needed.
-* <img src="https://github.com/EllenWasbo/imageQCpy/blob/v3.0.8/src/imageQC/icons/colorbar.png?raw=true" height="30px" /> Select colorbar for the image from a typical list. A longer list of colormaps can be found from the "Figure options" button in the left toolbar (tab "Images, etc.", Colormap).
-* <img src="https://github.com/EllenWasbo/imageQCpy/blob/v3.0.8/src/imageQC/icons/rectangle.png?raw=true" height="30px" /> Activate this rectangle tool to define a rectangular part of the image for setting window level or when defining ROIs in test ROI or Num.
-* <img src="https://github.com/EllenWasbo/imageQCpy/blob/v3.0.8/src/imageQC/icons/projections.png?raw=true" height="30px" /> Projections tool are made for tomographic images and generate intensity projections (average or maximum) from the images and if any results per image can be found in the results table, these can be displayed along with this AIP or MIP. Useful for displaying mAs or CTDI profile for CT images when studying behavior of automatic exposure control. Images will automatically be sorted by the z-position.
+* <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/refresh.png?raw=true" height="30px" /> Force refresh of image if needed.
+* <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/colorbar.png?raw=true" height="30px" /> Select colorbar for the image from a typical list. A longer list of colormaps can be found from the "Figure options" button in the left toolbar (tab "Images, etc.", Colormap).
+* <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/rectangle.png?raw=true" height="30px" /> Activate this rectangle tool to define a rectangular part of the image for setting window level or when defining ROIs in test ROI or Num.
+* <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/projections.png?raw=true" height="30px" /> Projections tool are made for tomographic images and generate intensity projections (average or maximum) from the images and if any results per image can be found in the results table, these can be displayed along with this AIP or MIP. Useful for displaying mAs or CTDI profile for CT images when studying behavior of automatic exposure control. Images will automatically be sorted by the z-position.
 ![image](https://github.com/EllenWasbo/imageQCpy/assets/16964680/c9ea6eaa-fb9d-4f46-9a39-fda846e60c01)
 
-* <img src="https://github.com/EllenWasbo/imageQCpy/blob/v3.0.8/src/imageQC/icons/profile.png?raw=true" height="30px" /> Activate the profile tool to be able to draw a line in the image and the pixel value profile for this will pop up in a new window.
-* <img src="https://github.com/EllenWasbo/imageQCpy/blob/v3.0.8/src/imageQC/icons/sigma.png?raw=true" height="30px" /> <img src="https://github.com/EllenWasbo/imageQCpy/blob/v3.0.8/src/imageQC/icons/xmean.png?raw=true" height="30px" /> Activate this tool to display a sum or an average of the selected images.
-* <img src="https://github.com/EllenWasbo/imageQCpy/blob/v3.0.8/src/imageQC/icons/edit.png?raw=true" height="30px" /> Edit annotations (font size, line thickness, turn on/off annotations, turn on/off axis).
-* <img src="https://github.com/EllenWasbo/imageQCpy/blob/v3.0.8/src/imageQC/icons/layout_maximg.png?raw=true" height="30px" /> <img src="https://github.com/EllenWasbo/imageQCpy/blob/v3.0.8/src/imageQC/icons/layout_resetimg.png?raw=true" height="30px" /> Set layout to maximize the image. Note also that all blue lines are dragable to adjust the size of different panels.
+* <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/profile.png?raw=true" height="30px" /> Activate the profile tool to be able to draw a line in the image and the pixel value profile for this will pop up in a new window.
+* <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/sigma.png?raw=true" height="30px" /> <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/xmean.png?raw=true" height="30px" /> Activate this tool to display a sum or an average of the selected images.
+* <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/edit.png?raw=true" height="30px" /> Edit annotations (font size, line thickness, turn on/off annotations, turn on/off axis).
+* <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/layout_maximg.png?raw=true" height="30px" /> <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/layout_resetimg.png?raw=true" height="30px" /> Set layout to maximize the image. Note also that all blue lines are dragable to adjust the size of different panels.
 
 ## Edit DICOM header display
 Some essential information from the DICOM header will always be read into memory (e.g. modality, frame number if multiframe, pixel size, image shape and more).
