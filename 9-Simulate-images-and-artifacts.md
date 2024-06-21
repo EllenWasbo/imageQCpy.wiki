@@ -16,4 +16,6 @@ Another example where the original signal of an image is set to zero and then ad
 
 ![image](https://github.com/EllenWasbo/imageQCpy/assets/16964680/58b99327-a119-4a7a-b4ed-8ca2c41532e1)
 
+Giving no name to the artifacts will cause auto generated names. When editing the artifact settings, the name will be updated unless given a name that do not start with the geometric shape (circle, ring or rectangle). If given a specific name this will be kept when editing the settings unless the name is manually edited.
+
 (Artifacts will be ignored for the projection tool.)
