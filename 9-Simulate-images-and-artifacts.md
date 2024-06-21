@@ -5,14 +5,13 @@ _[code in scripts/artifacts.py and ui/ui_dialogs.py]_
 
 From the File menu: Add/manage simulated artifacts..-
 
-Artifacts can be added to the currently active image or all loaded images. The artifacts can be useful for testing aspect of specific tests and test settings.
+Artifacts can be added to the currently active image or all loaded images. The artifacts can be useful for testing aspect of specific tests and test settings. Artifacts and how these are applied to a set of images can be saved for reuse.
 
 Artifacts can be generated as geometric shapes (circle/rectangle) with given value and with a given smoothing. The artifacts can be applied to the image by adding the value to the current pixel values or multiplying the image by the given value. One may also add noise as poisson noise based on the current pixel values. Multiple artifacts can be applied to the same image. For example one may first multiply the image by zero within a large rectangel and then add some value to a optionally smoothed shape, and then again apply noise and/or some extra geometrically shaped details.
 
-Image below with example of a circular artifact simulating an issue with a PMT for a gamma camera.
-![image](https://github.com/EllenWasbo/imageQCpy/assets/16964680/2691a2ac-6072-4175-b3ba-9564cb7ef7a4)
+Image below with example of a gamma camera image where the original pixel values are erased by multiplying with zero, then added value 1000 to the same area, adding poisson noise and adding circular artifact with smooth edges multiplying by value 0.92 (gradually closer to 1.0 at the border). This could simulate an issue with a PMT for the gamma camera.
+![image](https://github.com/EllenWasbo/imageQCpy/assets/16964680/a89f8563-5a09-42e9-863e-4b9c075edff4)
 
-Another example where the original signal of an image is set close to zero (multiplying twice with 0.001) and then adding two simulated line sources with different resolution. To view all added artifacts press the "View list..." button to see the parameters. Copying the text in this list to a Notepad and then copy the header (form x_offset ....) and the values to clipboard gives the opportunity to load these artifacts later.
-![image](https://github.com/EllenWasbo/imageQCpy/assets/16964680/4a0a2aba-2cdf-45e2-865b-7ca6da688bac)
+Another example where the original signal of an image is set to zero and then adding two simulated line sources with different resolution (gaussian blur) and then added noise. (Note that the value 1 will always be added to the image before adding noise to avoid values too close to negative and NaN while generating the poisson noise.)
 
 (Artifacts will be ignored for the projection tool.)
