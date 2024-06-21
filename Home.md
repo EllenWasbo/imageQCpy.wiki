@@ -152,6 +152,7 @@ The ambitions for imageQC
   * move DICOM-files into folders based on header content
   * move DICOM-files out of nested folders
   * extract specified DICOM-header data
+* options to simulate images and image artifacts to validate results with known input 
 * extract data from vendor QC reports (.pdf, .xml, .txt files)
 
 [Download user manual as pdf](https://www.dropbox.com/s/sz62zje2wwepxd0/imageQCpy_user_manual.pdf?dl=0).
