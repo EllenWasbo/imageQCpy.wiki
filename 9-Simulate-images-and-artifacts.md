@@ -14,4 +14,6 @@ Image below with example of a gamma camera image where the original pixel values
 
 Another example where the original signal of an image is set to zero and then adding two simulated line sources with different resolution (gaussian blur) and then added noise. (Note that the value 1 will always be added to the image before adding noise to avoid values too close to negative and NaN while generating the poisson noise.)
 
+![image](https://github.com/EllenWasbo/imageQCpy/assets/16964680/58b99327-a119-4a7a-b4ed-8ca2c41532e1)
+
 (Artifacts will be ignored for the projection tool.)
