@@ -106,7 +106,7 @@ CatPhan module CTP401 or CTP404 is used to measure the distance between the air 
 
 ## Xray tests
 _**Homogeneity**_<br>
-Circular ROIs are placed in center of image and in center of each quadrant where mean and standard deviation is calculated. Optionally define the position of the quadrant rois relative to image border.
+Circular ROIs are placed in center of image and in center of each quadrant where mean and standard deviation is calculated. Optionally define the position of the quadrant rois relative to image border. Alternatively use the flatfield method as for [Mammography](#mammo-tests).
 
 _**Noise**_<br>
 A rectangle covering user specified % of the image to calculated mean and standard deviation (noise).
@@ -201,7 +201,8 @@ _**Spatial resolution**_<br>
 The spatial resolution can be calulated from
 * Point-source
 * Line-source
-With the point source one image only is considered. With the line source the software consider all images and exclude those with maximum value more than x % different from three highest max values found for all images. x is defined by the user (default is 10). Plot the 'Line source max z-profile' to see the images that were included. Read more about these methods in [Appendix C](Appendix-C-_-MTF-calculations).
+* Line source with sliding window
+With the point source one image only is considered. With the line source the software consider all images and exclude those with maximum value more than x % different from three highest max values found for all images. When using the sliding window method a user defined (odd) number of images is used to calculate the line source and listed per image (center image in each stack). Plot the 'Line source max z-profile' to see the images that were included. Read more about these methods in [Appendix C](Appendix-C-_-MTF-calculations).
 <img width="1200" alt="image" src="https://user-images.githubusercontent.com/16964680/234808701-9ca28a6d-e85f-43a3-807a-6ebab8cc2225.png">
 
 _**Ring artifacts**_<br>
@@ -226,6 +227,9 @@ The test is mimicing the EARL accreditation image quality test to validate resul
 Read more about the validation of this test in [Appendix B](Appendix-B-_-Validation) 
 
 [Watch demo-video in imageQC channel on youtube.](https://www.youtube.com/watch?v=FegMRxrDPRk?version=3&vq=hd1080)
+
+_**Spatial resolution**_<br>
+Same options as for [SPECT](#spect-tests)
 
 ## MR tests
 _**SNR**_<br>
