@@ -8,7 +8,7 @@ _[code in scripts/calculate_roi.py and scripts/calculate_qc.py, gui in ui/ui_mai
 * [General tests (available for all modalities)](#general-tests)
 * [CT tests](#ct-tests)
 * [Xray tests](#xray-tests)
-* [Mammo tests](#mammo-tests)
+* [Mammo tests](4_3-mammo-tests)
 * [NM planar tests](4_4-nm-planar-tests)
 * [SPECT tests](4_5-SPECT-tests)
 * [PET tests](4_6-PET-tests)
@@ -130,29 +130,4 @@ _**Variance image**_<br>
 Calculate a variance image to reveal artifacts in the image. Adjust the ROI size to find artifacts of different sizes. Note that the outer rim equal to the ROI size will be ignored, i.e. ignoring ROIs not fully inside the defined area (percentage of the full image dimensions). The variance image will be found in the Result image tab. Min, max and median variance are listed in the Results table.
 
 Variance pr ROI map is available from test Homogeneity flatfield/Mammo, but the variance image differ in being calculated for one ROI per pixel. In the flatfield test, a variance image is calculated per ROI and averaged to find the variance pr ROI map as defined in [European guidelines for quality assurance in breast cancer screening and diagnosis - Fourth edition supplements (2013)](https://op.europa.eu/en/publication-detail/-/publication/4e74ee9b-df80-4c91-a5fb-85efb0fdda2b). This publication refer to papers, that describe a variance image, not an average variance pr ROI. 
-
-## Mammo tests
-(Included from v3.0.6)
-The methods described below are based on [European guidelines for quality assurance in breast cancer screening and diagnosis - Fourth edition supplements (2013)](https://op.europa.eu/en/publication-detail/-/publication/4e74ee9b-df80-4c91-a5fb-85efb0fdda2b).
-
-_**SDNR**_<br>
-Signal-difference-to-noise ratio (SDNR) extract average and standard deviation from a central (signal) and four surrounding ROIs (background). If Auto center is used, an object will be searched for, optionally ignoring an outer rim of specified width (default 30mm). If the found object has a width of 10 +/- 2mm it will be regarded as the expected object. 
-
-_**Homogeneity**_<br>
-Homogeneity per pixel and pr ROIs are calculated according to the European guidelines (see above). Please find the different options to display in the Result image tab using the dropdown list. Also be aware that the window level of the image can be temporarly adjusted from the toolbar figure options (Images, etc. - set min and max and colormap).
-
-_**Variance image**_<br>
-Similar to the same test in Xray mode, but with the option to mask pixels having the maximum value.
-
-_**ROI right/left**_<br>
-Place an ROI at specified distance (in mm) relative to left or right image border. Differs from the standard ROI test where ROIs are defined relative to center of image or a specified offset.
-
-_**Ghost**_<br>
-Three ROIs will be placed relative to the left or right image border according to the distances given in the ROI table. Calculations as described in the European guidelines (see above).
-
-_**MTF**_<br>
-Share algorithms with Xray MTF test except for frequencies tabulated are 1, 2, 3, 4, 5 cy/mm.
-
-_**NPS**_<br>
-Share algorithms with Xray NPS test.
 
