@@ -223,24 +223,3 @@ _**Ring artifacts**_<br>
 This is an attempt to quantify ring artifacts by the largest difference from background of a radial profile. In [IAEA, Quality Assurance for SPECT systems, 2009](https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1394_web.pdf) it is proposed to estimate tomographic non-uniformity by the ‘contrast’ of a circular (ring) artefact with respect to the uniform background, for example, by plotting a profile and estimating the depth or height of the ‘notch’ created in the profile by the artefact. Instead of this proposed method imageQC proceed a little further by doing the same by plotting the summed radial profile.
 
 The user can set the start and stop distance from center for the radial profile. Center will always be image center as the ring artifacts will be related to the isocenter. The user can also set gaussian smoothing of the image before extracting the radial profile and/or gaussian smoothing of the radial profile before calculating the largest negative and positive differences from background. The background subtraction is performed by linear fit (trend removal) or subtracting the mean value.
-
-## PET tests
-_**Homogeneity**_<br>
-Mean values are calculated for one central and four periferal circular ROIs at 12, 15, 18 and 21 o'clock. Also the difference in % from mean of means are calculated. ROI radius and positions can be edited. Please find the plot of % differences for each ROI in the Results plot tab.
-
-_**Cross Calibration**_<br>
-Use images of a water phantom filled with F18. The software will read the injected activity from the DICOM header together with the time of activity and scan start. Images will be sorted by slice position during calculation and autoselection of slizes is possible setting a percentage within FWHM of the z-profile (assuming images outside the phantom is included). The included slices are visualized in Results plot showing average Bq/ml within the ROI.
-The Results table display the found values from DICOM header and calculated values as shown below.
-
-<img alt="image" src="https://user-images.githubusercontent.com/16964680/234811758-f5aabee1-5d6e-4b15-ab7a-c7fe0154bf1c.png">
-
-[Watch demo-video in imageQC channel on youtube.](https://www.youtube.com/watch?v=9ttQTeb4ygI?version=3&vq=hd1080)
-
-_**Recovery curve**_<br>
-The test is mimicing the EARL accreditation image quality test to validate results locally. The sphere ROIs are found automatically and which images to include for background is found automatically. A few background ROIs are added by default. The list of background ROI positions can be edited and expanded. Plots to compare against the EARL1 and 2 tolerances are provided for quick test of results before sending to EARL.
-Read more about the validation of this test in [Appendix B](Appendix-B-_-Validation) 
-
-[Watch demo-video in imageQC channel on youtube.](https://www.youtube.com/watch?v=FegMRxrDPRk?version=3&vq=hd1080)
-
-_**Spatial resolution**_<br>
-Same options as for [SPECT](#spect-tests)
