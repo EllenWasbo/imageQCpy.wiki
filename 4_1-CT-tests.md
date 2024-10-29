@@ -5,6 +5,13 @@ WIKIDOC PDFONLY -->
 * [Homogeneity](#homogeneity)
 * [Noise](#noise)
 * [Slice thickness](#slice-thickness)
+* [Modulation transfer function (MTF)](#mtf)
+* [Task based transfer function (TTF)](#ttf)
+* [CT number linearity](#ct-number-linearity)
+* [HU in water](#hu-water)
+* [Ring artifacts](#ring-artifacts)
+* [Noise Power Spectrum (NPS)](#nps)
+* [Dimensions](#dimensions)
 
 ## Homogeneity
 <table><tr>
@@ -43,17 +50,17 @@ If you are using the bead option with sharp kernels inspect the xy-profiles to c
 ## TTF
 Calculate task based MTF (TTF) using the circular edge method for multiple cylindrical material inserts at once. Define the ROIs at materials similar to the CT number test.
 
-_**CT number linearity**_<br>
+## CT number linearity
 Calculate mean value in user-defined ROIs. The material, size, position and density can be set by the user. The mean values are plotted against the user-defined density. The defined positions sets a search ROI and then the center of the cylinders is fine-tuned based on the sum of all (or selected) images. This fine-tuning can optionally be avoided. You can find predefined tables of ROIs for typical phantoms from the import button <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/import.png?raw=true" height="30px" />.
 
-_**HU water**_<br>
+## HU water
 For this test the avarage HU in a circular ROI in a water phantom can be found.
 
-_**Ring artifacts**_<br>
+## Ring artifacts
 This is an attempt to quantify ring artifacts by the largest difference from background of a radial profile. The user can set the start and stop distance from center for the radial profile. Center will always be image center as the ring artifacts will be related to the isocenter. The user can also set gaussian smoothing of the image before extracting the radial profile and/or gaussian smoothing of the radial profile before calculating the largest negative and positive differences from background. The background subtraction is performed by linear fit (trend removal) or subtracting the mean value.
 
-_**NPS**_<br>
+## NPS
 Noise Power Spectrum is calculated from ROIs at a given distance from center. See fx ICRU87 for more details on how this is calculated. The user can set the ROI size, number of ROIs and distance from center. The user can also add smoothing to the NPS curve (careful) and set the sampling frequncy of the curve. There is also an option to plot the average of NPS for all slices or to have the results slice by slice.
 
-_**Dimensions**_<br>
+## Dimensions
 CatPhan module CTP401 or CTP404 is used to measure the distance between the air and Teflon rods. The actual distance is 50mm. Also the diagonal distance is calculated (actual distance=sqrt(2*50mm^2)=70.71mm).
