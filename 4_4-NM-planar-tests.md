@@ -5,7 +5,7 @@ WIKIDOC PDFONLY -->
 * [Uniformity](#uniformity)
 * [Structured Noise Index (SNI)](#sni)
 * [Spatial resolution](#spatial-resolution)
-* [Scan speed / Whole body uniformity](#scan-speed-whole-body-uniformity)
+* [Scan speed / Whole body uniformity](#scan-speed--whole-body-uniformity)
 * [Bar phantom](#bar-phantom)
 
 ## Uniformity
