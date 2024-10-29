@@ -7,7 +7,7 @@ _[code in scripts/calculate_roi.py and scripts/calculate_qc.py, gui in ui/ui_mai
  * [Using QuickTest](#using-quicktest)
 * [General tests (available for all modalities)](#general-tests)
 * [CT tests](#ct-tests)
-* [Xray tests](#xray-tests)
+* [Xray tests](4_2-xray-tests)
 * [Mammo tests](4_3-mammo-tests)
 * [NM planar tests](4_4-nm-planar-tests)
 * [SPECT tests](4_5-SPECT-tests)
@@ -103,31 +103,4 @@ Noise Power Spectrum is calculated from ROIs at a given distance from center. Se
 
 _**Dimensions**_<br>
 CatPhan module CTP401 or CTP404 is used to measure the distance between the air and Teflon rods. The actual distance is 50mm. Also the diagonal distance is calculated (actual distance=sqrt(2*50mm^2)=70.71mm).
-
-## Xray tests
-_**Homogeneity**_<br>
-Circular ROIs are placed in center of image and in center of each quadrant where mean and standard deviation is calculated. Optionally define the position of the quadrant rois relative to image border. Alternatively use the flatfield method as for [Mammography](#mammo-tests).
-
-_**Noise**_<br>
-A rectangle covering user specified % of the image to calculated mean and standard deviation (noise).
-
-_**MTF**_<br>
-MTF is calculated from slanted edge. Note that the position of the MTF-ROI may have an extra offset or you may apply auto dect edges (rectangular object expected).
-
-To minimize effect of noise the LSF can be fitted to a double gaussian. The discrete MTF is still visualized to evaluate how well the fitting works. Also the tails of the LSF can be cut to reduce noise outside the edge in addition to set a narrow ROI width (slanted edge may restrict the narrowing of the ROI).
-
-Using smoothed curves for the sorted pixel values (edge spread function ESF) and extracting from this the smoothed line spread function (LSF) will degrade the true LSF. But the smoothing is performed with at known filter and are corrected for in the final modulation transfer function (MTF).
-<img width="1200" src="https://user-images.githubusercontent.com/16964680/234820594-71129e60-c02b-410d-8fc4-a4beae135589.png"><br>
-Read more about these methods in [Appendix C](Appendix-C-_-MTF-calculations)
-
-_**NPS**_<br>
-Noise Power Spectrum is calculated from ROIs distributed on a quadratic area. The size of each ROI can be set and the total number of ROIs to analyse (setting the size of the quadratic area side length by number of ROIs).
-
-_**STP**_<br>
-STP = Signal Transfer Properties. Use this test to control that pixel values are proportional to dose. Currently there are no option to linearize images (as we always manage to get linear images from the equipment we have). You might put the linearizition option on the wish-list by posting it as an [Issue](https://github.com/EllenWasbo/imageQCpy/issues).
-
-_**Variance image**_<br>
-Calculate a variance image to reveal artifacts in the image. Adjust the ROI size to find artifacts of different sizes. Note that the outer rim equal to the ROI size will be ignored, i.e. ignoring ROIs not fully inside the defined area (percentage of the full image dimensions). The variance image will be found in the Result image tab. Min, max and median variance are listed in the Results table.
-
-Variance pr ROI map is available from test Homogeneity flatfield/Mammo, but the variance image differ in being calculated for one ROI per pixel. In the flatfield test, a variance image is calculated per ROI and averaged to find the variance pr ROI map as defined in [European guidelines for quality assurance in breast cancer screening and diagnosis - Fourth edition supplements (2013)](https://op.europa.eu/en/publication-detail/-/publication/4e74ee9b-df80-4c91-a5fb-85efb0fdda2b). This publication refer to papers, that describe a variance image, not an average variance pr ROI. 
 
