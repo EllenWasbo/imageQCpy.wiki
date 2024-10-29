@@ -127,7 +127,9 @@ _**STP**_<br>
 STP = Signal Transfer Properties. Use this test to control that pixel values are proportional to dose. Currently there are no option to linearize images (as we always manage to get linear images from the equipment we have). You might put the linearizition option on the wish-list by posting it as an [Issue](https://github.com/EllenWasbo/imageQCpy/issues).
 
 _**Variance image**_<br>
-Calculate a variance image to reveal artifacts in the image. Adjust the ROI size to find artifacts of different sizes and ignore outer edges of the image by including less than 100% of the image. The variance image will be found in the Result image tab. Min, max and median variance are listed in the Results table.
+Calculate a variance image to reveal artifacts in the image. Adjust the ROI size to find artifacts of different sizes. Note that the outer rim equal to the ROI size will be ignored, i.e. ignoring ROIs not fully inside the defined area (percentage of the full image dimensions). The variance image will be found in the Result image tab. Min, max and median variance are listed in the Results table.
+
+Variance pr ROI map is available from test Homogeneity flatfield/Mammo, but the variance image differ in being calculated for one ROI per pixel. In the flatfield test, a variance image is calculated per ROI and averaged to find the variance pr ROI map as defined in [European guidelines for quality assurance in breast cancer screening and diagnosis - Fourth edition supplements (2013)](https://op.europa.eu/en/publication-detail/-/publication/4e74ee9b-df80-4c91-a5fb-85efb0fdda2b). This publication refer to papers, that describe a variance image, not an average variance pr ROI. 
 
 ## Mammo tests
 (Included from v3.0.6)
@@ -138,6 +140,9 @@ Signal-difference-to-noise ratio (SDNR) extract average and standard deviation f
 
 _**Homogeneity**_<br>
 Homogeneity per pixel and pr ROIs are calculated according to the European guidelines (see above). Please find the different options to display in the Result image tab using the dropdown list. Also be aware that the window level of the image can be temporarly adjusted from the toolbar figure options (Images, etc. - set min and max and colormap).
+
+_**Variance image**_<br>
+Similar to the same test in Xray mode, but with the option to mask pixels having the maximum value.
 
 _**ROI right/left**_<br>
 Place an ROI at specified distance (in mm) relative to left or right image border. Differs from the standard ROI test where ROIs are defined relative to center of image or a specified offset.
