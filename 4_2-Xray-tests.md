@@ -1,3 +1,37 @@
 <!-- WIKIDOC PDFONLY
 <h1 class="breakbefore">###_WIKIDOC_TITLE_###</h1>
 WIKIDOC PDFONLY -->
+
+* [Homogeneity](#homogeneity)
+* [Noise](#noise)
+* [Modulation transfer function (MTF)](#mtf)
+* [Noise Power Spectrum (NPS)](#nps)
+* [Signal transfer properties (STP)](#stp) 
+* [Variance image](#variance-image)
+
+## Homogeneity
+Circular ROIs are placed in center of image and in center of each quadrant where mean and standard deviation is calculated. Optionally define the position of the quadrant rois relative to image border. Alternatively use the flatfield method as for [Mammography](#mammo-tests).
+
+## Noise
+A rectangle covering user specified % of the image to calculated mean and standard deviation (noise).
+
+## MTF
+MTF is calculated from slanted edge. Note that the position of the MTF-ROI may have an extra offset or you may apply auto dect edges (rectangular object expected).
+
+To minimize effect of noise the LSF can be fitted to a double gaussian. The discrete MTF is still visualized to evaluate how well the fitting works. Also the tails of the LSF can be cut to reduce noise outside the edge in addition to set a narrow ROI width (slanted edge may restrict the narrowing of the ROI).
+
+Using smoothed curves for the sorted pixel values (edge spread function ESF) and extracting from this the smoothed line spread function (LSF) will degrade the true LSF. But the smoothing is performed with at known filter and are corrected for in the final modulation transfer function (MTF).
+<img width="1200" src="https://user-images.githubusercontent.com/16964680/234820594-71129e60-c02b-410d-8fc4-a4beae135589.png"><br>
+Read more about these methods in [Appendix C](Appendix-C-_-MTF-calculations)
+
+## NPS
+Noise Power Spectrum is calculated from ROIs distributed on a quadratic area. The size of each ROI can be set and the total number of ROIs to analyse (setting the size of the quadratic area side length by number of ROIs).
+
+## STP
+STP = Signal Transfer Properties. Use this test to control that pixel values are proportional to dose. Currently there are no option to linearize images (as we always manage to get linear images from the equipment we have). You might put the linearizition option on the wish-list by posting it as an [Issue](https://github.com/EllenWasbo/imageQCpy/issues).
+
+## Variance image
+Calculate a variance image to reveal artifacts in the image. Adjust the ROI size to find artifacts of different sizes. Note that the outer rim equal to the ROI size will be ignored, i.e. ignoring ROIs not fully inside the defined area (percentage of the full image dimensions). The variance image will be found in the Result image tab. Min, max and median variance are listed in the Results table.
+
+Variance pr ROI map is available from test Homogeneity flatfield/Mammo, but the variance image differ in being calculated for one ROI per pixel. In the flatfield test, a variance image is calculated per ROI and averaged to find the variance pr ROI map as defined in [European guidelines for quality assurance in breast cancer screening and diagnosis - Fourth edition supplements (2013)](https://op.europa.eu/en/publication-detail/-/publication/4e74ee9b-df80-4c91-a5fb-85efb0fdda2b). This publication refer to papers, that describe a variance image, not an average variance pr ROI. 
+
