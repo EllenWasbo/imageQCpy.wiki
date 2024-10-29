@@ -7,6 +7,7 @@ _[code in scripts/calculate_qc.py]_
 * [MTF from point in 2d matrix](#mtf-from-point-in-2d-matrix)
 * [MTF from 2d line or edge](#mtf-from-2d-line-or-edge)
 * [MTF from 3d line](#mtf-from-3d-line)
+* [MTF from 3d edge - z-resolution](#mtf-from-3d-edge)
 * [MTF from circular edge](#mtf-from-circular-edge)
 
 ## MTF from point in 2d matrix
@@ -34,11 +35,25 @@ The 2d image of a slanted line or edge is used to calculate MTF for different mo
 ## MTF from 3d line
 _[scripts/calculate_qc.py/def calculate_MTF_3d_line]_
 
-To calculate MTF from a wire (in CT) or a capillary tube (SPECT) the following method is used:
+To calculate MTF (x/y) from a wire (in CT) or a line source (SPECT/PET) the following method is used:
 
 * The images are sorted by z-position and the 3d ROI matrix is summed in x and y direction to form 2d matrixes.
 * MTF is calculated for each of these 2d matrixes as discribed above. For CT the gaussian fit use the sum of two gaussians where one of these might have a negative amplitude (edge enhancement).
-* For SPECT the algorithm can be set to automatically select images to include or not by setting the allowed difference from the top 3 max values. Default is 10%. The line source max z-profile can be plotted.
+* For SPECT/PET the algorithm can be set to automatically select images to include or not by setting the allowed difference from the top 3 max values. Default is 10%. The line source max z-profile can be plotted.
+
+To calculate MTF in z-direction from a wire (in CT) or a line source (SPECT/PET) the following method is used:
+
+* The images are sorted by z-position and the 3d ROI matrix is summed as front projection to form a 2d matrix.
+* MTF is calculated for this 2d matrix as discribed for a 2d line above. For CT the gaussian fit use the sum of two gaussians where one of these might have a negative amplitude (edge enhancement).
+* For SPECT/PET the algorithm can handle one or two line sources. Plot "Line source max z-profile" display how the sources are identified.
+
+## MTF from 3d edge
+_[scripts/calculate_qc.py/def calculate_MTF_3d_z_edge]_
+
+To find the z-resolution using a plane slightly oblique to the xy-plane the following steps are implemented:
+* Find position of edge/line for each xy-position within the ROI. Fit these positions to a plane.
+* Sort all pixels by distance to the fitted plane.
+* and then the process is similar to the one described above for 2d edge.
 
 ## MTF from circular edge
 _[scripts/calculate_qc.py/def calculate_MTF_circular_edge]_
