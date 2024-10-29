@@ -2,7 +2,7 @@
 <h1 class="breakbefore">###_WIKIDOC_TITLE_###</h1>
 WIKIDOC PDFONLY -->
 
-_**SNR**_<br>
+## SNR
 The test of Signal noise ratio (SNR) is based on NEMA MS-1 2008. Method 1 and 4 is implemented where method 1 rely on the subtraction between two images.<br>
 Method 1 (subtraction image): SNR = S mean / [ stdev difference image / sqrt(2) ]<br>
 Method 4 (noise from artifact free background): SNR = S mean / [ stdev background / 0.66 ]<br><br>
@@ -11,7 +11,7 @@ Center and size of phantom will be found from maximum x and y profiles.
 
 Noise method 1: Difference images is calculated from image2 - image1, image4- image3 .. If some images are marked, only marked images are considered. If odd number of images, the last image will be ignored. 
 
-_**PIU**_<br>
+## PIU
 The test of Percent Integral Uniformity (PIU) is based on NEMA MS-3 2008. Center and size of phantom will be found from maximum x and y profiles. Min and max in ROI will be displayed in the Results table and visualized as image annotations to show where the min and max are found.
 
 _**Ghosting**_<br>
