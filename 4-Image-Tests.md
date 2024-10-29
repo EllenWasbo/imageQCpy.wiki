@@ -12,7 +12,7 @@ _[code in scripts/calculate_roi.py and scripts/calculate_qc.py, gui in ui/ui_mai
 * [NM planar tests](#nm-planar-tests)
 * [SPECT tests](#spect-tests)
 * [PET tests](#pet-tests)
-* [MR tests](#4_7-MR-tests)
+* [MR tests](4_7-MR-tests)
 
 ## Mark images for testing
 When the QuickTest option is deselected (default) you can mark images by doubleclick the image in the file list and the file list will display 'x' in the Tests column. To run the active test press the button at the bottom of the display of test parameters, typically with the text 'Calculate...' or 'Collect ...'. Then all images will be tested using the active test unless you have marked specific images.
