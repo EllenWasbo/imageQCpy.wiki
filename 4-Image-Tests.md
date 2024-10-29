@@ -11,7 +11,7 @@ _[code in scripts/calculate_roi.py and scripts/calculate_qc.py, gui in ui/ui_mai
 * [Mammo tests](#mammo-tests)
 * [NM planar tests](#nm-planar-tests)
 * [SPECT tests](#spect-tests)
-* [PET tests](#pet-tests)
+* [PET tests](4_6-PET-tests)
 * [MR tests](4_7-MR-tests)
 
 ## Mark images for testing
