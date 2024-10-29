@@ -1,6 +1,37 @@
 <!-- WIKIDOC PDFONLY
 <h1 class="breakbefore">###_WIKIDOC_TITLE_###</h1>
 WIKIDOC PDFONLY -->
-_[code in scripts/calculate_roi.py and scripts/calculate_qc.py, gui in ui/ui_main_test_tabs.py]_
 
-hh
+_**SNR**_<br>
+The test of Signal noise ratio (SNR) is based on NEMA MS-1 2008. Method 1 and 4 is implemented where method 1 rely on the subtraction between two images.<br>
+Method 1 (subtraction image): SNR = S mean / [ stdev difference image / sqrt(2) ]<br>
+Method 4 (noise from artifact free background): SNR = S mean / [ stdev background / 0.66 ]<br><br>
+
+Center and size of phantom will be found from maximum x and y profiles.
+
+Noise method 1: Difference images is calculated from image2 - image1, image4- image3 .. If some images are marked, only marked images are considered. If odd number of images, the last image will be ignored. 
+
+_**PIU**_<br>
+The test of Percent Integral Uniformity (PIU) is based on NEMA MS-3 2008. Center and size of phantom will be found from maximum x and y profiles. Min and max in ROI will be displayed in the Results table and visualized as image annotations to show where the min and max are found.
+
+_**Ghosting**_<br>
+The test is based on ACR MR Quality Control Manual, 2015.<br><br>
+Percent Signal Ghosting (PSG) = 100 * |(left + right) - (top + bottom)| / 2*center<br><br>
+The user may select 'Optimize center' to have center and size of phantom found from maximum x and y profiles.
+
+_**Geometric Distortion**_<br>
+Test based on NEMA MS-2 2008<br><br>
+Geometric distortion = 100 * ABS(measured width - true width) / true width<br><br>
+This is measured at 0, 90, 45 and 135 degrees.<br>
+NB! The Slice with grid is not a good option for these measurements. (A test of geometric distortion using the grid is on the TODO list.)
+
+_**Slice thickness**_<br>
+Test based on NEMA MS-5 2018 and ACR MR Quality Control Manual, 2015. Two ROIs are defined, one upper and one lower.<br><br>
+Slice thickness ACR = 1/10 * harmonic mean of FWHM upper and lower = 0.2 * upper * lower / (upper + lower)<br><br>
+FWHM will be calculated for the averaged profile within each ROI, max is found from medianfiltered profile. Please find the profile plots in the Results plot tab to validate the results.
+Center of phantom can be found automatically.
+<img width="1200" src="https://user-images.githubusercontent.com/16964680/234818596-9f4dd646-17ea-448f-8910-b2c903725796.png">
+
+_**MTF**_<br>
+For experimenting ....<br>
+Calculate MTF for an edge (or four edges of a rectangle). Slightly tested on the PIQT phantom. Not sure if this is the right way to do this test for MR... Thoughts are welcome... 
