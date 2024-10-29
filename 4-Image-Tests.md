@@ -207,6 +207,7 @@ The spatial resolution can be calulated from
 * Point-source
 * Line-source
 * Line source with sliding window
+
 With the point source one image only is considered. With the line source the software consider all images and exclude those with maximum value more than x % different from three highest max values found for all images. When using the sliding window method a user defined (odd) number of images is used to calculate the line source and listed per image (center image in each stack). Plot the 'Line source max z-profile' to see the images that were included. Read more about these methods in [Appendix C](Appendix-C-_-MTF-calculations).
 <img width="1200" alt="image" src="https://user-images.githubusercontent.com/16964680/234808701-9ca28a6d-e85f-43a3-807a-6ebab8cc2225.png">
 
