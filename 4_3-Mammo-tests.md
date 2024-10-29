@@ -11,8 +11,8 @@ The methods are generally based on [European guidelines for quality assurance in
 * [Variance image](#variance-image)
 * [ROI right/left](#ROI-rightleft)
 * [Ghost](#ghost)
-* [MTF](#mtf)
-* [NPS](#nps)
+* [Modulation transfer function (MTF)](#mtf)
+* [Noise Power Spectrum (NPS)](#nps)
 
 ## SDNR
 Signal-difference-to-noise ratio (SDNR) extract average and standard deviation from a central (signal) and four surrounding ROIs (background). If Auto center is used, an object will be searched for, optionally ignoring an outer rim of specified width (default 30mm). If the found object has a width of 10 +/- 2mm it will be regarded as the expected object. 
