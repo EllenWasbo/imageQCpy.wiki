@@ -18,15 +18,15 @@ For those situations where the LSF is found from the derivation of an edge sprea
 This method is described for the double gaussian fit of CT circular edge in [_Rolstadaas L, Wasbø E, Variations in MTF and NPS between CT scanners with two different IR algorithms and detectors, Biomed. Phys. Eng. (2018) Express 4 025009_](http://iopscience.iop.org/article/10.1088/2057-1976/aa99ea/pdf) and the mathematics are repeated here:
 
 A gaussian function $g(x)$ can be written as:
-$$
+```math
 g(x|\sigma, A) = A e^{-\frac{x^2}{2\sigma^2}}
 \tag{1}
-$$
+```
 and the fourier of a gaussian will be another gaussian where parameters ($\sigma$ and $A$) can be expressed by the parameters of the gaussian function to transform.
-$$
+```math
 F \left[ g(x|\sigma, A) \right] = \sigma  g(k|\frac{1}{\sigma}, A)
 \tag{2}
-$$
+```
 
 Smoothing LSF by a gaussian filter $g(x|\sigma_F, A_F)$ can be expressed as a convolution
 ```math
