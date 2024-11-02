@@ -19,7 +19,7 @@ This method is described for the double gaussian fit of CT circular edge in [_Ro
 
 A gaussian function $g(x)$ can be written as:
 ```math
-g(x|\sigma, A) = A e^{-\frac{x^2}{2\sigma^2}}
+g(x|\sigma, A) = A e^{-\frac{x^2}{2\sigma^2}} \label{1}
 ```
 and the fourier of a gaussian will be another gaussian where parameters ($\sigma$ and $A$) can be expressed by the parameters of the gaussian function to transform.
 ```math
@@ -30,6 +30,12 @@ Smoothing LSF by a gaussian filter $g(x|\sigma_F, A_F)$ can be expressed as a co
 ```math
 h(x) = LSF * g(x|\sigma_F, A_F)
 ```
+$h(x)$ is fitted $h_fit (x)$ to a sum of two gaussians
+```math
+h_fit (x) = g(x|\sigma_1, A_1) + g(x|\sigma_2, A_2)
+```
+Finally, by taking the Fourier transform of 
+
 
 ## MTF from point in 2d matrix
 _[scripts/calculate_qc.py/def calculate_MTF_point]_
