@@ -32,7 +32,7 @@ $$ h(x) = LSF * g(x | \sigma_F, A_F) $$
 
 The Fourier transform of the above convolution becomes a multiplication:
 
-$$ H(k) = MTF \cdot F(k) = MTF \cdot \sigma_F g(k| \frac{1}{\sigma_F}, A_F) $$
+$$ H(k) = MTF \cdot F(k) = MTF \cdot \sigma_F \cdot g(k| \frac{1}{\sigma_F}, A_F) $$
 
 $h(x)$ is fitted to a sum of two gaussians ($h_{fit} (x)$)
 
