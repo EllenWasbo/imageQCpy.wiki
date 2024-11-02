@@ -87,6 +87,20 @@ Calculate task based MTF (TTF) using the circular edge method for multiple cylin
 ## CT number linearity
 Calculate mean value in user-defined ROIs. The material, size, position and density can be set by the user. The mean values are plotted against the user-defined density. The defined positions sets a search ROI and then the center of the cylinders is fine-tuned based on the sum of all (or selected) images. This fine-tuning can optionally be avoided. You can find predefined tables of ROIs for typical phantoms from the import button <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/import.png?raw=true" height="30px" />.
 
+
+
+<table>
+<tr>
+<td width="250"><b>ROIs:</b></td><td width="505">Circular pr user-defined material/position.<br>Large circle to search center of cylinder, and smaller circle to fetch average HU values.</td>
+<td width="250" rowspan="5"><img width="250" src="https://github.com/user-attachments/assets/7733370d-aff2-476d-85a4-0465f40fbcce">
+</td>
+</tr>
+<tr><td><b>Results table:</b></td><td>Average HU pr ROI</td></tr>
+<tr><td><b>Supplement table:</b></td><td>R-squared, fitted intercept and slope for CT number linearity</td></tr>
+<tr><td><b>Results plot:</b></td><td>CT number linearity or HU difference from set min/max (if expected min/max set in table).</td></tr>
+<tr><td><b>Results image:</b></td><td>None</td></tr>
+</table>
+
 ## HU water
 For this test the avarage HU in a circular ROI in a water phantom can be found.
 
