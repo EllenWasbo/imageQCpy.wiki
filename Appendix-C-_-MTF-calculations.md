@@ -32,14 +32,17 @@ h(x) = LSF * g(x|\sigma_F, A_F)
 ```
 The Fourier transform of the above convolution becomes a multiplication:
 ```math
-H(k) = MTF \times F(k) = MTF \times \sigma_F g(k| \frac{1}{\sigma_F}, A_F)
+H(k) = MTF \cdot F(k) = MTF \cdot \sigma_F g(k| \frac{1}{\sigma_F}, A_F)
 ```
 
 $h(x)$ is fitted $h_fit (x)$ to a sum of two gaussians
 ```math
-h_fit (x) = g(x|\sigma_1, A_1) + g(x|\sigma_2, A_2)
+h_{fit} (x) = g(x|\sigma_1, A_1) + g(x|\sigma_2, A_2)
 ```
-Finally, by taking the Fourier transform of 
+To estimate MTF from $h_fit(x)$:
+```math
+MTF = \frac{H(k)}{F(k)} \approx \frac{H_{fit}(k)}{F(k)} = \frac{\sigma_1 g(k| \frac{1}{\sigma_1}, A_1) + \sigma_2 g(k| \frac{1}{\sigma_2}, A_2)}{\sigma_F g(k| \frac{1}{\sigma_F}, A_F)}
+```
 
 
 ## MTF from point in 2d matrix
