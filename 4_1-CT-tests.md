@@ -51,9 +51,20 @@ Different phantoms have either wired ramps or beaded ramps for measuring slice t
 </table>
 
 ## MTF
-MTF can be calculated from bead, wire or circular edge. Read more about these methods in [Appendix C](Appendix-C-_-MTF-calculations)
+MTF in the xy-plane can be calculated from bead, wire or circular edge. For MTF in z-direction the options are wire (in ~x-direction) or edge oblique to the xy-plane. Read more about these methods in [Appendix C](Appendix-C-_-MTF-calculations)
 
-Note that the position of the MTF-ROI may have an extra offset or the center of the ROI may be found from the maximum value in the image (useful for finding the bead/wire automatically).
+<table>
+<tr>
+<td width="250"><b>ROIs:</b></td><td width="505">Depending on method</td>
+<td width="250" rowspan="5"><img width="250" alt="image" src="https://github.com/user-attachments/assets/f76dfeb9-02b5-412b-84ef-9f6c8cf3b2c0"></td>
+</tr>
+<tr><td><b>Results table:</b></td><td>MTF 50%, 10% and 2%.</td></tr>
+<tr><td><b>Supplement table:</b></td><td>Gaussian fit parameters (see [Appendix C](Appendix-C-_-MTF-calculations))</td></tr>
+<tr><td><b>Results plot:</b></td><td>Centered xy-profile, LSF, sorted pixel values, MTF (depending on method).</td></tr>
+<tr><td><b>Results image:</b></td><td>None</td></tr>
+</table>
+
+Note that the position of the MTF-ROI may have an extra offset or the center of the ROI may be found from the maximum value in the image (useful for finding the bead/wire/teflon cylinder automatically).
 
 If you are using the bead option with sharp kernels inspect the xy-profiles to check whether the image is generated with high enough HU-values. With sharp kernels and a maximum of 3071 HU (12 bit pixel representation) you might need to set the extended CT scale if possible. On Siemens scanners you might have to turn off iterative reconstruction to make it available.
 
