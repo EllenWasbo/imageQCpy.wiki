@@ -9,6 +9,7 @@
 --footer-font-size 9
 --footer-spacing 10
 --footer-right [page]
+--javascript-delay 25000
 WIKIDOC CONFIG -->
 
 <!-- WIKIDOC HTMLHEAD
