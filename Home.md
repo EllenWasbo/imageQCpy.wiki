@@ -56,8 +56,8 @@ WIKIDOC CONFIG -->
 </STYLE>
 <script type="text/x-mathjax-config"> 
     MathJax.Hub.Config({ 
-        "HTML-CSS": { scale: 200, linebreaks: { automatic: true } }, 
-        SVG: { linebreaks: { automatic:true } } 
+        "HTML-CSS": { scale: 200, linebreaks: { automatic: false } }, 
+        SVG: { linebreaks: { automatic:false } } 
         });
 </script>
 <script type="text/javascript"
