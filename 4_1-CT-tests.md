@@ -19,7 +19,7 @@ WIKIDOC PDFONLY -->
 <td><b>ROIs:</b></td><td>Circular ROIs at 12, 15, 18 and 21 o'clock.</td>
 <td width="25%" rowspan="5"><img src="https://user-images.githubusercontent.com/16964680/234792009-94c6e6be-cc13-4d2d-a2f9-3475254f371f.png"></td>
 </tr>
-<tr><td><b>Results table:</b></td><td>Mean value for each ROI and difference from central ROI</td></tr>
+<tr><td><b>Results table:</b></td><td>Average value for each ROI and difference from central ROI</td></tr>
 <tr><td><b>Supplement table:</b></td><td>Standard deviation for each ROI</td></tr>
 <tr><td><b>Results plot:</b></td><td>Difference from central ROI and tolerance of +/-4 HU.</td></tr>
 <tr><td><b>Results image:</b></td><td>None</td></tr>
@@ -27,6 +27,16 @@ WIKIDOC PDFONLY -->
 
 ## Noise
 Mean value and standard deviation is calculated for one central, circular ROI. The radius can be edited.
+<table>
+<tr>
+<td><b>ROIs:</b></td><td>One circular ROI</td>
+<td width="25%" rowspan="5"></td>
+</tr>
+<tr><td><b>Results table:</b></td><td>Average value in ROI, standard deviation (noise), <br>difference from average noise, average noise</td></tr>
+<tr><td><b>Supplement table:</b></td><td>None</td></tr>
+<tr><td><b>Results plot:</b></td><td>None</td></tr>
+<tr><td><b>Results image:</b></td><td>None</td></tr>
+</table>
 
 ## Slice thickness
 Different phantoms have either wired ramps or beaded ramps for measuring slice thickness. Wired ramps are for axial scans and beaded ramps for helical scans. Select ramp type according to your phantom or adjust the parameters (position of ramps and ramp angle). Please find the plot of the profiles used to calculate FWHM in the Results plot tab and use the plot for validating the results.
