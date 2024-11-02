@@ -12,7 +12,8 @@ _[code in scripts/calculate_qc.py]_
 * [MTF from circular edge](#mtf-from-circular-edge)
 
 ## Gaussian fit of (pre-filtered) LSF explained
-When calculating MTF from LSF, noise in LSF lead to artifacts in MTF. Different approches to reduce noise is possible. In imageQC, two noise reduction strategies are used: fitting LSF to a single or double gaussian function (Gaussian MTF) or reducing the noise in the tails of LSF by cutting the tails and gradually fading the signal at the tails (Discrete MTF).  
+When calculating MTF from LSF, noise in LSF lead to artifacts in MTF. Different approches to reduce noise is possible. In imageQC, two noise reduction strategies are used: fitting LSF to a single or double gaussian function (Gaussian MTF) or reducing the noise in the tails of LSF by cutting the tails and gradually fading the signal at the tails (Discrete MTF). Both discrete MTF and gaussian fit MTF is calculated. The gaussian fit better handles noise and can be used to parameterically describe the curve.
+
 For those situations where the LSF is found from the derivation of an edge spread function (ESF), noise can be severe and gaussian fit might struggle to get a good result. Thus, for these situations, imageQC will smooth the LSF by a known gaussian function before the gaussian fit process. This smoothing will affect the resulting MTF and have to be corrected for. The trick is that the smoothing is a convolution process, which is a multiplication in the Fourier domain and the resulting pre-filtered MTF can be corrected by dividing by the Fourier transform of the gaussian used to smooth LSF. Also, the Fourier of a gaussian function is another gaussian function, so all this can be performed parametrically. The parameters ($\sigma$ and A) for the gaussian(s) are available in the Supplement table. How to interpret and use these parameters are described below. Since version 3.1.3 also the prefiltered sigma is included. The LSF and MTF curves are already pre-calculated and exportable from the available Results plot tab, but if you would like to just save the parameters and generate those curves yourself outside imageQC, these parameters are sufficient to describe the curves.
 
 This method is described for the double gaussian fit of CT circular edge in [_Rolstadaas L, Wasbø E, Variations in MTF and NPS between CT scanners with two different IR algorithms and detectors, Biomed. Phys. Eng. (2018) Express 4 025009_](http://iopscience.iop.org/article/10.1088/2057-1976/aa99ea/pdf) and the mathematics are repeated here:
@@ -53,6 +54,7 @@ A1 * sigma1 * EXP(-0.5 * (k * 2 * PI() * sigma1) ^2) + A2 * sigma2 * EXP(-0.5 * 
 
 MTF_corrected(k) = MTF_uncorrected(k) / (AF * sigmaF * EXP(-0.5 * (k * 2 * PI() * sigmaF) ^2))
 ```
+For NM, SPECT and PET FWHM and FWTM are tabulated in the Results table instead of MTF as FWHM/FWTM typically are reported for these modalities. MTF can be found from the Results plot or calculated/generated from the parameters as described above.
 
 ## MTF from point in 2d matrix
 _[scripts/calculate_qc.py/def calculate_MTF_point]_
@@ -60,10 +62,7 @@ _[scripts/calculate_qc.py/def calculate_MTF_point]_
 Imaging a small bead (CT) or point source (NM) can be used to calculate MTF or FWHM. These methods will have limited data resolution depending on exactly how the bead/point hits the pixels. Thus, the line/edge methods would provide more accurate and reproducable results.
 * Background is subtracted by averaging an outer rim defined by the user. (If NM modality the background is assumed to be zero).
 * LSF in x and y direction is found from summing the columns and rows of the ROI.
-* Both discrete MTF and gaussian fit MTF is calculated. The gaussian fit better handles noise and can be used to parameterically describe the curve.
-* For CT the gaussian fit use the sum of two gaussians allowing one of these amplitudes to be negative (edge enhancement). For NM and SPECT the gaussian fit use one one gaussian.
-* For NM and SPECT the focus is on FWHM, not MTF. MTF can be plotted, but FWHM is listed in the results table as this is how spatial resolution normally is represented for these modalities.
-* The gaussian fit parameters can be found from the supplement table.
+* For CT the gaussian fit use the sum of two gaussians allowing one of these amplitudes to be negative (edge enhancement). For NM, SPECT, PET the gaussian fit use a single gaussian.
 
 ## MTF from 2d line or edge
 _[scripts/calculate_qc.py/def calculate_MTF_2d_line_edge]_
@@ -74,7 +73,7 @@ The 2d image of a slanted line or edge is used to calculate MTF for different mo
 * Resample to regular distance steps by binning sorted pixels (0.1 * original pixel size)
 * Both a discrete MTF calculated from the line spread function and a gaussian MTF is calculated. The gaussian MTF will better handle noise, but at the risk of oversimplifying the shape of the MTF. The discrete MTF might be highly affected by noise.
 * When the gaussian MTF is calculated from an edge (not line), LSF is prefiltered by a gaussian filter with sigma approx. 0.5 * original pixel size. This prefiltering is later corrected for when the guassian MTF is calculated. Details for this method is discribed in [L Rolstadaas and E Wasbø 2018 Biomed. Phys. Eng. Express 4 025009](https://iopscience.iop.org/article/10.1088/2057-1976/aa99ea/meta)
-* For Xray the gaussian fit is performed using the sum of two positive gaussians, for NM one single gaussian.
+* For Xray/Mammo the gaussian fit is performed using the sum of two positive gaussians, for NM/SPECT/PET one single gaussian. For CT - see [MTF from circular edge](#mtf-from-circular-edge)
 
 ## MTF from 3d line
 _[scripts/calculate_qc.py/def calculate_MTF_3d_line]_
@@ -82,13 +81,13 @@ _[scripts/calculate_qc.py/def calculate_MTF_3d_line]_
 To calculate MTF (x/y) from a wire (in CT) or a line source (SPECT/PET) the following method is used:
 
 * The images are sorted by z-position and the 3d ROI matrix is summed in x and y direction to form 2d matrixes.
-* MTF is calculated for each of these 2d matrixes as discribed above. For CT the gaussian fit use the sum of two gaussians where one of these might have a negative amplitude (edge enhancement).
+* MTF is calculated for each of these 2d matrixes as discribed above for 2d line/edge. For CT the gaussian fit use the sum of two gaussians where one of these might have a negative amplitude (edge enhancement). For SPECT/PET a single gaussian is used.
 * For SPECT/PET the algorithm can be set to automatically select images to include or not by setting the allowed difference from the top 3 max values. Default is 10%. The line source max z-profile can be plotted.
 
 To calculate MTF in z-direction from a wire (in CT) or a line source (SPECT/PET) the following method is used:
 
 * The images are sorted by z-position and the 3d ROI matrix is summed as front projection to form a 2d matrix.
-* MTF is calculated for this 2d matrix as discribed for a 2d line above. For CT the gaussian fit use the sum of two gaussians where one of these might have a negative amplitude (edge enhancement).
+* MTF in z-direction is calculated for this 2d matrix as discribed for MTF x/y above. 
 * For SPECT/PET the algorithm can handle one or two line sources. Plot "Line source max z-profile" display how the sources are identified.
 
 ## MTF from 3d edge
@@ -102,7 +101,7 @@ To find the z-resolution using a plane slightly oblique to the xy-plane the foll
 ## MTF from circular edge
 _[scripts/calculate_qc.py/def calculate_MTF_circular_edge]_
 
-The principle of MTF from slanted edge frequently used for xray images is used to obtain presampling by sorting the pixel values by its distance to the edge. The same presampling effect can be obtained from a circular edge by sorting the pixel values by distance to the center of the circle. For CT this is convenient as phantoms like CatPhan or the ACR phantom contain cylindrical sensitometric targets. Also, as described by [_Richard et al_](http://www.ncbi.nlm.nih.gov/pubmed/22830744), for iterative reconstruction the MTF is dependent on contrast and thus this technique can be used to explore this dependency.
+The principle of MTF from slanted edge frequently used for xray images is used to obtain presampling by sorting the pixel values by its distance to the edge. The same presampling effect can be obtained from a circular edge by sorting the pixel values by distance to the center of the circle. For CT this is convenient as phantoms like CatPhan or the ACR phantom contain cylindrical sensitometric targets. Also, as described by [_Richard et al_](http://www.ncbi.nlm.nih.gov/pubmed/22830744), for iterative reconstruction the MTF is dependent on contrast and thus this technique can be used to explore this dependency having multiple contrasts in the same image. Note that the TTF-test handle multiple ROIs for the different cylinders (and contrasts).
 
 _References:_
 Principle based on:
@@ -125,7 +124,7 @@ Data from all marked images or all images (if none marked) are sampled together.
 Be aware that a cylinder should be accurately aligned with the central axis when sampling from many images. A misalignement might blur the total MTF. Watch the overlayed x/y profiles to detect a skew.
 
 ### Curvefitting of LSF
-The edge spread function (ESF) is temporarly smoothed by a gaussian smoothing filter (hardcoded at the moment with sigma equal to half the original pixelsize). Then the LSF will be fitted to a double gaussian (it is double to allow for edge enhancement). The MTF is calculated from the fourier transform of this double gaussian function and corrected by the fourier of the temporary smoothing filter. Compare the gaussian fit with the smoothed LSF to verify the fit (plotting LSF). Compare the gaussian MTF to the discrete MTF to verify the gaussian MTF. A difference might reflect a incorrect fit or a successful noise-reduction. Read more of this method in [_Rolstadaas L, Wasbø E, Biomed. Phys. Eng. (2018) Express 4 025009_](http://iopscience.iop.org/article/10.1088/2057-1976/aa99ea/pdf)
+As described above in [Gaussian fit of (pre-filtered) LSF explained](#gaussian-fit-of-pre-filtered-lsf-explained). Read more of this method in [_Rolstadaas L, Wasbø E, Biomed. Phys. Eng. (2018) Express 4 025009_](http://iopscience.iop.org/article/10.1088/2057-1976/aa99ea/pdf)
 
 ### Removing noise from the tails of LSF
 To remove noise from the tails of the discrete LSF one can fade out and cut the curve. The curve starts to fade out a distance (A x FWHM) from the center of LSF and fades gradually off an additional distance (B x FWHM). A and B is set by the user.
