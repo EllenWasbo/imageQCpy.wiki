@@ -100,6 +100,16 @@ The material, size, position, density and tolerance min/max HU for each material
 
 ## HU water
 For this test the avarage HU in a circular ROI in a water phantom can be found.
+<table>
+<tr>
+<td width="250"><b>ROIs:</b></td><td width="505">One circular ROI</td>
+<td width="250" rowspan="5"><img width="250" alt="image" src="https://github.com/user-attachments/assets/f76dfeb9-02b5-412b-84ef-9f6c8cf3b2c0"></td>
+</tr>
+<tr><td><b>Results table:</b></td><td>Average value in ROI, standard deviation (noise)</td></tr>
+<tr><td><b>Supplement table:</b></td><td>None</td></tr>
+<tr><td><b>Results plot:</b></td><td>Average HU versus z-position</td></tr>
+<tr><td><b>Results image:</b></td><td>None</td></tr>
+</table>
 
 ## Ring artifacts
 This is an attempt to quantify ring artifacts by the largest difference from background of a radial profile. The user can set the start and stop distance from center for the radial profile. Center will always be image center as the ring artifacts will be related to the isocenter. The user can also set gaussian smoothing of the image before extracting the radial profile and/or gaussian smoothing of the radial profile before calculating the largest negative and positive differences from background. The background subtraction is performed by linear fit (trend removal) or subtracting the mean value.
