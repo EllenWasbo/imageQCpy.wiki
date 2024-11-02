@@ -19,7 +19,7 @@ This method is described for the double gaussian fit of CT circular edge in [_Ro
 
 A gaussian function $g(x)$ can be written as:
 ```math
-g(x|\sigma, A) = A e^-\frac{x^2}{2\sigma^2}
+g(x|\sigma, A) = A e^(-\frac{x^2}{2\sigma^2})
 ```
 
 ## MTF from point in 2d matrix
