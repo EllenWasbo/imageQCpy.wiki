@@ -20,7 +20,7 @@ This method is described for the double gaussian fit of CT circular edge in [_Ro
 
 A gaussian function $g(x)$ can be written as:
 
-$$g(x|\sigma, A) = A e^{-\frac{x^2}{2\sigma^2}}$$
+$$g(x | \sigma, A) = A e^{-\frac{x^2}{2 \sigma^2}}$$
 
 and the fourier of a gaussian will be another gaussian where parameters ($\sigma$ and $A$) can be expressed by the parameters of the gaussian function to transform.
 ```math
