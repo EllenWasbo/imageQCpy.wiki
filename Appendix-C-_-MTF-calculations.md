@@ -28,7 +28,7 @@ F \left[ g(x|\sigma, A) \right] = \sigma  g(k|\frac{1}{\sigma}, A)
 
 Smoothing LSF by a gaussian $f(x)$ can be expressed as a convolution
 ```math
-h(x) = LSF * f(x)
+h(x) = LSF * f(x) where f(x) = g(x|\sigma_F, A_F)
 ```
 
 ## MTF from point in 2d matrix
