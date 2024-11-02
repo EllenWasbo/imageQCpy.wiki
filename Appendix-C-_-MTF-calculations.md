@@ -22,7 +22,7 @@ A gaussian function g(x) can be written as:
 
 $$ g(x | \sigma, A) = A e^{- x^2 / 2 \sigma^2} $$
 
-and the fourier of a gaussian will be another gaussian where parameters (&sigma$ and A) can be expressed by the parameters of the gaussian function to transform.
+and the fourier of a gaussian will be another gaussian where parameters (&sigma and A) can be expressed by the parameters of the gaussian function to transform.
 
 $$ F \left[ g(x | \sigma, A) \right] = \sigma \cdot g(k | 1 / \sigma, A) $$
 
