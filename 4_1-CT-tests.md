@@ -114,6 +114,17 @@ For this test the avarage HU in a circular ROI in a water phantom can be found.
 ## Ring artifacts
 This is an attempt to quantify ring artifacts by the largest difference from background of a radial profile. The user can set the start and stop distance from center for the radial profile. Center will always be image center as the ring artifacts will be related to the isocenter. The user can also set gaussian smoothing of the image before extracting the radial profile and/or gaussian smoothing of the radial profile before calculating the largest negative and positive differences from background. The background subtraction is performed by linear fit (trend removal) or subtracting the mean value.
 
+<table>
+<tr>
+<td width="250"><b>ROIs:</b></td><td width="505">Outer and inner circular ROI</td>
+<td width="250" rowspan="5"><img width="250" src="https://github.com/user-attachments/assets/5f929165-3f7f-4c24-9418-818d430e7d18"></td>
+</tr>
+<tr><td><b>Results table:</b></td><td>Min and max difference from radial trend</td></tr>
+<tr><td><b>Supplement table:</b></td><td>None</td></tr>
+<tr><td><b>Results plot:</b></td><td>Radial profile and mean or linear trend</td></tr>
+<tr><td><b>Results image:</b></td><td>Masked (and optionally smoothed) image within outer/inner ROI.</td></tr>
+</table>
+
 ## NPS
 Noise Power Spectrum is calculated from ROIs at a given distance from center. See fx ICRU87 for more details on how this is calculated. The user can set the ROI size, number of ROIs and distance from center. The user can also add smoothing to the NPS curve (careful) and set the sampling frequncy of the curve. There is also an option to plot the average of NPS for all slices or to have the results slice by slice.
 
