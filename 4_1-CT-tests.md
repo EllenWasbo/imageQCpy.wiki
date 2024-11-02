@@ -72,6 +72,18 @@ If you are using the bead option with sharp kernels inspect the xy-profiles to c
 ## TTF
 Calculate task based MTF (TTF) using the circular edge method for multiple cylindrical material inserts at once. Define the ROIs at materials similar to the CT number test.
 
+<table>
+<tr>
+<td width="250"><b>ROIs:</b></td><td width="505">Circular pr user-defined material/position.</td>
+<td width="250" rowspan="5"><img width="250" src="https://github.com/user-attachments/assets/e37b9b70-0de1-4108-ae3c-f9965fba862a">
+</td>
+</tr>
+<tr><td><b>Results table:</b></td><td>MTF 50%, 10% and 2% and contrast pr ROI (material)</td></tr>
+<tr><td><b>Supplement table:</b></td><td>Gaussian fit parameters pr ROI (material)</td></tr>
+<tr><td><b>Results plot:</b></td><td>Similar to MTF pr ROI/material or all.</td></tr>
+<tr><td><b>Results image:</b></td><td>None</td></tr>
+</table>
+
 ## CT number linearity
 Calculate mean value in user-defined ROIs. The material, size, position and density can be set by the user. The mean values are plotted against the user-defined density. The defined positions sets a search ROI and then the center of the cylinders is fine-tuned based on the sum of all (or selected) images. This fine-tuning can optionally be avoided. You can find predefined tables of ROIs for typical phantoms from the import button <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/import.png?raw=true" height="30px" />.
 
