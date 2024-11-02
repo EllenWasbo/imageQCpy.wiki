@@ -14,7 +14,7 @@ _[code in scripts/calculate_qc.py]_
 ## Gaussian fit of (pre-filtered) LSF explained
 When calculating MTF from LSF, noise in LSF lead to artifacts in MTF. Different approches to reduce noise is possible. In imageQC, two noise reduction strategies are used: fitting LSF to a single or double gaussian function (Gaussian MTF) or reducing the noise in the tails of LSF by cutting the tails and gradually fading the signal at the tails (Discrete MTF). Both discrete MTF and gaussian fit MTF is calculated. The gaussian fit better handles noise and can be used to parameterically describe the curve.
 
-For those situations where the LSF is found from the derivation of an edge spread function (ESF), noise can be severe and gaussian fit might struggle to get a good result. Thus, for these situations, imageQC will smooth the LSF by a known gaussian function before the gaussian fit process. This smoothing will affect the resulting MTF and have to be corrected for. The trick is that the smoothing is a convolution process, which is a multiplication in the Fourier domain and the resulting pre-filtered MTF can be corrected by dividing by the Fourier transform of the gaussian used to smooth LSF. Also, the Fourier of a gaussian function is another gaussian function, so all this can be performed parametrically. The parameters ($\sigma$ and A) for the gaussian(s) are available in the Supplement table. How to interpret and use these parameters are described below. Since version 3.1.3 also the prefiltered sigma is included. The LSF and MTF curves are already pre-calculated and exportable from the available Results plot tab, but if you would like to just save the parameters and generate those curves yourself outside imageQC, these parameters are sufficient to describe the curves.
+For those situations where the LSF is found from the derivation of an edge spread function (ESF), noise can be severe and gaussian fit might struggle to get a good result. Thus, for these situations, imageQC will smooth the LSF by a known gaussian function before the gaussian fit process. This smoothing will affect the resulting MTF and have to be corrected for. The trick is that the smoothing is a convolution process, which is a multiplication in the Fourier domain and the resulting pre-filtered MTF can be corrected by dividing by the Fourier transform of the gaussian used to smooth LSF. Also, the Fourier of a gaussian function is another gaussian function, so all this can be performed parametrically. The parameters (&sigma; and A) for the gaussian(s) are available in the Supplement table. How to interpret and use these parameters are described below. Since version 3.1.3 also the prefiltered sigma is included. The LSF and MTF curves are already pre-calculated and exportable from the available Results plot tab, but if you would like to just save the parameters and generate those curves yourself outside imageQC, these parameters are sufficient to describe the curves.
 
 This method is described for the double gaussian fit of CT circular edge in [_Rolstadaas L, Wasbø E, Variations in MTF and NPS between CT scanners with two different IR algorithms and detectors, Biomed. Phys. Eng. (2018) Express 4 025009_](http://iopscience.iop.org/article/10.1088/2057-1976/aa99ea/pdf) and the mathematics are repeated here:
 
@@ -26,7 +26,7 @@ and the fourier of a gaussian will be another gaussian where parameters (&sigma;
 
 $$ F \left[ g(x | \sigma, A) \right] = \sigma \cdot g(k | 1 / \sigma, A) $$
 
-Smoothing LSF by a gaussian filter $g(x|\sigma_F, A_F)$ can be expressed as a convolution
+Smoothing LSF by a gaussian filter can be expressed as a convolution
 
 $$ h(x) = LSF * g(x | \sigma_F, A_F) $$
 
@@ -34,16 +34,16 @@ The Fourier transform of the above convolution becomes a multiplication:
 
 $$ H(k) = MTF \cdot F(k) = MTF \cdot \sigma_F \cdot g(k| 1 / \sigma_F, A_F) $$
 
-$h(x)$ is fitted to a sum of two gaussians ($h_{fit} (x)$)
+h(x) is fitted to a sum of two gaussians (h_fit)
 
 $$ h_{fit} (x) = g(x | \sigma_1, A_1) + g(x | \sigma_2, A_2) $$
 
-To estimate MTF from $h_{fit}(x)$:
+To estimate MTF from h_fit:
 
 $$ MTF = \frac{H(k)}{F(k)} \approx \frac{H_{fit}(k)}{F(k)} = \frac{\sigma_1 \cdot g(k| 1 / \sigma_1, A_1) + \sigma_2 \cdot g(k| 1 / \sigma_2, A_2)}{\sigma_F \cdot g(k| 1 / \sigma_F, A_F)} $$
 
-$h_{fit}$ (i.e. the pre-smoothed LSF, or LSF if $\sigma_F$ is zero) can thus be generated from the parameters $\sigma_1$, $\sigma_2$, $A_1$ and $A_2$.
-The same parameters can be used, according to the equation above, to generate MTF. Just note that the frequencies (k), have to be multiplied by $2\pi$ due to the Fourier definition. Also, MTF should be normalized to 1 at k=0. I.e. in Excel(ish) and unnormalized:
+h_fit (i.e. the pre-smoothed LSF, or LSF if &sigma;_F is zero) can thus be generated from the parameters &sigma;_1, &sigma;_2, A_1 and A_2.
+The same parameters can be used, according to the equation above, to generate MTF. Just note that the frequencies (k), have to be multiplied by 2&pi; due to the Fourier definition. Also, MTF should be normalized to 1 at k=0. I.e. in Excel(ish) and unnormalized:
 
 ```bash
 MTF_uncorrected(k) = 
