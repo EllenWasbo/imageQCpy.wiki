@@ -47,7 +47,8 @@ MTF = \frac{H(k)}{F(k)} \approx \frac{H_{fit}(k)}{F(k)} = \frac{\sigma_1 g(k| \f
 $h_{fit}$ (i.e. the pre-smoothed LSF, or LSF if $\sigma_F$ is zero) can thus be generated from the parameters $\sigma_1$, $\sigma_2$, $A_1$ and $A_2$.
 The same parameters can be used, according to the equation above, to generate MTF. Just note that the frequencies (k), have to be multiplied by $2\pi$ due to the Fourier definition. Also, MTF should be normalized to 1 at k=0. I.e. in Excel(ish) and unnormalized:
 
-`MTF_uncorrected(k) = A1 * sigma1 * EXP(-0.5 * (k * 2 * PI() * sigma1) ^2) + A2 * sigma2 * EXP(-0.5 * (k * 2 * PI() * sigma2) ^2)`
+`MTF_uncorrected(k) = 
+A1 * sigma1 * EXP(-0.5 * (k * 2 * PI() * sigma1) ^2) + A2 * sigma2 * EXP(-0.5 * (k * 2 * PI() * sigma2) ^2)`
 
 `MTF_corrected(k) = MTF_uncorrected(k) / (AF * sigmaF * EXP(-0.5 * (k * 2 * PI() * sigmaF) ^2))`
 
