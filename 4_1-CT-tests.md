@@ -38,7 +38,19 @@ WIKIDOC PDFONLY -->
 </table>
 
 ## Slice thickness
-Different phantoms have either wired ramps or beaded ramps for measuring slice thickness. Wired ramps are for axial scans and beaded ramps for helical scans. Select ramp type according to your phantom or adjust the parameters (position of ramps and ramp angle). Please find the plot of the profiles used to calculate FWHM in the Results plot tab and use the plot for validating the results.
+Different phantoms have either wired ramps or beaded ramps for measuring slice thickness. Wired ramps are for axial scans and beaded ramps for helical scans. Select ramp type according to your phantom or adjust the parameters (position of ramps and ramp angle).
+<table>
+<tr>
+<td width="250"><b>ROIs:</b></td><td width="500">Two or four lines. Option to auto-center phantom.</td>
+<td width="250" rowspan="5"><img width="250" src="https://user-images.githubusercontent.com/16964680/234792009-94c6e6be-cc13-4d2d-a2f9-3475254f371f.png"></td>
+</tr>
+<tr><td><b>Results table:</b></td><td>Average value for each ROI and difference from central ROI</td></tr>
+<tr><td><b>Supplement table:</b></td><td>Standard deviation for each ROI</td></tr>
+<tr><td><b>Results plot:</b></td><td>Difference from central ROI and tolerance of +/-4 HU.</td></tr>
+<tr><td><b>Results image:</b></td><td>None</td></tr>
+</table>
+
+Please find the plot of the profiles used to calculate FWHM in the Results plot tab and use the plot for validating the results.
 <table>
 <tr>
 <td><b>Axial slice thickness</b><br>
