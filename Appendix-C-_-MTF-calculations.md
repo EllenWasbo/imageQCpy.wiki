@@ -20,18 +20,21 @@ This method is described for the double gaussian fit of CT circular edge in [_Ro
 A gaussian function $g(x)$ can be written as:
 ```math
 g(x|\sigma, A) = A e^{-\frac{x^2}{2\sigma^2}}
-\tag{1}
 ```
 and the fourier of a gaussian will be another gaussian where parameters ($\sigma$ and $A$) can be expressed by the parameters of the gaussian function to transform.
 ```math
 F \left[ g(x|\sigma, A) \right] = \sigma  g(k|\frac{1}{\sigma}, A)
-\tag{2}
 ```
 
 Smoothing LSF by a gaussian filter $g(x|\sigma_F, A_F)$ can be expressed as a convolution
 ```math
 h(x) = LSF * g(x|\sigma_F, A_F)
 ```
+The Fourier transform of the above convolution becomes a multiplication:
+```math
+H(k) = MTF F(k) = MTF \sigma_F g(k| \frac{1}{\sigma_F}, A_F)
+```
+
 $h(x)$ is fitted $h_fit (x)$ to a sum of two gaussians
 ```math
 h_fit (x) = g(x|\sigma_1, A_1) + g(x|\sigma_2, A_2)
