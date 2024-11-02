@@ -23,7 +23,12 @@ g(x|\sigma, A) = A e^{-\frac{x^2}{2\sigma^2}}
 ```
 and the fourier of a gaussian will be another gaussian where parameters ($\sigma$ and $A$) can be expressed by the parameters of the gaussian function to transform.
 ```math
-F \left[ g(x|\sigma, A) \right] = \sigma g(k| \frac{1}{\sigma}, A)
+F \left[ g(x|\sigma, A) \right] = \sigma  g(k|\frac{1}{\sigma}, A)
+```
+
+Smoothing LSF by a gaussian $f(x)$ can be expressed as a convolution
+```math
+h(x) = LSF * f(x)
 ```
 
 ## MTF from point in 2d matrix
