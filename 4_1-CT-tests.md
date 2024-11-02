@@ -26,11 +26,10 @@ WIKIDOC PDFONLY -->
 </table>
 
 ## Noise
-Mean value and standard deviation is calculated for one central, circular ROI. The radius can be edited.
 <table>
 <tr>
 <td><b>ROIs:</b></td><td>One circular ROI</td>
-<td width="25%" rowspan="5"></td>
+<td width="25%" rowspan="5"><img width="293" alt="image" src="https://github.com/user-attachments/assets/f76dfeb9-02b5-412b-84ef-9f6c8cf3b2c0"></td>
 </tr>
 <tr><td><b>Results table:</b></td><td>Average value in ROI, standard deviation (noise), <br>difference from average noise, average noise</td></tr>
 <tr><td><b>Supplement table:</b></td><td>None</td></tr>
