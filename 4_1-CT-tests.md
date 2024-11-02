@@ -22,7 +22,7 @@ WIKIDOC PDFONLY -->
 <tr><td><b>Results plot:</b></td><td>Difference from central ROI and tolerance of +/-4 HU.</td></tr>
 <tr><td><b>Results image:</b></td><td>None</td></tr>
 </td>
-<td width="25%"><img src="https://user-images.githubusercontent.com/16964680/234792009-94c6e6be-cc13-4d2d-a2f9-3475254f371f.png"></td>
+<td width="25%" rowspan="5"><img src="https://user-images.githubusercontent.com/16964680/234792009-94c6e6be-cc13-4d2d-a2f9-3475254f371f.png"></td>
 </tr></table>
 
 ## Noise
