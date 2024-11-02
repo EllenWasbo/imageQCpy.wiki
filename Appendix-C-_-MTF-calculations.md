@@ -35,7 +35,7 @@ The Fourier transform of the above convolution becomes a multiplication:
 H(k) = MTF \cdot F(k) = MTF \cdot \sigma_F g(k| \frac{1}{\sigma_F}, A_F)
 ```
 
-$h(x)$ is fitted $h_fit (x)$ to a sum of two gaussians
+$h(x)$ is fitted to a sum of two gaussians ($h_{fit} (x)$)
 ```math
 h_{fit} (x) = g(x|\sigma_1, A_1) + g(x|\sigma_2, A_2)
 ```
@@ -44,6 +44,10 @@ To estimate MTF from $h_fit(x)$:
 MTF = \frac{H(k)}{F(k)} \approx \frac{H_{fit}(k)}{F(k)} = \frac{\sigma_1 g(k| \frac{1}{\sigma_1}, A_1) + \sigma_2 g(k| \frac{1}{\sigma_2}, A_2)}{\sigma_F g(k| \frac{1}{\sigma_F}, A_F)}
 ```
 
+$h_{fit}$ (i.e. the pre-smoothed LSF, or LSF if $\sigma_F$ is zero) can thus be generated from the parameters $\sigma_1$, $\sigma_2$, $A_1$ and $A_2$.
+The same parameters can be used, according to the equation above, to generate MTF. Just note that the frequencies (k), have to be multiplied by $2\pi$ due to the Fourier definition. Also, MTF should be normalized to 1 at k=0. I.e. in Excel(ish) and unnormalized:
+`MTF_uncorrected(k) = (A1*sigma1*EXP(-0.5*(k*2*PI()*sigma1)^2)+A2*sigma2*EXP(-0.5*(k*2*PI()*sigma2)^2))`
+`MTF_corrected(k) = MTF_uncorrected(k) / (AF*sigmaF*EXP(-0.5*(k*2*PI()*sigmaF)^2))`
 
 ## MTF from point in 2d matrix
 _[scripts/calculate_qc.py/def calculate_MTF_point]_
