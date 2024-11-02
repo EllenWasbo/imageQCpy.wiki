@@ -26,9 +26,9 @@ and the fourier of a gaussian will be another gaussian where parameters ($\sigma
 F \left[ g(x|\sigma, A) \right] = \sigma  g(k|\frac{1}{\sigma}, A)
 ```
 
-Smoothing LSF by a gaussian $f(x)$ can be expressed as a convolution
+Smoothing LSF by a gaussian filter $g(x|\sigma_F, A_F)$ can be expressed as a convolution
 ```math
-h(x) = LSF * f(x) where f(x) = g(x|\sigma_F, A_F)
+h(x) = LSF * g(x|\sigma_F, A_F)
 ```
 
 ## MTF from point in 2d matrix
