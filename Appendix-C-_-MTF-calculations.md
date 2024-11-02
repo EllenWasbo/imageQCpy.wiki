@@ -21,6 +21,10 @@ A gaussian function $g(x)$ can be written as:
 ```math
 g(x|\sigma, A) = A e^{-\frac{x^2}{2\sigma^2}}
 ```
+and the fourier of a gaussian will be another gaussian where parameters ($\sigma$ and $A$) can be expressed by the parameters of the gaussian function to transform.
+```math
+F \left[ g(x|\sigma, A) \right] = \sigma g(k| \frac{1}{\sigma}, A)
+```
 
 ## MTF from point in 2d matrix
 _[scripts/calculate_qc.py/def calculate_MTF_point]_
