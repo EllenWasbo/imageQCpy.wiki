@@ -4,11 +4,23 @@ WIKIDOC PDFONLY -->
 
 _[code in scripts/calculate_qc.py]_
 
+* [Gaussian fit of (pre-filtered) LSF explained](#gaussian-fit-of-pre-filtered-lsf-explained)
 * [MTF from point in 2d matrix](#mtf-from-point-in-2d-matrix)
 * [MTF from 2d line or edge](#mtf-from-2d-line-or-edge)
 * [MTF from 3d line](#mtf-from-3d-line)
 * [MTF from 3d edge - z-resolution](#mtf-from-3d-edge)
 * [MTF from circular edge](#mtf-from-circular-edge)
+
+## Gaussian fit of (pre-filtered) LSF explained
+When calculating MTF from LSF, noise in LSF lead to artifacts in MTF. Different approches to reduce noise is possible. In imageQC, two noise reduction strategies are used: fitting LSF to a single or double gaussian function (Gaussian MTF) or reducing the noise in the tails of LSF by cutting the tails and gradually fading the signal at the tails (Discrete MTF).  
+For those situations where the LSF is found from the derivation of an edge spread function (ESF), noise can be severe and gaussian fit might struggle to get a good result. Thus, for these situations, imageQC will smooth the LSF by a known gaussian function before the gaussian fit process. This smoothing will affect the resulting MTF and have to be corrected for. The trick is that the smoothing is a convolution process, which is a multiplication in the Fourier domain and the resulting pre-filtered MTF can be corrected by dividing by the Fourier transform of the gaussian used to smooth LSF. Also, the Fourier of a gaussian function is another gaussian function, so all this can be performed parametrically. The parameters ($\sigma$ and A) for the gaussian(s) are available in the Supplement table. How to interpret and use these parameters are described below. Since version 3.1.3 also the prefiltered sigma is included. The LSF and MTF curves are already pre-calculated and exportable from the available Results plot tab, but if you would like to just save the parameters and generate those curves yourself outside imageQC, these parameters are sufficient to describe the curves.
+
+This method is described for the double gaussian fit of CT circular edge in [_Rolstadaas L, Wasbø E, Variations in MTF and NPS between CT scanners with two different IR algorithms and detectors, Biomed. Phys. Eng. (2018) Express 4 025009_](http://iopscience.iop.org/article/10.1088/2057-1976/aa99ea/pdf) and the mathematics are repeated here:
+
+A gaussian function $g(x)$ can be written as:
+'''math
+g(x|\sigma, A) = A e^-\frac{x^2}{2\sigma^2}
+''' 
 
 ## MTF from point in 2d matrix
 _[scripts/calculate_qc.py/def calculate_MTF_point]_
@@ -91,6 +103,4 @@ With a cylinder of air (or cylinder in air): Note that with a very noisy image a
 
 In the figure below the sorted pixelvales are plotted for the air cylinder in Catphan imaged with thin slices and sharp filter. The image is noisy, but the noise is truncated in air for values lower than -1024 HU. The edge spread function is affected by this and the results should not be used.
 <img width="1200" src="https://github.com/EllenWasbo/imageQCpy/assets/16964680/55ccbe32-2245-4e71-a368-9ea029f3563d">
-
-
 
