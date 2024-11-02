@@ -51,6 +51,9 @@ WIKIDOC CONFIG -->
 	img.readout_dnl { width:62%; padding: 0; }
 	img.lab { padding:0; }
 </STYLE>
+<script type="text/javascript"
+  src="http://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML">
+</script>
 </head>
 <body>
 WIKIDOC HTMLHEAD -->
