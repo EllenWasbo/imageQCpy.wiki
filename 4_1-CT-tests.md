@@ -56,7 +56,8 @@ MTF in the xy-plane can be calculated from bead, wire or circular edge. For MTF 
 <table>
 <tr>
 <td width="250"><b>ROIs:</b></td><td width="505">Depending on method</td>
-<td width="250" rowspan="5"><img width="250" alt="image" src="https://github.com/user-attachments/assets/f76dfeb9-02b5-412b-84ef-9f6c8cf3b2c0"></td>
+<td width="250" rowspan="5"><img width="250" src="https://github.com/user-attachments/assets/5d9de686-92a5-485e-a364-164452038160">
+</td>
 </tr>
 <tr><td><b>Results table:</b></td><td>MTF 50%, 10% and 2%.</td></tr>
 <tr><td><b>Supplement table:</b></td><td>Gaussian fit parameters (see [Appendix C](Appendix-C-_-MTF-calculations))</td></tr>
