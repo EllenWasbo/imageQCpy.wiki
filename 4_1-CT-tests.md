@@ -139,3 +139,14 @@ This is an attempt to quantify ring artifacts by the largest difference from bac
 
 ## Dimensions
 CatPhan module CTP401 or CTP404 is used to measure the distance between the air and Teflon rods. The actual distance is 50mm. Also the diagonal distance is calculated (actual distance=sqrt(2*50mm^2)=70.71mm).
+
+<table>
+<tr>
+<td width="250"><b>ROIs:</b></td><td width="505">Four circular ROIs defined for Catphan module CTP401/404</td>
+<td width="250" rowspan="5"><img width="250" src="https://github.com/user-attachments/assets/56d8585c-618f-4b9a-984e-918be25ec095"></td>
+</tr>
+<tr><td><b>Results table:</b></td><td>Distances between rods and diagonals.</td></tr>
+<tr><td><b>Supplement table:</b></td><td>Difference (in mm) from expected distances.</td></tr>
+<tr><td><b>Results plot:</b></td><td>None</td></tr>
+<tr><td><b>Results image:</b></td><td>None</td></tr>
+</table>
