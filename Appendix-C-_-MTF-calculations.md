@@ -23,27 +23,19 @@ A gaussian function $g(x)$ can be written as:
 $$g(x | \sigma, A) = A e^{-\frac{x^2}{2 \sigma^2}}$$
 
 and the fourier of a gaussian will be another gaussian where parameters ($\sigma$ and $A$) can be expressed by the parameters of the gaussian function to transform.
-```math
-F \left[ g(x|\sigma, A) \right] = \sigma  g(k|\frac{1}{\sigma}, A)
-```
+$$ F \left[ g(x | \sigma, A) \right] = \sigma  g(k | \frac{1}{\sigma}, A) $$
 
 Smoothing LSF by a gaussian filter $g(x|\sigma_F, A_F)$ can be expressed as a convolution
-```math
-h(x) = LSF * g(x|\sigma_F, A_F)
-```
+$$ h(x) = LSF * g(x | \sigma_F, A_F) $$
+
 The Fourier transform of the above convolution becomes a multiplication:
-```math
-H(k) = MTF \cdot F(k) = MTF \cdot \sigma_F g(k| \frac{1}{\sigma_F}, A_F)
-```
+$$ H(k) = MTF \cdot F(k) = MTF \cdot \sigma_F g(k| \frac{1}{\sigma_F}, A_F) $$
 
 $h(x)$ is fitted to a sum of two gaussians ($h_{fit} (x)$)
-```math
-h_{fit} (x) = g(x|\sigma_1, A_1) + g(x|\sigma_2, A_2)
-```
+$$ h_{fit} (x) = g(x | \sigma_1, A_1) + g(x | \sigma_2, A_2) $$
+
 To estimate MTF from $h_fit(x)$:
-```math
-MTF = \frac{H(k)}{F(k)} \approx \frac{H_{fit}(k)}{F(k)} = \frac{\sigma_1 g(k| \frac{1}{\sigma_1}, A_1) + \sigma_2 g(k| \frac{1}{\sigma_2}, A_2)}{\sigma_F g(k| \frac{1}{\sigma_F}, A_F)}
-```
+$$ MTF = \frac{H(k)}{F(k)} \approx \frac{H_{fit}(k)}{F(k)} = \frac{\sigma_1 g(k| \frac{1}{\sigma_1}, A_1) + \sigma_2 g(k| \frac{1}{\sigma_2}, A_2)}{\sigma_F g(k| \frac{1}{\sigma_F}, A_F)} $$
 
 $h_{fit}$ (i.e. the pre-smoothed LSF, or LSF if $\sigma_F$ is zero) can thus be generated from the parameters $\sigma_1$, $\sigma_2$, $A_1$ and $A_2$.
 The same parameters can be used, according to the equation above, to generate MTF. Just note that the frequencies (k), have to be multiplied by $2\pi$ due to the Fourier definition. Also, MTF should be normalized to 1 at k=0. I.e. in Excel(ish) and unnormalized:
