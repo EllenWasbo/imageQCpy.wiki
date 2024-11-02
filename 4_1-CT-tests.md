@@ -126,7 +126,16 @@ This is an attempt to quantify ring artifacts by the largest difference from bac
 </table>
 
 ## NPS
-Noise Power Spectrum is calculated from ROIs at a given distance from center. See fx ICRU87 for more details on how this is calculated. The user can set the ROI size, number of ROIs and distance from center. The user can also add smoothing to the NPS curve (careful) and set the sampling frequncy of the curve. There is also an option to plot the average of NPS for all slices or to have the results slice by slice.
+<table>
+<tr>
+<td width="250"><b>ROIs:</b></td><td width="505">Squared ROIs at user-defined distance from center.</td>
+<td width="250" rowspan="5"><img width="250" src="https://github.com/user-attachments/assets/b0f1b018-b6f9-46c7-a21e-aa0e2ed7c066"></td>
+</tr>
+<tr><td><b>Results table:</b></td><td>Per image: Median frequency, AUC, average variance, average HU and standard deviation</td></tr>
+<tr><td><b>Supplement table:</b></td><td>Same as results table averaged from all images.</td></tr>
+<tr><td><b>Results plot:</b></td><td>NPS pr image and average.</td></tr>
+<tr><td><b>Results image:</b></td><td>Average 2d NPS pr image</td></tr>
+</table>
 
 ## Dimensions
 CatPhan module CTP401 or CTP404 is used to measure the distance between the air and Teflon rods. The actual distance is 50mm. Also the diagonal distance is calculated (actual distance=sqrt(2*50mm^2)=70.71mm).
