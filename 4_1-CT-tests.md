@@ -41,28 +41,13 @@ WIKIDOC PDFONLY -->
 Different phantoms have either wired ramps or beaded ramps for measuring slice thickness. Wired ramps are for axial scans and beaded ramps for helical scans. Select ramp type according to your phantom or adjust the parameters (position of ramps and ramp angle).
 <table>
 <tr>
-<td width="250"><b>ROIs:</b></td><td width="500">Two or four lines. Option to auto-center phantom.</td>
-<td width="250" rowspan="5"><img width="250" src="https://user-images.githubusercontent.com/16964680/234792009-94c6e6be-cc13-4d2d-a2f9-3475254f371f.png"></td>
+<td width="250"><b>ROIs:</b></td><td width="500">Two, four or six lines depending on phantom type.<br> Option to auto-center phantom.</td>
+<td width="250" rowspan="5"><img width="250" src="https://user-images.githubusercontent.com/16964680/234796071-4bc2a079-906b-4a6d-9eb4-52052b968e8d.png"></td>
 </tr>
-<tr><td><b>Results table:</b></td><td>Average value for each ROI and difference from central ROI</td></tr>
-<tr><td><b>Supplement table:</b></td><td>Standard deviation for each ROI</td></tr>
-<tr><td><b>Results plot:</b></td><td>Difference from central ROI and tolerance of +/-4 HU.</td></tr>
+<tr><td><b>Results table:</b></td><td>Nominal slice thickness from DICOM header, <br>found slice thickness for each line, average and <br>difference from nominal.</td></tr>
+<tr><td><b>Supplement table:</b></td><td>None</td></tr>
+<tr><td><b>Results plot:</b></td><td>Line profiles and calculated parameters, envelope of profile if beaded ramps.</td></tr>
 <tr><td><b>Results image:</b></td><td>None</td></tr>
-</table>
-
-Please find the plot of the profiles used to calculate FWHM in the Results plot tab and use the plot for validating the results.
-<table>
-<tr>
-<td><b>Axial slice thickness</b><br>
-CTP401/CTP404, CTP682 and the Siemens CT phantom have 23deg wire ramps to measure slice thickness for axial sequences. CTP682 (CatPhan 700) have only two horisontal ramps.</td>
-<td>
-<img width="250" src="https://user-images.githubusercontent.com/16964680/234794592-571d6ccb-a2a4-4901-85e7-423e6bdd1ffe.png">
-</td>
-</tr>
-<td><b>Helical slice thickness</b><br>
-CatPhan module CTP591 and the GE CT phantom have beaded ramps to measure slice thickness for helical series. For the CatPhan module the distance to these beaded ramps are for now hard coded. Please tell if this is not correct for CTP682 (CatPhan 700) or others. For the GE phantom the beads are not beads but drilled holes so a lower density is expected. The distance can be user defined.</td>
-<td><img width="250" src="https://user-images.githubusercontent.com/16964680/234796071-4bc2a079-906b-4a6d-9eb4-52052b968e8d.png"></td>
-</tr>
 </table>
 
 ## MTF
