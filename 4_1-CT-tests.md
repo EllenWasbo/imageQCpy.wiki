@@ -16,7 +16,7 @@ WIKIDOC PDFONLY -->
 ## Homogeneity
 <table>
 <tr>
-<td><b>ROIs:</b></td><td>Circular ROIs at 12, 15, 18 and 21 o'clock.</td>
+<td width="25%"><b>ROIs:</b></td><td width="50%">Circular ROIs at 12, 15, 18 and 21 o'clock.</td>
 <td width="25%" rowspan="5"><img src="https://user-images.githubusercontent.com/16964680/234792009-94c6e6be-cc13-4d2d-a2f9-3475254f371f.png"></td>
 </tr>
 <tr><td><b>Results table:</b></td><td>Average value for each ROI and difference from central ROI</td></tr>
@@ -28,8 +28,8 @@ WIKIDOC PDFONLY -->
 ## Noise
 <table>
 <tr>
-<td><b>ROIs:</b></td><td>One circular ROI</td>
-<td width="25%" rowspan="5"><img width="293" alt="image" src="https://github.com/user-attachments/assets/f76dfeb9-02b5-412b-84ef-9f6c8cf3b2c0"></td>
+<td width="25%"><b>ROIs:</b></td><td width="50%">One circular ROI</td>
+<td width="25%" rowspan="5"><img alt="image" src="https://github.com/user-attachments/assets/f76dfeb9-02b5-412b-84ef-9f6c8cf3b2c0"></td>
 </tr>
 <tr><td><b>Results table:</b></td><td>Average value in ROI, standard deviation (noise), <br>difference from average noise, average noise</td></tr>
 <tr><td><b>Supplement table:</b></td><td>None</td></tr>
