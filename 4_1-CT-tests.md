@@ -16,10 +16,11 @@ WIKIDOC PDFONLY -->
 ## Homogeneity
 <table><tr>
 <td>
-<b>ROIs:</b> Circular ROIs at 12, 15, 18 and 21 o'clock.<br>
-<b>Results table:</b> Mean value for each ROI and difference from central ROI <br>
-<b>Supplement table:</b> Standard deviation for each ROI<br>
-<b>Results plot:</b> Difference from central ROI and tolerance of +/-4 HU.
+<tr><td><b>ROIs:</b></td><td>Circular ROIs at 12, 15, 18 and 21 o'clock.</td></tr>
+<tr><td><b>Results table:</b></td><td>Mean value for each ROI and difference from central ROI</td></tr>
+<tr><td><b>Supplement table:</b></td><td>Standard deviation for each ROI</td></tr>
+<tr><td><b>Results plot:</b></td><td>Difference from central ROI and tolerance of +/-4 HU.</td></tr>
+<tr><td><b>Results image:</b></td><td>None</td></tr>
 </td>
 <td width="25%"><img src="https://user-images.githubusercontent.com/16964680/234792009-94c6e6be-cc13-4d2d-a2f9-3475254f371f.png"></td>
 </tr></table>
