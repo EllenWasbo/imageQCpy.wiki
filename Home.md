@@ -31,6 +31,8 @@ WIKIDOC CONFIG -->
 	h2 { margin-top: 3ex; font-size: 24px; }
 	h3 { margin-top: 3ex; font-size: 20px}
 
+	span.inline {display: inline;}
+
 	table.datafifo td, table.combinedtime td { border:1px solid grey; text-align: center;}
 	table.datafifo td:first-child { text-align: left; }
 	table.datafifo tr:first-child td { font-weight: bold; }
