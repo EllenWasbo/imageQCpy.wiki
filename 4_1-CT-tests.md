@@ -25,11 +25,11 @@ Mean value and standard deviation is calculated for one central and four perifer
 Mean value and standard deviation is calculated for one central, circular ROI. The radius can be edited.
 
 ## Slice thickness
-NB - please find the plot of the profiles used to calculate FWHM in the Results plot tab and use the plot for validation of the results.
+Different phantoms have either wired ramps or beaded ramps for measuring slice thickness. Wired ramps are for axial scans and beaded ramps for helical scans. Select ramp type according to your phantom or adjust the parameters (position of ramps and ramp angle). Please find the plot of the profiles used to calculate FWHM in the Results plot tab and use the plot for validating the results.
 <table>
 <tr>
 <td><b>Axial slice thickness</b><br>
-CTP401/CTP404, CTP682 and the Siemens CT phantom have 23deg wire ramps to measure slice thickness for axial sequences. CTP682 (CatPhan 700) have only two horisontal ramps. Ignore the vertical results for this module.</td>
+CTP401/CTP404, CTP682 and the Siemens CT phantom have 23deg wire ramps to measure slice thickness for axial sequences. CTP682 (CatPhan 700) have only two horisontal ramps.</td>
 <td>
 <img width="250" src="https://user-images.githubusercontent.com/16964680/234794592-571d6ccb-a2a4-4901-85e7-423e6bdd1ffe.png">
 </td>
