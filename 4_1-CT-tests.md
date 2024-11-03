@@ -125,6 +125,9 @@ This is an attempt to quantify ring artifacts by the largest difference from bac
 <tr><td><b>Results image:</b></td><td>Masked (and optionally smoothed) image within outer/inner ROI.</td></tr>
 </table>
 
+<!-- WIKIDOC PDFONLY
+<div class="breakbefore"> </div>
+WIKIDOC PDFONLY -->
 ## NPS
 <table>
 <tr>
