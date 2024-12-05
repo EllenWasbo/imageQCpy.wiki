@@ -20,6 +20,10 @@ Signal-difference-to-noise ratio (SDNR) extract average and standard deviation f
 ## Homogeneity
 Homogeneity per pixel and pr ROIs are calculated according to the European guidelines (see above). Please find the different options to display in the Result image tab using the dropdown list. Also be aware that the window level of the image can be temporarly adjusted from the toolbar figure options (Images, etc. - set min and max and colormap).
 
+For Siemens equipment one courner may be filled with a high value and for Hologic equiment an upper and lower rim may be filled with a high value. Use the option to mask pixels having maximum value.
+
+Increasing the limit for ignoring an ROI based on masked pixels from 0 % will cause the statistics of the unmasked pixels to be calculated. This limit cannot be set higher than 95% (i.e. accepting calculation of ROI statistics with as little as 5% of unmasked pixels left in an ROI).
+
 ## Variance image
 Similar to the same test in Xray mode, but with the option to mask pixels having the maximum value.
 
