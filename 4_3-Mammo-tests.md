@@ -13,6 +13,7 @@ The methods are generally based on [European guidelines for quality assurance in
 * [Ghost](#ghost)
 * [Modulation transfer function (MTF)](#mtf)
 * [Noise Power Spectrum (NPS)](#nps)
+* [CDMAM](#cdmam)
 
 ## SDNR
 Signal-difference-to-noise ratio (SDNR) extract average and standard deviation from a central (signal) and four surrounding ROIs (background). If Auto center is used, an object will be searched for, optionally ignoring an outer rim of specified width (default 30mm). If the found object has a width of 10 +/- 2mm it will be regarded as the expected object.
@@ -38,3 +39,6 @@ Share algorithms with Xray MTF test except for frequencies tabulated are 1, 2, 3
 
 ## NPS
 Share algorithms with Xray NPS test.
+
+## CDMAM
+(Currently in a validation process. Included since version 3.1.3)
