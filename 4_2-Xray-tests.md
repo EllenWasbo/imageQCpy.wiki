@@ -12,6 +12,11 @@ WIKIDOC PDFONLY -->
 ## Homogeneity
 Different methods for quantifying homogeneity are available. The different methods can be set from Method-dropdownlist. The methods use either five circular ROIs with different options for tabulated parameters or two different implementations of flat field tests. The first flatfield test use the same implementation as for [Mammography](#mammo-tests), the second have parameters from AAPM TG150 (2024) implemented. Both flatfield tests provide different visualizations in Result image.
 
+For the flat field test based on AAPM TG150:
+- Average and standard deviation are calculated for a continuous sliding ROI (using fast fourier transform). From this, maps of average, noise, SNR and variance pr ROI can be displayed. Global stastics are tabulated.
+- Local uniformity/noise uniformity and SNR uniformity is calculated. The neighbour ROIs are found from half the ROI size away as the sliding window used to calculate the ROI maps causes the true neighbour ROIs to be averaged over close to the same values.
+- Anomalous pixels are not clearly defined in TG150. In imageQC the anomalous pixels are defined as the pixels that differ from the average (within the surrounding ROI) by a user-defined number of standard deviations. The total anomalous pixels are counted, and also anomalous pixels pr ROI. No correction for the anomalous pixels are performed in the other calculations.
+
 ## Noise
 A rectangle covering user specified % of the image to calculated mean and standard deviation (noise).
 
