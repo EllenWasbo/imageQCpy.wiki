@@ -10,7 +10,7 @@ WIKIDOC PDFONLY -->
 * [Variance image](#variance-image)
 
 ## Homogeneity
-Circular ROIs are placed in center of image and in center of each quadrant where mean and standard deviation is calculated. Optionally define the position of the quadrant rois relative to image border. Alternatively use the flatfield method as for [Mammography](#mammo-tests).
+Different methods for quantifying homogeneity are available. The different methods can be set from Method-dropdownlist. The methods use either five circular ROIs with different options for tabulated parameters or two different implementations of flat field tests. The first flatfield test use the same implementation as for [Mammography](#mammo-tests), the second have parameters from AAPM TG150 (2024) implemented. Both flatfield tests provide different visualizations in Result image.
 
 ## Noise
 A rectangle covering user specified % of the image to calculated mean and standard deviation (noise).
