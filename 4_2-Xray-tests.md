@@ -42,6 +42,7 @@ Calculate a variance image to reveal artifacts in the image. Adjust the ROI size
 Variance pr ROI map is available from test Homogeneity flatfield/Mammo, but the variance image differ in being calculated for one ROI per pixel. In the flatfield test, a variance image is calculated per ROI and averaged to find the variance pr ROI map as defined in [European guidelines for quality assurance in breast cancer screening and diagnosis - Fourth edition supplements (2013)](https://op.europa.eu/en/publication-detail/-/publication/4e74ee9b-df80-4c91-a5fb-85efb0fdda2b). This publication refer to papers, that describe a variance image, not an average variance pr ROI. 
 
 ## Focal spot size
+(Since v3.1.3)
 The focal spot size (FS) is calculated according to equation 8 in AAPM TG150:
 
 $$ FS = \frac{1}{M-1} \left( \frac{\pi \theta_{spoke}}{180} \right) D^{IP}_{blur} $$
