@@ -46,4 +46,4 @@ The focal spot size (FS) is calculated according to equation 8 in AAPM TG150:
 
 $$ FS = \frac{1}{M-1} \left( \frac{\pi \theta_{spoke}}{180} \right) D^{IP}_{blur} $$
 
-The magnification M is found from the ratio of star pattern size automatically found in the image relative to the true size of the star pattern defined by the user. $$ \theta_{spoke} $$ is the angle of the lines of the star pattern as indicated on the object and defined by the user.
+The magnification M is found from the ratio of star pattern size automatically found in the image relative to the true size of the star pattern defined by the user. $\theta_{spoke}$ is the angle of the lines of the star pattern as indicated on the object and defined by the user.
