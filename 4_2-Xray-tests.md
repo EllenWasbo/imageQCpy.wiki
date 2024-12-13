@@ -50,7 +50,7 @@ The magnification M is found from the ratio of star pattern size automatically f
 The blur diameter $D^{IP}_{blur}$ in x and y direction is found by taking the variance image of the star pattern using a 2mm ROI size. Where the star lines are blurred, the variance is lowest. The user define an angular segment to average over in x and y direction and the average radial profile of the variance image is extracted. This profile is limited to the 50th percentile and inverted such that the blurred regions are the profile maxima. The maxima are found using peak-analysis and the center of the peak is used to calculate the blur diameter. Result image show the variance map and Result plot display the radial profile for x and y direction together with the found blur radius. If the last maxima in the profile is the only maximum of the profile, the magnification should be increased by increasing the source image distance relative to the source object distance. 
 <table>
 <tr>
-<td width="300">Star pattern with found pattern size</td>
+<td width="300">Star pattern with found pattern size (blue line)</td>
 <td width="300">Variance map with found blur diameters</td>
 <td width="300">Radial profile with found blur radius</td>
 </tr>
