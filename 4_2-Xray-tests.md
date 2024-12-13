@@ -44,4 +44,4 @@ Variance pr ROI map is available from test Homogeneity flatfield/Mammo, but the 
 ## Focal spot size
 The focal spot size is calculated according to equation 8 in AAPM TG150:
 
-$$ FS = \frac{1}{M-1} (\frac{pi theta_{spoke}}{180}) D^{IP}_{blur} $$
+$$ FS = \frac{1}{M-1} (\frac{\pi \theta_{spoke}}{180}) D^{IP}_{blur} $$
