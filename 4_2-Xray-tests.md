@@ -8,6 +8,7 @@ WIKIDOC PDFONLY -->
 * [Noise Power Spectrum (NPS)](#nps)
 * [Signal transfer properties (STP)](#stp) 
 * [Variance image](#variance-image)
+* [Focal spot size](#focal-spot-size)
 
 ## Homogeneity
 Different methods for quantifying homogeneity are available. The different methods can be set from Method-dropdownlist. The methods use either five circular ROIs with different options for tabulated parameters or two different implementations of flat field tests. The first flatfield test use the same implementation as for [Mammography](#mammo-tests), the second have parameters from AAPM TG150 (2024) implemented. Both flatfield tests provide different visualizations in Result image.
@@ -40,3 +41,7 @@ Calculate a variance image to reveal artifacts in the image. Adjust the ROI size
 
 Variance pr ROI map is available from test Homogeneity flatfield/Mammo, but the variance image differ in being calculated for one ROI per pixel. In the flatfield test, a variance image is calculated per ROI and averaged to find the variance pr ROI map as defined in [European guidelines for quality assurance in breast cancer screening and diagnosis - Fourth edition supplements (2013)](https://op.europa.eu/en/publication-detail/-/publication/4e74ee9b-df80-4c91-a5fb-85efb0fdda2b). This publication refer to papers, that describe a variance image, not an average variance pr ROI. 
 
+## Focal spot size
+The focal spot size is calculated according to equation 8 in AAPM TG150:
+
+$$ FS = \frac{1}{M-1} (\frac{pi theta_{spoke}}{180}) D^{IP}_{blur} $$
