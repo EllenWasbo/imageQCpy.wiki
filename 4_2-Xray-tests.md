@@ -56,7 +56,7 @@ The blur diameter $D^{IP}_{blur}$ in x and y direction is found by taking the va
 </tr>
 <tr>
 <td><img width="300" src="https://github.com/user-attachments/assets/0508fde4-c406-4c62-ba85-281068273b0b"></td>
-<td></td>
+<td><img width="300" src="https://github.com/user-attachments/assets/638f0f96-656f-41af-9ad2-5e7847093de9"</td>
 <td></td>
 </tr>
 </table>
