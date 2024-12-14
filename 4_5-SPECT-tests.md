@@ -2,9 +2,8 @@
 <h1 class="breakbefore">###_WIKIDOC_TITLE_###</h1>
 WIKIDOC PDFONLY -->
 
-* [Ring artifacts](#ring-artifacts)
-
 * [Spatial resolution](#spatial-resolution)
+* [Ring artifacts](#ring-artifacts)
 
 ## Spatial resolution
 The spatial resolution can be calulated from
