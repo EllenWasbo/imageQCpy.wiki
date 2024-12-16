@@ -45,7 +45,7 @@ Share algorithms with Xray NPS test.
 * Phantom v3.4 or v4.0 is detected based on grid direction in central part of phantom. Optionally adjust the tolerance of rotation in degrees.
 * Central average profiles is used to detect outside of image where signal differ more than 10% from median.
 * Verify found grid (green crosses indicating center of cells.
- * Optionally set rotation of image. (Landscape is not yet tested, yet).
+  * Optionally set rotation of image. (Landscape is not yet tested, yet).
 * Resolution is adjusted to 50&mu;m/pix.
 * Expected position of the discs:
  * for v3.4 is estimated from the two first cells of the four rows of thickest discs.
