@@ -62,5 +62,6 @@ Share algorithms with Xray NPS test.
 * When more than one image is loaded the results are combined to calculate a detection matrix. The minimum of this detection matrix will be corrected to 0.25 (if less) as random detection for one of the corners is 0.25.
 * Optionally the detection matrix can be smoothed with a given sigma. Default is 0.75 (cells). This value seem to fit quite well with other compared softwares.
 * For each disc diameter the detection matrix values (probabilities) per thickness is fit to a psychometric curve as defined in the European guidelines.
+  * The same f value is used for all curves. This f value is found from the pre-fit for the three mid diameters (number 6, 8 and 10).
 * The thickness where p = 0.625 is found for each diameter and theses threshold values is converted to predicted human readout.
 * The predicted human readout thresholds is fit to a third order polynomial and can be compared to achievable and acceptable values in the Threshold thickness plot.
