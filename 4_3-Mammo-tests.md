@@ -42,3 +42,15 @@ Share algorithms with Xray NPS test.
 
 ## CDMAM
 (Currently in a validation process. Included since version 3.1.3)
+* Phantom v3.4 or v4.0 is detected based on grid direction in central part of phantom. Optionally adjust the tolerance of rotation in degrees.
+* Central average profiles is used to detect outside of image where signal differ more than 10% from median.
+* Verify found grid (green crosses indicating center of cells.
+ * Optionally set rotation of image. (Landscape is not yet tested, yet).
+* Resolution is adjusted to 50&mu;m/pix.
+* Expected position of the discs:
+ * for v3.4 is estimated from the two first cells of the four rows of thickest discs.
+ * for v4.0 is 47 pixels = 2.35 mm from center in x/y direction.
+* For each cell center of cell is fine tuned using profiles normal to the grid-lines, finding the lines. Grid lines and what is outside the cell is masked.
+* Detrend is performed using a 2d polynomial fit avoiding signal in center and corners. This avoid incorrect detection of corners at the image border where the signal might gradually decrease/increase.
+* The masked and detrended image of each cell is averaged using a kernel with the size of the disc using fast fourier transform.
+* A circular search ROI with radius 3 pixels is placed in the center and the four corner positions of the average sub-image. The lowest value within each corner ROI is set as the minimum value for the corner. The corner with the lowest minimum is set as the found corner and the center value is compared to the remaining values. If the center value is the lowest of the remaining, the center is regarded as found. If both the correct corner is found and the center is found, the cell result is a True.
