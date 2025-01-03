@@ -16,6 +16,7 @@ If imageQC cannot find user preferences in AppData or Temp you will be asked to 
 
 ## Global settings (Config folder)
 While editing the default settings, changes will be saved to .yaml files in the Config folder. If multiple users save to the same files they will be warned (hopefully... - not fully explored yet).
+More about using sharepoint/Teams under [Automation](#automation).
 
 ### DICOM tags
 
