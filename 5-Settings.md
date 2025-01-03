@@ -6,7 +6,10 @@ _[gui code in folder config and for settings manager gui: ui/settings.. (many fi
 The Settings manager can be used to view and edit [local settings](#local-settings-user-references) (specific to user) and [global settings](#global-settings-config-folder)) (available to multiple users through a shared config folder).
 [Watch startup demo-video in imageQC channel on youtube showing how local and global settings are saved.](https://youtu.be/7ZsV5jduXf8?si=Mu5v0PxWA1iOlCbI)
 
-* [Local settings](#Local-settings--User-Preferences)
+* [Local settings - User Preferences](#local-settings-user-preferences)
+* [Global settings - config folder (Optionally shared)](#global-settings-config-folder)
+ * [DICOM tags and how these are read](#dicom-tags)
+  * [Special tag patterns](#special-tag-patterns)
 
 ![image](https://github.com/EllenWasbo/imageQCpy/assets/16964680/daeb5836-cd24-480a-b89e-936de0459740)
 
