@@ -1,0 +1,2 @@
+## Generate printable report
+Templates for customized printable reports can be found from File menu - Generate HTML report <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/report.png?raw=true" height="30px" /> (or from the icon on the top toolbar of the main window).
