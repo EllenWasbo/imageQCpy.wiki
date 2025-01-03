@@ -15,7 +15,7 @@ The settings is saved in user_perferences.yaml (can be opened in any text editor
 If imageQC cannot find user preferences in AppData or Temp you will be asked to generate a new user preferences file and link to the config folder.
 
 ## Global settings (Config folder)
-While editing the default settings, changes will be saved to .yaml files in the Config folder. If multiple users save to the same files they will be warned (hopefully...or if there are syncing issues with OneDrive/Sharepoint there might be added versions with your PCnumber appended to the file - not fully explored yet).
+While editing the default settings, changes will be saved to .yaml files in the Config folder. If multiple users save to the same files they will be warned (hopefully... - not fully explored yet).
 
 ### DICOM tags
 
@@ -60,6 +60,9 @@ or one column to facilitate plotting of trends.
 
 ### Automation
 Constancy testing generate frequent data in a repetitive manner. imageQC provide solutions to automate the analysis of these images/results. imageQC expect incoming images gathered in a specific folder.
+
+** Regardomg Sharepoint/OneDrive/Teams: **
+Typically one will share files using Sharepoint and Teams. Then the path to different files will be different from user to user. Please use the option in Teams "Add shortcut to OneDrive" and select saved paths for automation via your OneDrive. Then the paths will contain the text "C:/Users/_username_/OneDrive". On startup imageQC will identify these paths and temporarly change the username to the currently logged in user.
 
 **Import settings:**
 Specify the folder where incoming DICOM-files are gathered. Define how to rename the incoming DICOM files based on DICOM header. 
