@@ -12,6 +12,7 @@ Constancy controls have a repetitive nature. The Automation-template option is c
 * [Creating automation templates for reading vendor report files](#automation-templates-for-vendor-report-files)
 * [Running the templates](#running-the-templates)
 * [Watching trends with dashboard](#watching-trends-with-dashboard)
+* [Generate printable report](#generate-printable-report)
 
 ## Set up test protocols
 For all our labs where we perform constancy testing we prefer a locally defined test protocol instead of a vendor specific test protocol (if not mandatory). The results from the vendor specific test protocol (if any) may be harder to auto-forward to a path and we are in general forced to collecting these files using a memory stick which is quite cumbersome if you have many labs. To our experience the locally defined test protocols in clinical mode also perform quicker and the technicians performing the tests in between patients are more familiar to the clinical mode/workflow.
@@ -93,6 +94,7 @@ Examples:
 ## Watching trends with dashboard
 The results generated in the output txt-files can be viewed as trendlines. imageQC offer an option to watch these trendlines using python dashboards. The dashboard and the plot options are [configurable from Settings.](https://github.com/EllenWasbo/imageQCpy/wiki/5-Settings#automation).
 
-
+## Generate printable report
+Templates for customized printable reports can be found from File menu - Generate HTML report <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/report.png?raw=true" height="30px" /> (or from the icon on the top toolbar of the main window).
 
 
