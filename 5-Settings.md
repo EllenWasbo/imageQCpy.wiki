@@ -8,8 +8,15 @@ The Settings manager can be used to view and edit [local settings](#local-settin
 
 * [Local settings - User Preferences](#local-settings-user-preferences)
 * [Global settings - config folder (Optionally shared)](#global-settings-config-folder)
- * [DICOM tags and how these are read](#dicom-tags)
-  * [Special tag patterns](#special-tag-patterns)
+  * [DICOM tags and how these are read](#dicom-tags)
+    * [Special tag patterns - for informative display](#special-tag-patterns)
+    * [Tag patterns format - for formatting how tags are read and used](#tag-patterns-format)
+    * [Rename patterns - for automatic renaming of files and folders](#rename-patterns)
+    * [Tag patterns sort - for sorting DICOM files](#tag-patterns-sort)
+  * [Digit templates - for reading text in image (test Num)](#digit-templates)
+  * [Parameter sets / output - for defining how to analyse and what to output as text](#parameter-sets-output)
+  * [QuickTest templates - for defining which test to apply on which image(s)](#quicktest-templates)
+  * [Automation - combining the above for effective automation](#automation)
 
 ![image](https://github.com/EllenWasbo/imageQCpy/assets/16964680/daeb5836-cd24-480a-b89e-936de0459740)
 
