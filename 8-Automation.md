@@ -92,7 +92,7 @@ Examples:
 * `python -m imageQC.imageQC -a vendor PET` will skip import of new files and run all vendor templates with modality PET
 
 ## Watching trends with dashboard
-The results generated in the output txt-files can be viewed as trendlines. imageQC offer an option to watch these trendlines using python dashboards. The dashboard and the plot options are [configurable from Settings.](https://github.com/EllenWasbo/imageQCpy/wiki/5-Settings#automation).
+The results generated in the output txt-files can be viewed as trendlines. imageQC offer an option to watch these trendlines using python dashboards. The dashboard and the plot options are [configurable from Settings.](https://github.com/EllenWasbo/imageQCpy/wiki/3-Settings#automation).
 
 ## Generate printable report
 Templates for customized printable reports can be found from File menu - Generate HTML report <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/report.png?raw=true" height="30px" /> (or from the icon on the top toolbar of the main window).
