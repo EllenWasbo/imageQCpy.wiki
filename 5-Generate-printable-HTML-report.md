@@ -25,6 +25,6 @@ For the specific tests result table, plots and result images can be added to the
 
 If using a QuickTest template with specified names for the images these specified names will be used in the report, else auto-generated image names will be used (img0, img1....).
 
-The next image is another simple report sample where eight gamma camera images is sorted by frame (detector) and acquisition date to visualize a change in artefacts over time. The result image is displayed setting the with pr image to 12% to make sure eight images fit on one row. A note is also added using the add note tool for the element <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/file.png?raw=true" height="30px" />..
+The next image is another simple report sample where eight gamma camera images is sorted by frame (detector) and acquisition date to visualize a change in artefacts over time. The result image is displayed setting the width pr image to 12% to make sure eight images fit on one row. A note is also added using the add note tool for the element <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/file.png?raw=true" height="30px" />..
 
 <img width="922" alt="image" src="https://github.com/user-attachments/assets/6115e607-50a9-4a2d-833e-411820c38751" />
