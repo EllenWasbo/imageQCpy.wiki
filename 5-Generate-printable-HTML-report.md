@@ -15,7 +15,6 @@ Below is the first page of an example report together with the report generator.
 * a table at top with two cells, a header text to the left and an image to the right (you may for example change the header text and the img url to the url of your hospital logo)
 * a text containing some imageQC specific hash-codes #TODAY and #USERNAME and #VERSION to generate a standardized text on when the report was generated, by whom and using which version om imageQC.
 
-The rest of the elements are descibed below.
 <img width="783" alt="image" src="https://github.com/user-attachments/assets/499914a8-2b18-4f67-8ba7-137e37c66f6e" />
 
 The element with header "Acquisiton" is added as a element type _html_element_ whith another imageQC specific hash-code to extract DICOM header information from the currently active image or a specific image number. The available DICOM elements to use is the same as in the DICOM header display in the main window.
