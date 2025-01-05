@@ -65,16 +65,16 @@ This is used for configuring a simple version of text recognition for the purpos
 ### Parameter sets / output
 Parameters for tests (e.g. ROI sizes, ROI postions, selected methods specific to each test) can be saved in parameter sets. 
 Output settings are also saved together with these parameters. The output settings define general settings for copy tables in GUI to clipboard 
-(e.g. decimal mark, include headers, transpose table). The output settings can also specify how to output when [QuickTest](https://github.com/EllenWasbo/imageQCpy/wiki/4-Image-Tests#using-quicktest) option is used.
+(e.g. decimal mark, include headers, transpose table). The output settings can also specify how to output when [QuickTest](4-Image-Tests#using-quicktest) option is used.
 
 [Watch demo-video in imageQC channel on youtube with tutorial on how to configure output from QuickTest.](https://youtu.be/uAvOPBkcsqQ?version=3&vq=hd1080)
 
 ### QuickTest templates
 The QuickTest template define which tests to perform on a set of images - used for tests repeated periodically. All results are summed into one row
-or one column to facilitate plotting of trends.
+or one column to facilitate plotting of trends. Read more in [the chapter about image tests](4-Image-Tests#using-quicktest).
 
 ### Report templates
-The Report templates are used to generate printable reports. These templates are created and edited using the report tool found from the File menu or the top main toolbar. In Settings, one can see the content, rename, delete and change order of templates.
+The Report templates are used to generate printable reports. These templates are created and edited using the report tool found from the File menu or the top main toolbar. In Settings, one can see the content, rename, delete and change order of templates. Read more in the [chapter about reporting](5-Generate-printable-HTML-report).
 
 ### Automation
 Constancy testing generate frequent data in a repetitive manner. imageQC provide solutions to automate the analysis of these images/results. imageQC expect incoming images gathered in a specific folder.
