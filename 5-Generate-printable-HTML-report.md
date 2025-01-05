@@ -5,11 +5,14 @@ _[code in ui/generate_report.py]_
 
 _(since version 3.1.3)_
 
-A template generator for customized printable reports can be found from File menu - Generate HTML report <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/report.png?raw=true" height="30px" />.
+The report generator to customize templates for printable reports can be found from File menu - Generate HTML report <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/report.png?raw=true" height="30px" />.
 
-The purpose of these templates is to facilitate generating standardized pdf reports.
+The purpose is to facilitate generating standardized pdf reports. Also, these templates offer a convenient method to display multiple images or result-images, side by side when looking for an overview or visualize differences.
 
-Also, these templates offer a convenient method to display multiple images or result-images, side by side when looking for an overview or visualize differences.
+The report is generated using html-codes which can be printed as pdf. You will not have to know html to create the report template as a number of elements is auto-generated. Also, a default html head with css (styling information) is included to give a pretty layout without any css competence.
 
-Below is the first page of an example report together with the report generator.
+Below is the first page of an example report together with the report generator. The first two template elements are default elements:
+* a table at top with two cells, a header text to the left and an image to the right (you may for example change the header text and the img url to the url of your hospital logo)
+* a text containing some imageQC specific hash-codes #TODAY and #USERNAME and #VERSION to generate a standardized text on when the report was generated, by whom and using which version om imageQC.
+The rest of the elements are descibed below.
 <img width="783" alt="image" src="https://github.com/user-attachments/assets/499914a8-2b18-4f67-8ba7-137e37c66f6e" />
