@@ -10,11 +10,11 @@ Artifacts can be added to the currently active image or all loaded images. The a
 Artifacts can be generated as geometric shapes (circle/rectangle) with given value and with a given smoothing. The artifacts can be applied to the image by adding the value to the current pixel values or multiplying the image by the given value. One may also add noise as poisson noise based on the current pixel values. Multiple artifacts can be applied to the same image. For example one may first multiply the image by zero within a large rectangel and then add some value to a optionally smoothed shape, and then again apply noise and/or some extra geometrically shaped details.
 
 Image below with example of a gamma camera image where the original pixel values are erased by multiplying with zero, then added value 1000 to the same area, adding poisson noise and adding circular artifact with smooth edges multiplying by value 0.92 (gradually closer to 1.0 at the border). This could simulate an issue with a PMT for the gamma camera.
-![image](https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/sim_1.png)
+![image](https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/sim_1.png?raw=true)
 
 Another example where the original signal of an image is set to zero and then adding two simulated line sources with different resolution (gaussian blur) and then added noise. (Note that adding noise will require values > 0. Values <= 0 are therefore set to 1 before adding noise.)
 
-![image](https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/sim_2.png)
+![image](https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/sim_2.png?raw=true)
 
 Giving no name to the artifacts will cause auto generated names. When editing the artifact settings, the name will be updated unless given a name that do not start with the geometric shape (circle, ring or rectangle). If given a specific name this will be kept when editing the settings unless the name is manually edited.
 
