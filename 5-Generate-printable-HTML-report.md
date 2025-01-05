@@ -27,7 +27,7 @@ Below is the first page of an example report together with the report generator.
 * the header and imageQC icon added as a table of two cells. Tip: change the img url to the url of your hospital logo.
 * a right aligned text containing some imageQC specific hash-codes (#TODAY and #USERNAME and #VERSION) to add text indicating when the report was generated, by whom and using which version om imageQC.
 
-<img width="1000" src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/5_rep_1.png">
+<img width="1000" src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/5_rep_1.png?raw=true">
 
 The element with header "Acquisiton" is added as type _html_element_ with the imageQC specific hash-code to extract DICOM header information. The available DICOM elements to use in the report is the same as in the DICOM header display in the main window. A table of selected tags can be auto-created.
 
@@ -41,4 +41,4 @@ If using a QuickTest template with specified names for the images these specifie
 
 The next image is another simple report sample where eight gamma camera images is sorted by frame (detector) and acquisition date to visualize a change in artefacts over time. The result image is displayed setting the width pr image to 12% to make sure eight images fit on one row. A note is also added using the add note tool for the element <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/file.png?raw=true" height="30px" />..
 
-<img width="1200" alt="image" src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/5_rep_3.png" />
+<img width="1200" alt="image" src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/5_rep_3.png?raw=true" />
