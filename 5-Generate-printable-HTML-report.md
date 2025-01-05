@@ -18,5 +18,9 @@ Below is the first page of an example report together with the report generator.
 The rest of the elements are descibed below.
 <img width="783" alt="image" src="https://github.com/user-attachments/assets/499914a8-2b18-4f67-8ba7-137e37c66f6e" />
 
-The element with header "Acquisiton" is added as a html_element whith another imageQC specific hash-code to extract DICOM header information from the currently active image or a specific image number. The available DICOM elements to use is the same as in the DICOM header display in the main window.
+The element with header "Acquisiton" is added as a element type _html_element_ whith another imageQC specific hash-code to extract DICOM header information from the currently active image or a specific image number. The available DICOM elements to use is the same as in the DICOM header display in the main window.
 <img width="446" alt="image" src="https://github.com/user-attachments/assets/7865a5a4-d56d-4bad-a8fa-5e7f41bfafb5" />
+
+Next, the element with header "Images" is a element type _image_ and takes all loaded images and display these with a given number of images pr row.
+
+
