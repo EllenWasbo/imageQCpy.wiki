@@ -1,9 +1,7 @@
 <!-- WIKIDOC PDFONLY
 <h1 class="breakbefore">###_WIKIDOC_TITLE_###</h1>
 WIKIDOC PDFONLY -->
-_[code in ui/generate_report.py]_
-
-_(since version 3.1.3)_
+_[code in ui/generate_report.py]   (since version 3.1.3)_
 
 The report generator to customize templates for printable reports can be found from File menu - Generate HTML report <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/report.png?raw=true" height="30px" />.
 
