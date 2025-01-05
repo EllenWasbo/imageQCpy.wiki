@@ -3,7 +3,7 @@
 WIKIDOC PDFONLY -->
 _[gui code in folder config and for settings manager gui: ui/settings.. (many files) ]_
 
-The Settings manager can be used to view and edit [local settings](#local-settings-user-references) (specific to user) and [global settings](#global-settings-config-folder)) (available to multiple users through a shared config folder).
+The Settings manager can be used to view and edit [local settings](#local-settings-user-preferences) (specific to user) and [global settings](#global-settings-config-folder)) (available to multiple users through a shared config folder).
 [Watch startup demo-video in imageQC channel on youtube showing how local and global settings are saved.](https://youtu.be/7ZsV5jduXf8?si=Mu5v0PxWA1iOlCbI)
 
 * [Local settings - User Preferences](#local-settings-user-preferences)
