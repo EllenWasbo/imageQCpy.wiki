@@ -16,6 +16,7 @@ The Settings manager can be used to view and edit [local settings](#local-settin
   * [Digit templates - for reading text in image (test Num)](#digit-templates)
   * [Parameter sets / output - for defining how to analyse and what to output as text](#parameter-sets-output)
   * [QuickTest templates - for defining which test to apply on which image(s)](#quicktest-templates)
+  * [Report templates - templates for printable reports](#report-templates)
   * [Automation - combining the above for effective automation](#automation)
 
 ![image](https://github.com/EllenWasbo/imageQCpy/assets/16964680/daeb5836-cd24-480a-b89e-936de0459740)
@@ -71,6 +72,9 @@ Output settings are also saved together with these parameters. The output settin
 ### QuickTest templates
 The QuickTest template define which tests to perform on a set of images - used for tests repeated periodically. All results are summed into one row
 or one column to facilitate plotting of trends.
+
+### Report templates
+The Report templates are used to generate printable reports. These templates are created and edited using the report tool found from the File menu or the top main toolbar. In Settings, one can see the content, rename, delete and change order of templates.
 
 ### Automation
 Constancy testing generate frequent data in a repetitive manner. imageQC provide solutions to automate the analysis of these images/results. imageQC expect incoming images gathered in a specific folder.
