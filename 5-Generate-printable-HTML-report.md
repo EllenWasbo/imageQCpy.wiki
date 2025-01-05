@@ -24,3 +24,4 @@ Next, the element with header "Images" is a element type _image_ and takes all l
 
 For the specific tests result table, plots and result images can be added to the report. The black header with the test name will automatically be added. While generating the report the active images and active test and view is updated to generate the views and copy these to the report. The visualization settings in main window is therefor the settings used for the report. (For plots and images the images will be added as base64 strings such that the report can be saved as one standalone file).
 
+If using a QuickTest template with specified names for the images these specified names will be used in the report, else auto-generated image names will be used (img0, img1....).
