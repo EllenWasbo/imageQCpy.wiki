@@ -19,7 +19,7 @@ The Settings manager can be used to view and edit [local settings](#local-settin
   * [Report templates](#report-templates) - templates for printable reports
   * [Automation](#automation) - combining the above for effective automation
 
-<img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/settings_quicktest.png" width="1100" />
+<img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/settings_quicktest.png" width="1200" />
 
 ## Local settings (User Preferences)
 The main purpose of the local settings is to give the system information about where to find the global settings = the config folder. The config folder can be shared between many users if located on a path available to all the users.
