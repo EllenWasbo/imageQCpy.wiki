@@ -42,7 +42,7 @@ To estimate MTF from $h_{fit}$:
 
 $$ MTF = \frac{H(k)}{F(k)} \approx \frac{H_{fit}(k)}{F(k)} = \frac{\sigma_1 \cdot g(k| 1 / \sigma_1, A_1) + \sigma_2 \cdot g(k| 1 / \sigma_2, A_2)}{\sigma_F \cdot g(k| 1 / \sigma_F, A_F)} $$
 
-$h_{fit}$ (i.e. the pre-smoothed LSF, or LSF if &sigma;_F is zero) can thus be generated from the parameters &sigma;_1, &sigma;_2, A~1~ and A<sub>2</sub>.
+$h_{fit}$ (i.e. the pre-smoothed LSF, or LSF if &sigma;<sub>F</sub> is zero) can thus be generated from the parameters &sigma;<sub>1</sub>, &sigma;<sub>2</sub>, A<sub>1</sub> and A<sub>2</sub>.
 The same parameters can be used, according to the equation above, to generate MTF. Just note that the frequencies (k), have to be multiplied by 2&pi; due to the Fourier definition. Also, MTF should be normalized to 1 at k=0. I.e. in Excel(ish) and unnormalized:
 
 ```bash
