@@ -130,5 +130,5 @@ To remove noise from the tails of the discrete LSF one can fade out and cut the 
 With a cylinder of air (or cylinder in air): Note that with a very noisy image and/or with edge enhancement you might get a cutoff in your signal for pixels supposed to have values lower than -1024. Watch the sorted pixel values to detect truncated signal (see illustration below) and don't use those results. The LSF will be asymmetric, though fitted to a symmetric double gaussian. The MTF will be underestimated. We tend to use the Teflon insert when checking the MTF routinely with this method.
 
 In the figure below the sorted pixelvales are plotted for the air cylinder in Catphan imaged with thin slices and sharp filter. The image is noisy, but the noise is truncated in air for values lower than -1024 HU. The edge spread function is affected by this and the results should not be used.
-<img width="1200" src="https://github.com/EllenWasbo/imageQCpy/assets/16964680/55ccbe32-2245-4e71-a368-9ea029f3563d">
+<img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/mtf_cut_values.png" width="1000" />
 
