@@ -57,8 +57,8 @@ The blur diameter $D^{IP}_{blur}$ in x and y direction is found by taking the va
 <td width="300">Radial profile with found blur radius</td>
 </tr>
 <tr>
-<td><img width="300" src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/xray_foc_1.png"></td>
-<td><img width="300" src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/xray_foc_2.png"></td>
-<td><img width="300" src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/xray_foc_3.png"></td>
+<td><img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/xray_foc_1.png?raw=true" width="300" /></td>
+<td><img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/xray_foc_2.png?raw=true" width="300" /></td>
+<td><img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/xray_foc_3.png?raw=true" width="300" /></td>
 </tr>
 </table>
