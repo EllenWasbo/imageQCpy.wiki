@@ -45,9 +45,7 @@ By default the window level is set to the window level settings defined in the D
 To select a specific region of the image to set the window level above, use <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/rectangle.png?raw=true" height="30px" /> from the toolbar above the image to define the region of interest.
 
 ### Edit view
-The first (left) toolbar above the image have standard buttons from the matplotlib library. Read more about these in [here](https://matplotlib.org/3.2.2/users/navigation_toolbar.html)
-
-The second (right) toolbar:
+The first (left) toolbar above the image have standard buttons from the matplotlib library. Read more about these in [here](https://matplotlib.org/3.2.2/users/navigation_toolbar.html).
 * <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/refresh.png?raw=true" height="30px" /> Force refresh of image if needed.
 * <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/colorbar.png?raw=true" height="30px" /> Select colorbar for the image from a typical list. A longer list of colormaps can be found from the "Figure options" button in the left toolbar (tab "Images, etc.", Colormap).
 * <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/rectangle.png?raw=true" height="30px" /> Activate this rectangle tool to define a rectangular part of the image for setting window level or when defining ROIs in test ROI or Num.
