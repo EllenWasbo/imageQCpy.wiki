@@ -9,7 +9,7 @@ _[code in ui/open_multi.py]_
 * [Edit DICOM header display](#edit-dicom-header-display)
 
 ## Open images
-* <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/open.png?raw=true" height="30px" /> The standard option to select file(s) from one folder. By default it will filter files with the extension .dcm, but change to 'All files' to be able to select other extensions used for DICOM files.
+* <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/open.png?raw=true" height="30px" style="vertical-align: middle;"/> The standard option to select file(s) from one folder. By default it will filter files with the extension .dcm, but change to 'All files' to be able to select other extensions used for DICOM files.
 * <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/openMulti.png?raw=true" width="30px" /> Advanced selection of files from a folder that might have multiple subfolders containing DICOM images. Read more about this option below.
 * <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/play.png?raw=true" width="30" /> Open files using automation-templates for effectively analysing images on a routine basis (constancy controls). Read more about this in [chapter about automation](8-Automation).
 
