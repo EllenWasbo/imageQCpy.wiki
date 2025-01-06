@@ -21,17 +21,18 @@ These are the type of elements that can be added <img src="https://github.com/El
 
 While generating the report, the active image, active test and view is updated in the main window to generate the displays and copy these to the report. (Images and plots will be added as base64 strings such that the report can be saved as one standalone file).
 
-A note (plain text or html code) can also be added before or after each element as a comment or extra information. Use the <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/file.png?raw=true" height="30px" /> button.
+A note (plain text or html code) can also be added before or after each element as a comment or extra information. Use the 
+<img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/file.png?raw=true" height="30px" /> button.
 
 Below is the first page of an example report together with the report generator. The first two template elements are default (editable) elements:
 * the header and imageQC icon added as a table of two cells. Tip: change the img url to the url of your hospital logo.
 * a right aligned text containing some imageQC specific hash-codes (#TODAY and #USERNAME and #VERSION) to add text indicating when the report was generated, by whom and using which version om imageQC.
 
-<img width="1000" src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/5_rep_1.png">
+<img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/5_rep_1.png" width="1000" />
 
 The element with header "Acquisiton" is added as type _html_element_ with the imageQC specific hash-code to extract DICOM header information. The available DICOM elements to use in the report is the same as in the DICOM header display in the main window. A table of selected tags can be auto-created.
 
-<img width="446" alt="image" src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/5_rep_2.png">
+<img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/5_rep_2.png" width="446" />
 
 Next, the element with header "Images" is a element type _image_ and takes all loaded images and display these with a given number of images pr row.
 
@@ -41,4 +42,4 @@ If using a QuickTest template with specified names for the images these specifie
 
 The next image is another simple report sample where eight gamma camera images is sorted by frame (detector) and acquisition date to visualize a change in artefacts over time. The result image is displayed setting the width pr image to 12% to make sure eight images fit on one row. A note is also added using the add note tool for the element <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/file.png?raw=true" height="30px" />..
 
-<img width="1200" alt="image" src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/5_rep_3.png?raw=true" />
+<img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/5_rep_3.png?raw=true" width="1200" />
