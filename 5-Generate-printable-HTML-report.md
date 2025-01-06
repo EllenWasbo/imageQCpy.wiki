@@ -9,8 +9,9 @@ The purpose is to facilitate generating standardized pdf reports. Also, these te
 
 The report is generated using html-codes which can be printed as pdf. You will not have to know how to write html to create the report template as a number of elements is auto-generated, but to force the layout you may benefit from html-knowledge. Also, a default html head with css (styling information) is included to give a pretty layout without any css competence.
 
-These are the type of elements that can be added <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/add.png?raw=true" height="30px" /> to the report:
-<table>
+These are the type of elements that can be added 
+<img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/add.png?raw=true" height="30px" /> to the report:
+<table style="margin-left: auto;margin-right: auto;border: 1px solid gray;">
 <tr><td>_html_element_</td><td>Add html code or plain text with an optional header text.</td></tr>
 <tr><td>_html_table_row_</td><td>Add a row to add elements side by side.</td></tr>
 <tr><td>_result_table_</td><td>Add a result table (or supplement table) from one of the calculated tests.</td></tr>
