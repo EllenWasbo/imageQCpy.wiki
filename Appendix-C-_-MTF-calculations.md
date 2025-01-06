@@ -2,7 +2,7 @@
 <h1 class="breakbefore">###_WIKIDOC_TITLE_###</h1>
 WIKIDOC PDFONLY -->
 
-_[code in scripts/calculate_qc.py (from v3.1.3: scripts/mtf_methods.py)]_ 
+_[code in scripts/mtf_methods.py)]_ 
 
 * [Gaussian fit of (pre-filtered) LSF explained](#gaussian-fit-of-pre-filtered-lsf-explained)
 * [MTF from point in 2d matrix](#mtf-from-point-in-2d-matrix)
