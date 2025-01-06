@@ -6,20 +6,20 @@ _[gui code in folder config and for settings manager gui: ui/settings.. (many fi
 The Settings manager can be used to view and edit [local settings](#local-settings-user-preferences) (specific to user) and [global settings](#global-settings-config-folder)) (available to multiple users through a shared config folder).
 [Watch startup demo-video in imageQC channel on youtube showing how local and global settings are saved.](https://youtu.be/7ZsV5jduXf8?si=Mu5v0PxWA1iOlCbI)
 
-* [Local settings - User Preferences](#local-settings-user-preferences)
-* [Global settings - config folder (Optionally shared)](#global-settings-config-folder)
-  * [DICOM tags and how these are read](#dicom-tags)
-    * [Special tag patterns - for informative display](#special-tag-patterns)
-    * [Tag patterns format - for formatting how tags are read and used](#tag-patterns-format)
-    * [Rename patterns - for automatic renaming of files and folders](#rename-patterns)
-    * [Tag patterns sort - for sorting DICOM files](#tag-patterns-sort)
-  * [Digit templates - for reading text in image (test Num)](#digit-templates)
-  * [Parameter sets / output - for defining how to analyse and what to output as text](#parameter-sets-output)
-  * [QuickTest templates - for defining which test to apply on which image(s)](#quicktest-templates)
-  * [Report templates - templates for printable reports](#report-templates)
-  * [Automation - combining the above for effective automation](#automation)
+* [Local settings](#local-settings-user-preferences) - User Preferences
+* [Global settings](#global-settings-config-folder) - config folder (Optionally shared)
+  * [DICOM tags](#dicom-tags) and how these are read
+    * [Special tag patterns](#special-tag-patterns) - for informative display
+    * [Tag patterns format](#tag-patterns-format) - for formatting how tags are read and used
+    * [Rename patterns](#rename-patterns) - for automatic renaming of files and folders
+    * [Tag patterns sort](#tag-patterns-sort) - for sorting DICOM files
+  * [Digit templates](#digit-templates) - for reading text in image (test Num)
+  * [Parameter sets / output](#parameter-sets-output) - for defining how to analyse and what to output as text
+  * [QuickTest templates](#quicktest-templates) - for defining which test to apply on which image(s)
+  * [Report templates](#report-templates) - templates for printable reports
+  * [Automation](#automation) - combining the above for effective automation
 
-![image](https://github.com/EllenWasbo/imageQCpy/assets/16964680/daeb5836-cd24-480a-b89e-936de0459740)
+<img src="https://github.com/EllenWasbo/imageQCpy/assets/16964680/daeb5836-cd24-480a-b89e-936de0459740" width="1100" />
 
 ## Local settings (User Preferences)
 The main purpose of the local settings is to give the system information about where to find the global settings = the config folder. The config folder can be shared between many users if located on a path available to all the users.
