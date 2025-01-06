@@ -60,8 +60,6 @@ Imaging a small bead (CT) or point source (NM) can be used to calculate MTF or F
 * For CT the gaussian fit use the sum of two gaussians allowing one of these amplitudes to be negative (edge enhancement). For NM, SPECT, PET the gaussian fit use a single gaussian.
 
 ## MTF from 2d line or edge
-_[scripts/calculate_qc.py/def calculate_MTF_2d_line_edge]_
-
 The 2d image of a slanted line or edge is used to calculate MTF for different modalities. The following steps are used:
 * Find position of edge/line for each row in ROI. Linear fit these positions to find theoretical line/edge.
 * Sort all pixels by distance to the linear fitted line.
@@ -71,8 +69,6 @@ The 2d image of a slanted line or edge is used to calculate MTF for different mo
 * For Xray/Mammo the gaussian fit is performed using the sum of two positive gaussians, for NM/SPECT/PET one single gaussian. For CT - see [MTF from circular edge](#mtf-from-circular-edge)
 
 ## MTF from 3d line
-_[scripts/calculate_qc.py/def calculate_MTF_3d_line]_
-
 To calculate MTF (x/y) from a wire (in CT) or a line source (SPECT/PET) the following method is used:
 
 * The images are sorted by z-position and the 3d ROI matrix is summed in x and y direction to form 2d matrixes.
@@ -86,16 +82,12 @@ To calculate MTF in z-direction from a wire (in CT) or a line source (SPECT/PET)
 * For SPECT/PET the algorithm can handle one or two line sources. Plot "Line source max z-profile" display how the sources are identified.
 
 ## MTF from 3d edge
-_[scripts/calculate_qc.py/def calculate_MTF_3d_z_edge]_
-
 To find the z-resolution using a plane slightly oblique to the xy-plane the following steps are implemented:
 * Find position of edge/line for each xy-position within the ROI. Fit these positions to a plane.
 * Sort all pixels by distance to the fitted plane.
 * and then the process is similar to the one described above for 2d edge.
 
 ## MTF from circular edge
-_[scripts/calculate_qc.py/def calculate_MTF_circular_edge]_
-
 The principle of MTF from slanted edge frequently used for xray images is used to obtain presampling by sorting the pixel values by its distance to the edge. The same presampling effect can be obtained from a circular edge by sorting the pixel values by distance to the center of the circle. For CT this is convenient as phantoms like CatPhan or the ACR phantom contain cylindrical sensitometric targets. Also, as described by [_Richard et al_](http://www.ncbi.nlm.nih.gov/pubmed/22830744), for iterative reconstruction the MTF is dependent on contrast and thus this technique can be used to explore this dependency having multiple contrasts in the same image. Note that the TTF-test handle multiple ROIs for the different cylinders (and contrasts).
 
 _References:_
