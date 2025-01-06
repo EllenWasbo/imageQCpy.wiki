@@ -46,8 +46,8 @@ h<sub>fit</sub> (i.e. the pre-smoothed LSF, or LSF if &sigma;<sub>F</sub> is zer
 The same parameters can be used, according to the equation above, to generate MTF. Just note that the frequencies (k), have to be multiplied by 2&pi; due to the Fourier definition. Also, MTF should be normalized to 1 at k=0. I.e. in Excel(ish) and unnormalized:
 
 ```bash
-MTF_uncorrected(k) = A1 * sigma1 * EXP(-0.5 * (k * 2 * PI() * sigma1) ^2) + A2 * sigma2 * EXP(-0.5 * (k * 2 * PI() * sigma2) ^2)
-MTF_corrected(k) = MTF_uncorrected(k) / (AF * sigmaF * EXP(-0.5 * (k * 2 * PI() * sigmaF) ^2))
+MTF_uncorrected(k) = A1*sigma1 * EXP(-0.5*(k*2*PI()*sigma1)^2) + A2*sigma2 * EXP(-0.5*(k*2*PI()*sigma2)^2)
+MTF_corrected(k) = MTF_uncorrected(k) / (AF*sigmaF*EXP(-0.5*(k*2*PI()*sigmaF)^2))
 ```
 For NM, SPECT and PET FWHM and FWTM are tabulated in the Results table instead of MTF as FWHM/FWTM typically are reported for these modalities. MTF can be found from the Results plot or calculated/generated from the parameters as described above.
 
