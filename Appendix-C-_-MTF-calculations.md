@@ -34,7 +34,7 @@ The Fourier transform of the above convolution becomes a multiplication:
 
 $$ H(k) = MTF \cdot F(k) = MTF \cdot \sigma_F \cdot g(k| 1 / \sigma_F, A_F) $$
 
-h(x) is fitted to a sum of two gaussians (h_fit)
+h(x) is fitted to a sum of two gaussians ($h_{fit}$)
 
 $$ h_{fit} (x) = g(x | \sigma_1, A_1) + g(x | \sigma_2, A_2) $$
 
@@ -130,5 +130,5 @@ To remove noise from the tails of the discrete LSF one can fade out and cut the 
 With a cylinder of air (or cylinder in air): Note that with a very noisy image and/or with edge enhancement you might get a cutoff in your signal for pixels supposed to have values lower than -1024. Watch the sorted pixel values to detect truncated signal (see illustration below) and don't use those results. The LSF will be asymmetric, though fitted to a symmetric double gaussian. The MTF will be underestimated. We tend to use the Teflon insert when checking the MTF routinely with this method.
 
 In the figure below the sorted pixelvales are plotted for the air cylinder in Catphan imaged with thin slices and sharp filter. The image is noisy, but the noise is truncated in air for values lower than -1024 HU. The edge spread function is affected by this and the results should not be used.
-<img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/mtf_cut_values.png" width="1000" />
+<img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/mtf_cut_values.png" width="1200" />
 
