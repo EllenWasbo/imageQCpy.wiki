@@ -39,6 +39,9 @@ FWHM will be calculated for the averaged profile within each ROI, max is found f
 Center of phantom can be found automatically.
 <img width="1200" src="https://user-images.githubusercontent.com/16964680/234818596-9f4dd646-17ea-448f-8910-b2c903725796.png">
 
+<!-- WIKIDOC PDFONLY
+<div class="breakbefore"> </div>
+WIKIDOC PDFONLY -->
 ## MTF
 For experimenting ....<br>
 Calculate MTF for an edge (or four edges of a rectangle). Slightly tested on the PIQT phantom. Not sure if this is the right way to do this test for MR... Thoughts are welcome... 
