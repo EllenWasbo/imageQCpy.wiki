@@ -11,13 +11,13 @@ The report is generated using html-codes which can be printed as pdf. You will n
 
 These are the type of elements that can be added 
 <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/add.png?raw=true" height="30px" /> to the report:
-<table style="margin-left: auto;margin-right: auto;border: 1px solid gray;">
-<tr><td>_html_element_</td><td>Add html code or plain text with an optional header text.</td></tr>
-<tr><td>_html_table_row_</td><td>Add a row to add elements side by side.</td></tr>
-<tr><td>_result_table_</td><td>Add a result table (or supplement table) from one of the calculated tests.</td></tr>
-<tr><td>_result_plot_</td><td>Add one of the available result plots for a given test.</td></tr>
-<tr><td>_result_image_</td><td>Add one of the available result images for a given test</td></tr>
-<tr><td>_image_</td><td>Add a display of all loaded input images.</td></tr>
+<table style="margin-left: 50px;margin-right: 50px;border: 1px solid gray;">
+<tr><td>html_element</td><td>Add html code or plain text with an optional header text.</td></tr>
+<tr><td>html_table_row</td><td>Add a row to add elements side by side.</td></tr>
+<tr><td>result_table</td><td>Add a result table (or supplement table) from one of the calculated tests.</td></tr>
+<tr><td>result_plot</td><td>Add one of the available result plots for a given test.</td></tr>
+<tr><td>result_image</td><td>Add one of the available result images for a given test</td></tr>
+<tr><td>image</td><td>Add a display of all loaded input images.</td></tr>
 </table>
 
 While generating the report, the active image, active test and view is updated in the main window to generate the displays and copy these to the report. (Images and plots will be added as base64 strings such that the report can be saved as one standalone file).
