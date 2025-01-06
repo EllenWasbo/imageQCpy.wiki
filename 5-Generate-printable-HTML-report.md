@@ -28,11 +28,11 @@ Below is the first page of an example report together with the report generator.
 * the header and imageQC icon added as a table of two cells. Tip: change the img url to the url of your hospital logo.
 * a right aligned text containing some imageQC specific hash-codes (#TODAY and #USERNAME and #VERSION) to add text indicating when the report was generated, by whom and using which version om imageQC.
 
-<img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/5_rep_1.png" width="1000" />
+<img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/5_rep_1.png?raw=true" width="1000" />
 
 The element with header "Acquisiton" is added as type _html_element_ with the imageQC specific hash-code to extract DICOM header information. The available DICOM elements to use in the report is the same as in the DICOM header display in the main window. A table of selected tags can be auto-created.
 
-<img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/5_rep_2.png" width="446" />
+<img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/5_rep_2.png?raw=true" width="446" />
 
 Next, the element with header "Images" is a element type _image_ and takes all loaded images and display these with a given number of images pr row.
 
