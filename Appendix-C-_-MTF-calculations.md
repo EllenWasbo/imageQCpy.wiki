@@ -38,11 +38,11 @@ h(x) is fitted to a sum of two gaussians ($h_{fit}$)
 
 $$ h_{fit} (x) = g(x | \sigma_1, A_1) + g(x | \sigma_2, A_2) $$
 
-To estimate MTF from h_fit:
+To estimate MTF from $h_{fit}$:
 
 $$ MTF = \frac{H(k)}{F(k)} \approx \frac{H_{fit}(k)}{F(k)} = \frac{\sigma_1 \cdot g(k| 1 / \sigma_1, A_1) + \sigma_2 \cdot g(k| 1 / \sigma_2, A_2)}{\sigma_F \cdot g(k| 1 / \sigma_F, A_F)} $$
 
-h_fit (i.e. the pre-smoothed LSF, or LSF if &sigma;_F is zero) can thus be generated from the parameters &sigma;_1, &sigma;_2, A_1 and A_2.
+$h_{fit}$ (i.e. the pre-smoothed LSF, or LSF if &sigma;_F is zero) can thus be generated from the parameters &sigma;_1, &sigma;_2, $A_{1}$ and $A_{2}$.
 The same parameters can be used, according to the equation above, to generate MTF. Just note that the frequencies (k), have to be multiplied by 2&pi; due to the Fourier definition. Also, MTF should be normalized to 1 at k=0. I.e. in Excel(ish) and unnormalized:
 
 ```bash
