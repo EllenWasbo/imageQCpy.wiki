@@ -117,7 +117,7 @@ This is an attempt to quantify ring artifacts by the largest difference from bac
 <table>
 <tr>
 <td width="250"><b>ROIs:</b></td><td width="505">Outer and inner circular ROI</td>
-<td width="250" rowspan="5"><img width="250" src="https://github.com/user-attachments/assets/5f929165-3f7f-4c24-9418-818d430e7d18"></td>
+<td width="250" rowspan="5"><img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/ct_ring.png" width="250" /></td>
 </tr>
 <tr><td><b>Results table:</b></td><td>Min and max difference from radial trend</td></tr>
 <tr><td><b>Supplement table:</b></td><td>None</td></tr>
@@ -132,7 +132,7 @@ WIKIDOC PDFONLY -->
 <table>
 <tr>
 <td width="250"><b>ROIs:</b></td><td width="505">Squared ROIs at user-defined distance from center.</td>
-<td width="250" rowspan="5"><img width="250" src="https://github.com/user-attachments/assets/b0f1b018-b6f9-46c7-a21e-aa0e2ed7c066"></td>
+<td width="250" rowspan="5"><img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/ct_nps.png" width="250" /></td>
 </tr>
 <tr><td><b>Results table:</b></td><td>Per image: Median frequency, AUC, average variance, average HU and standard deviation</td></tr>
 <tr><td><b>Supplement table:</b></td><td>Same as results table averaged from all images.</td></tr>
@@ -144,7 +144,7 @@ WIKIDOC PDFONLY -->
 <table>
 <tr>
 <td width="250"><b>ROIs:</b></td><td width="505">Four circular ROIs defined for Catphan module CTP401/404</td>
-<td width="250" rowspan="5"><img width="250" src="https://github.com/user-attachments/assets/56d8585c-618f-4b9a-984e-918be25ec095"></td>
+<td width="250" rowspan="5"><img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/ct_dim.png" width="250" /></td>
 </tr>
 <tr><td><b>Results table:</b></td><td>Distances between rods and diagonals.</td></tr>
 <tr><td><b>Supplement table:</b></td><td>Difference (in mm) from expected distances.</td></tr>
