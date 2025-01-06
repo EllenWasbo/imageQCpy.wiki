@@ -13,20 +13,22 @@ _[code in ui/open_multi.py]_
 * <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/openMulti.png?raw=true" width="30px" /> Advanced selection of files from a folder that might have multiple subfolders containing DICOM images. Read more about this option below.
 * <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/play.png?raw=true" width="30px" /> Open files using automation-templates for effectively analysing images on a routine basis (constancy controls). Read more about this in [chapter about automation](8-Automation).
 
-You can also open DICOM images by drag and drop files onto the file list. (Might not work if you are not running as administrator? At least it does not work on my hospital computer....)
+You can also open DICOM images by drag and drop files onto the file list. (Might not work if you are not running as administrator.)
 
 Use the checkbox "Append" (top toolbar) to set whether the new files should be appended to the list of already opened images or replace them.
 
 imageQC will switch to the modality defined in the DICOM header of the first selected image. If the modality is type Xray, but with a slice thickness given in the DICOM header, CT modality is assumed (typically CBCT). If the modality is type NM with a slice thickness, SPECT is assumed.
 
 ## Advanced selection of files based on DICOM header
-Press <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/openMulti.png?raw=true" width="30px" /> to display the dialog for openening DICOM images from multiple folders/subfolders. All images found within the selected folder will then be sorted into groups defined by the DICOM header tag pattern. The groups will be listed in the groups list and the images for the selected group will be listed in the image list. The images will be displayed in list by DICOM header information as defined per modality in Settings - DICOM tags - Special tag patterns - File_list_display (same as used in File list in main window if "Format pattern" is selected in the "List files as" dropdown menu).
+Press <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/openMulti.png?raw=true" width="30px" /> to display the dialog for openening DICOM images from multiple folders/subfolders. All images found within the selected folder will then be sorted into groups defined by the DICOM header tag pattern. 
+
+<img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/open_multi.png" width="1000" />
+
+The groups will be listed in the groups list and the images for the selected group will be listed in the image list. The images will be displayed in list by DICOM header information as defined per modality in Settings - DICOM tags - Special tag patterns - File_list_display (same as used in File list in main window if "Format pattern" is selected in the "List files as" dropdown menu).
 
 Now select one or more groups and add images to the "images to open" list by using one of the selection patterns and press "Add images to list using pattern >>". You can also selecting the images manually and push with the >> button. The pattern with zpos can be used for tomographic images with z-position defined in the DICOM header.
 
 The tag pattern for grouping images can be edited using non-modality spesific tags. To use modality specific tags, create the tag pattern in Settings (Tag pattern format) and import <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/import.png?raw=true" width="30px" /> the tag pattern.
-
-<img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/open_multi.png" width="1000" />
 
 ## Edit image display
 <img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/img_display.png" width="1200" />
@@ -73,8 +75,5 @@ In the lower left corner **DICOM header information** is displayed. Which inform
 In the DICOM header information panel you can also find a toolbar with some options:
 
 * <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/tags.png?raw=true" width="30px" /> View the full DICOM header. (Currently not possible to search in text, but Ctrl+A to select all and copy to your favorite text editor).
-
 * <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/copy2clipboard.png?raw=true" width="30px" /> Copy user specified DICOM header info pr image to table in clipboard (can be pasted to Excel). Use saved lists of DICOM header informations and formats (Settings > Config folder - DICOM tags > Tag patterns - format) or create and/or save new patterns.
-
 * <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/fileCSV.png?raw=true" width="30px" /> Same as above, but save to .csv file.
-
