@@ -74,7 +74,7 @@ When the templates are run the script will:
  * append the output to the output file as a row for each date/study uid (if the output path is defined)
 
 To run the automation templates from GUI you find the <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/play.png?raw=true" height="30px" /> _Run automation templates_ button from the File menu or in upper left toolbar. A dialog will open and display all your defined automation templates (see screen shot below). You may run all or selected templates and you may select a template to run the automation template in the main window for specified files. The idea is if you have results to look more closely to you may run the test for these images having all the visualization tools of the main window to troubleshoot.
-<img  src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/auto_run.png" width="1200" \>
+<img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/auto_run.png" width="1000" />
 
 ### Run automation from codeline
 To fully automate imageQC you may run imageQC from codeline and set up a batch file to run on scheduled time intervals. This should also work with the .exe version (though not fully tested with real data yet as exe is a bit cumbersome in my hospital). To run imageQC automation from codeline you will add some arguments to the startup command. Arguments to add:
