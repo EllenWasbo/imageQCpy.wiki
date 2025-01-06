@@ -79,7 +79,7 @@ The Report templates are used to generate printable reports. These templates are
 ### Automation
 Constancy testing generate frequent data in a repetitive manner. imageQC provide solutions to automate the analysis of these images/results. imageQC expect incoming images gathered in a specific folder.
 
-** Regardomg Sharepoint/OneDrive/Teams: **
+**Regardomg Sharepoint/OneDrive/Teams:**
 Typically one will share files using Sharepoint and Teams. Then the path to different files will be different from user to user. Please use the option in Teams "Add shortcut to OneDrive" and select saved paths for automation via your OneDrive. Then the paths will contain the text "C:/Users/_username_/OneDrive". On startup imageQC will identify these paths and temporarly change the username to the currently logged in user.
 
 **Import settings:**
