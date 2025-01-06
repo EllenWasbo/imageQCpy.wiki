@@ -11,7 +11,7 @@ Artifacts can be generated as geometric shapes (circle/rectangle) with given val
 
 Image below with example of a gamma camera image where the original pixel values are erased by multiplying with zero, then added value 1000 to the same area, adding poisson noise and adding circular artifact with smooth edges multiplying by value 0.92 (gradually closer to 1.0 at the border). This could simulate an issue with a PMT for the gamma camera.
 
-<img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/sim_1.png?raw=true" width="1000" />
+<img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/sim_1.png?raw=true" width="1200" />
 
 Another example where the original signal of an image is set to zero and then adding two simulated line sources with different resolution (gaussian blur) and then added noise. (Note that adding noise will require values > 0. Values <= 0 are therefore set to 1 before adding noise.)
 
