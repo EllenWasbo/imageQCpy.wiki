@@ -13,8 +13,6 @@ Most of the user interface and functionalities are kept conceptually, but modern
 * [QuickTest – filename](#quicktest--filename)
 * [Reading PDF from vendor QC tests](#reading-pdf-from-vendor-qc-tests)
 
-[Currently missing](#currently-missing)
-
 ## Configuration
 The config.dat file from IDL can be imported into the python version.
 The configuration is now saved as a set of YAML files in a configuration folder that can be shared between users with read/write access to this folder. Importing the config.dat file will convert this to the corresponding YAML files.
@@ -45,6 +43,3 @@ To include filename in the QuickTest output is no longer an option (as it was qu
 **Siemens PET (dailyQC)**
 Reports from VG60A had Time Alignment Residual (mm) and Time Alignment Fit x/y (mm) included. These parameters no longer exist in reports from VG80B.
 ImageQC v3+ now ignores these parameters from old files and replaces these three values with number of blocks out of range, noise, efficiency and image planes out of range efficiency. All other parameters are kept in place.
-
-## Currently missing
-The dialog to calculate task based MTF/NPS is currently missing in the python version. There are plans to include this option in the python version too, but not yet decided how (probably included as a test together with the other tests – might be less automatic, but more flexible and less hidden).
