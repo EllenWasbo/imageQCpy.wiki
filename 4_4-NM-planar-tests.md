@@ -40,6 +40,9 @@ Test descriptions:
  * [IAEA Human Health Series No.6](https://www.iaea.org/publications/8119/quality-assurance-for-spect-systems) Quality Assurance for SPECT Systems (2009), chapter 3.2.2 Test of scan speed
  * [Richtlijnendatabase - Whole Body Gamma Camera](https://richtlijnendatabase.nl/gerelateerde_documenten/f/17299/Whole%20Body%20Gamma%20Camera.pdf) - Test: Whole body uniformity
 
+<!-- WIKIDOC PDFONLY
+<div class="breakbefore"> </div>
+WIKIDOC PDFONLY -->
 ## Bar phantom
 <table><tr>
 <td>
