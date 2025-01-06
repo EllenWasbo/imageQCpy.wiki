@@ -26,10 +26,10 @@ Now select one or more groups and add images to the "images to open" list by usi
 
 The tag pattern for grouping images can be edited using non-modality spesific tags. To use modality specific tags, create the tag pattern in Settings (Tag pattern format) and import <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/import.png?raw=true" width="30px" /> the tag pattern.
 
-<img width="722" alt="image" src="https://github.com/user-attachments/assets/65f62e40-1b4b-40b4-96a5-5d8ca1ae2185">
+<img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/open_multi.png" width="1000" />
 
 ## Edit image display
-<img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/img_display.png" width="1000" />
+<img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/img_display.png" width="1200" />
 
 ### Edit window level
 By default the window level is set to the window level settings defined in the DICOM header. The pixel value histogram will display the frequency of pixel values and can be used to limit the window level for optimal contrast using the sliders.
