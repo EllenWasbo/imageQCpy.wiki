@@ -33,7 +33,7 @@ Below is the first page of an example report together with the report generator.
 
 The element with header "Acquisiton" is added as type _html_element_ with the imageQC specific hash-code to extract DICOM header information. The available DICOM elements to use in the report is the same as in the DICOM header display in the main window. A table of selected tags can be auto-created.
 
-<img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/5_rep_2.png?raw=true" width="446" />
+<img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/5_rep_2.png?raw=true" width="700" />
 
 Next, the element with header "Images" is a element type _image_ and takes all loaded images and display these with a given number of images pr row.
 
