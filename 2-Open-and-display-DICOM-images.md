@@ -29,20 +29,19 @@ The tag pattern for grouping images can be edited using non-modality spesific ta
 <img width="722" alt="image" src="https://github.com/user-attachments/assets/65f62e40-1b4b-40b4-96a5-5d8ca1ae2185">
 
 ## Edit image display
-The images will be displayed using the matplotlib-package together with some standard tools from this package and with options specific to imageQC.
+The images will be displayed using the matplotlib-package together with some standard tools from matplotlib (toolbar to the left) and with options specific to imageQC (toolbar to the right).
 <img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/img_display.png" width="1000" />
 
 ### Edit window level
 By default the window level is set to the window level settings defined in the DICOM header. The pixel value histogram will display the frequency of pixel values and can be used to limit the window level for optimal contrast using the sliders.
 * <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/minmax.png?raw=true" height="30px" /> Set window level to min/max in image.
+* <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/minmax.png?raw=true" height="30px" /> Set window level to min/max in the central part of the image. This is a quick way to find reasonable window level for many situations where very low or high pixel values at the outer part of the image. The central part = half the dimension in both directions.
 * <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/range.png?raw=true" height="30px" /> Set window level to average +/- one stdev from the image.
-
-To select a specific region of the image to set the window level above, use <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/rectangle.png?raw=true" height="30px" /> from the toolbar above the image to define the region of interest.
-
 * <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/fileDCM.png?raw=true" height="30px" /> Will set window level back to the window level settings defined in the DICOM header (if found).
 * <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/edit.png?raw=true" height="30px" /> Open a dialog box to set window level by numbers.
+* <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/locked.png?raw=true" height="30px" /> <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/unlocked.png?raw=true" height="30px" /> As default the window level is updated for each image displayed. To keep (lock) the window level when selecting images, make sure to set the icon to locked.
 
-Selecting the "Lock WL" will set the same window level for each image displayed after set.
+To select a specific region of the image to set the window level above, use <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/rectangle.png?raw=true" height="30px" /> from the toolbar above the image to define the region of interest.
 
 ### Edit view
 The first (left) toolbar above the image have standard buttons from the matplotlib library. Read more about these in [here](https://matplotlib.org/3.2.2/users/navigation_toolbar.html)
