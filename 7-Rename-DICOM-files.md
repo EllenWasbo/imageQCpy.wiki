@@ -10,4 +10,4 @@ In addition to rename DICOM files the Rename DICOM module can also gather DICOM 
 from multiple subfolders or sort files into subfolders <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/split.png?raw=true" height="30px" /> based on matching parameters from the DICOM headers.
 
 See example screenshot below for renaming Xray images by date, time, kVp and mAs.
-<img width="1200" src="https://user-images.githubusercontent.com/16964680/233841289-81d46da6-2d35-4cfa-a31c-0a6aa515330b.png">
+<img src="https://user-images.githubusercontent.com/16964680/233841289-81d46da6-2d35-4cfa-a31c-0a6aa515330b.png" width="1200" />
