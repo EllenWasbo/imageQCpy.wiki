@@ -78,29 +78,9 @@ The Report templates are used to generate printable reports. These templates are
 
 ### Automation
 Constancy testing generate frequent data in a repetitive manner. imageQC provide solutions to automate the analysis of these images/results. imageQC expect incoming images gathered in a specific folder.
-
-**Regardomg Sharepoint/OneDrive/Teams:**
-Typically one will share files using Sharepoint and Teams. Then the path to different files will be different from user to user. Please use the option in Teams "Add shortcut to OneDrive" and select saved paths for automation via your OneDrive. Then the paths will contain the text "C:/Users/_username_/OneDrive". On startup imageQC will identify these paths and temporarly change the username to the currently logged in user.
-
-**Import settings:**
-Specify the folder where incoming DICOM-files are gathered. Define how to rename the incoming DICOM files based on DICOM header. 
-Optionally define DICOM parameters that will trigger deleting incoming files (e.g. SR files, Patient Protocol files).
-Define log options (append or overwrite).
-Define filter on old images (our autoforward function from PACS tend to send also old images from time to time).
-
-**Templates DICOM:**
-Define settings for how to recognize images for a specific test (e.g. station name or more if different test regimes at the same
-equipment) and where to put those files during import of incoming DICOM files.
-Define parameterset and QuickTest template to define how to analyse the images, where and how to output the results.
-
-**Templates vendor files:**
-These templates are meant for vendor-report inputs. Define where to find the reports, type of report and output path.
-
-**Dashboard settings:**
-Configure the url (host and port) for displaying trends from Automation results in dashboard. You may also configure displayed text and add your hospital logo.
-
-**Limits and plot templates:**
-Configure tolerance limits and plot settings for the Automation results. The template is based on the headers found in the output files of the Automation templates. <br>
-If tolerance limits are violated this will be stated in the Automation log and also appended to a warning file if defined. The warning file, if on SharePoint, could be used with the ['Alert me'](https://support.microsoft.com/en-us/office/create-an-alert-to-get-notified-when-a-file-or-folder-changes-in-sharepoint-e5a79e7b-a146-46da-a9ef-d65409ba8918) functionality to trigger notifications to you or other users.<br>
-The plot settings can be used to set Y-range for the trendline using dashboard, group parameter together in one plot or hide parameters from the plot.
-
+* <b>Regardomg Sharepoint/OneDrive/Teams:</b> Typically one will share files using Sharepoint and Teams. Then the path to different files will be different from user to user. Please use the option in Teams "Add shortcut to OneDrive" and select saved paths for automation via your OneDrive. Then the paths will contain the text "C:/Users/_username_/OneDrive". On startup imageQC will identify these paths and temporarly change the username to the currently logged in user.
+* <b>Import settings:</b> Specify the folder where incoming DICOM-files are gathered. Define how to rename the incoming DICOM files based on DICOM header. Optionally define DICOM parameters that will trigger deleting incoming files (e.g. SR files, Patient Protocol files). Define log options (append or overwrite). Define filter on old images (our autoforward function from PACS tend to send also old images from time to time).
+* <b>Templates DICOM:</b> Define settings for how to recognize images for a specific test (e.g. station name or more if different test regimes at the same equipment) and where to put those files during import of incoming DICOM files. Define parameterset and QuickTest template to define how to analyse the images, where and how to output the results.
+* <b>Templates vendor files:</b> These templates are meant for vendor-report inputs. Define where to find the reports, type of report and output path.
+* <b>Dashboard settings:</b> Configure the url (host and port) for displaying trends from Automation results in dashboard. You may also configure displayed text and add your hospital logo.
+* <b>Limits and plot templates:</b> Configure tolerance limits and plot settings for the Automation results. The template is based on the headers found in the output files of the Automation templates. If tolerance limits are violated this will be stated in the Automation log and also appended to a warning file if defined. The warning file, if on SharePoint, could be used with the ['Alert me'](https://support.microsoft.com/en-us/office/create-an-alert-to-get-notified-when-a-file-or-folder-changes-in-sharepoint-e5a79e7b-a146-46da-a9ef-d65409ba8918) functionality to trigger notifications to you or other users. The plot settings can be used to set Y-range for the trendline using dashboard, group parameter together in one plot or hide parameters from the plot.
