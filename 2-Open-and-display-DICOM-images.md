@@ -30,7 +30,7 @@ The tag pattern for grouping images can be edited using non-modality spesific ta
 
 ## Edit image display
 The images will be displayed using the matplotlib-package together with some standard tools from this package and with options specific to imageQC.
-![image](https://github.com/EllenWasbo/imageQCpy/assets/16964680/e1321ddd-a9df-4624-b6ce-caaf83e3b5d6)
+<img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/img_display.png" width="1000" />
 
 ### Edit window level
 By default the window level is set to the window level settings defined in the DICOM header. The pixel value histogram will display the frequency of pixel values and can be used to limit the window level for optimal contrast using the sliders.
