@@ -29,7 +29,6 @@ The tag pattern for grouping images can be edited using non-modality spesific ta
 <img width="722" alt="image" src="https://github.com/user-attachments/assets/65f62e40-1b4b-40b4-96a5-5d8ca1ae2185">
 
 ## Edit image display
-The images will be displayed using the matplotlib-package together with some standard tools from matplotlib (toolbar to the left) and with options specific to imageQC (toolbar to the right).
 <img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/img_display.png" width="1000" />
 
 ### Edit window level
