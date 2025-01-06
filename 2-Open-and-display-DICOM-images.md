@@ -50,6 +50,7 @@ The first (left) toolbar above the image have standard buttons from the matplotl
 * <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/colorbar.png?raw=true" height="30px" /> Select colorbar for the image from a typical list. A longer list of colormaps can be found from the "Figure options" button in the left toolbar (tab "Images, etc.", Colormap).
 * <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/rectangle.png?raw=true" height="30px" /> Activate this rectangle tool to define a rectangular part of the image for setting window level or when defining ROIs in test ROI or Num.
 * <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/projections.png?raw=true" height="30px" /> Projections tool are made for tomographic images and generate intensity projections (average or maximum) from the images and if any results per image can be found in the results table, these can be displayed along with this AIP or MIP. Useful for displaying mAs or CTDI profile for CT images when studying behavior of automatic exposure control. Images will automatically be sorted by the z-position.
+
 ![image](https://github.com/EllenWasbo/imageQCpy/assets/16964680/c9ea6eaa-fb9d-4f46-9a39-fda846e60c01)
 
 * <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/profile.png?raw=true" height="30px" /> Activate the profile tool to be able to draw a line in the image and the pixel value profile for this will pop up in a new window.
