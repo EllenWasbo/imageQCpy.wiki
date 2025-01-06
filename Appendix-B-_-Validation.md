@@ -15,8 +15,8 @@ During the development of imageQC (IDL version) the MTF calculations were highly
 
 ## NM uniformity with curvature correction (Siemens)
 Intrinsic calibration at a short distance, as it is performed on Siemens gamma cameras, use curvature correction before calculating the uniformity. Save screen uniformity results calculated by the vendor software for two Siemens gamma cameras have been compared to the results calculated with imageQC (letting imageQC perform the curvature corrections). See results for three days of calibration below. All numbers show the same tendencies. Taking into account all the details in choises that can be made differently in the process of curvature correct, setting the UFOV and perform the corrections described in the NEMA protocol these differences has been regarded acceptable.
-<img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/validate_nm_unif.png" width="1000" />
+<img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/validate_nm_unif.png" width="1200" />
 
 ## PET - recovery curves
 For EARL accreditation image results are sent for validation of recovery coefficients. imageQC offer the option to validate the images before uploading the images to the accreditation portal. The results from imageQC were compared to the results found in the online portal for our local PET scanner. SUVmean and SUVpeak results were very similar to results calculated by EARL (differences within 1-2%). Changes were made to the method of calculating SUVpeak from v3.0.7 of imageQC. Earlier versions may show discrepancies to SUVpeak calculated by EARL. The method used and discribed by EARL is now replicated by imageQC.
-<img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/validate_pet_earl.png" width="1000" />
+<img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/validate_pet_earl.png" width="1200" />
