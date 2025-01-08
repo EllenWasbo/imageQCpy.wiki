@@ -9,6 +9,8 @@ The purpose is to facilitate generating standardized pdf reports. Also, these te
 
 The report is generated using html-codes which can be printed as pdf. You will not have to know how to write html to create the report template as a number of elements is auto-generated, but to force the layout you may benefit from html-knowledge. Also, a default html head with css (styling information) is included to give a pretty layout without any css competence.
 
+NB - If the layout is lost when you go to Print to PDF: Make sure that the print (advanced) settings have the Background graphics checked.
+
 These are the type of elements that can be added 
 <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/add.png?raw=true" height="30px" /> to the report:
 <table style="margin-left: 50px;margin-right: 50px;border: 1px solid gray;">
