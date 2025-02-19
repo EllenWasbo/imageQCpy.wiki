@@ -41,20 +41,20 @@ Share algorithms with Xray MTF test except for frequencies tabulated are 1, 2, 3
 Share algorithms with Xray NPS test.
 
 ## CDMAM
-(Currently in a validation process. Included since version 3.1.3)
-* Phantom v3.4 or v4.0 is detected based on grid direction in central part of phantom. Optionally adjust the tolerance of rotation in degrees.
-* Central average profiles is used to detect outside of image where signal differ more than 10% from median.
-* Verify found grid (green crosses indicating center of cells.
-  * Optionally set rotation of image. (Landscape is not yet tested, yet).
+(Currently in a validation process. Included since version 3.1.3. Regarded stable since 3.1.11)
+* Phantom v3.4 or v4.0 is detected based on grid direction in central part of phantom.
+* Phantom outline is found from central average profiles (over 100 pixel rows/columns) detecting where pixel values differ more than 10% from the median.
+* The user should verify the found grid before continuing to calculation (green crosses indicating center of cells).
+  * Optionally define the rotation of the image.
+  * v3.4 find the intersection points using a Hough transform for the central top/bottom of the phantom.
+  * v4.0 find the grid from the line-peaks averaging over 1cm in horizontal/vertical direction
 * Resolution is adjusted to 50&mu;m/pix.
-* Expected position of the discs:
-  * for v3.4 is estimated from the two first cells of the four rows of thickest discs.
-  * for v4.0 is 47 pixels = 2.35 mm from center in x/y direction.
-* For each cell center of cell is fine tuned using profiles normal to the grid-lines, finding the lines. Grid lines and what is outside the cell is masked.
-* Detrend is performed using a 2d polynomial fit avoiding signal in center and corners. This avoid incorrect detection of corners at the image border where the signal might gradually decrease/increase.
+* Expected positions of the five disc-positions (center and corners) are estimated for the full phantom based on the most visible cells.
+* For each cell, center of cell is fine tuned using profiles normal to the grid-lines. Grid lines and what is outside the cell is masked.
+* Detrend is performed using a 2d linear fit avoiding signal in center and corners. This avoid incorrect detection of corners at the image border where the signal might gradually decrease/increase.
 * The masked and detrended image of each cell is averaged using a kernel with the size of the disc using fast fourier transform.
-* A circular search ROI with radius 3 pixels is placed in the center and the four corner positions of the average sub-image. The lowest value within each corner ROI is set as the minimum value for the corner. The corner with the lowest minimum is set as the found corner and the center value is compared to the remaining values. If the center value is the lowest of the remaining, the center is regarded as found. If both the correct corner is found and the center is found, the cell result is a True.
-* The processed cell (masked, detrended and averaged) can be viewed in the Result image. Select diameter/thickness to set which cell to view. Optionally double-click a cell. The selected cell is indicated with a blue crosshair instead of a green crosshair. Optionally check "Show kernel for found discs" to view a green or red circle indicating the correctly or incorrectly found corner and center.
+* A circular search ROI with user specified radius (default 3 pixels) is placed in the center and the four corner positions of the average sub-image. The lowest value within each corner ROI is set as the minimum value for the corner. The corner with the lowest minimum is set as the found corner and the center value is compared to the remaining values. If the center value is the lowest of the remaining, the center is regarded as found. Different options for handeling whether the central detection is given (ignore, per image or separate detection matrixes for corners and cells, setting the final detection matrix as the minimum values of the two).
+* The processed cell (masked, detrended and averaged) can be viewed in the Result image. Select diameter/thickness to set which cell to view. Optionally double-click a cell. The selected cell is indicated with a blue crosshair instead of a green crosshair. The search ROI (yellow) and kernel (red/green) centered at the found minimum is displayed as annotation. A green kernel means the found corner is correct or the found center is lower than the remaining. A red corner kernel means the found corner is incorrect. A red center kernel means the found central minimum is not the lowest of the remaining minima.
 * The True/False results for each image optionally (default) be corrected compared to the nearest neighbours.
   * A True with one or zero True neighbours is set to False. (If zero Trues when only 2 neighbours).
   * A False with three or four Trues is set to True. (If 2 Trues when only 2 neighbours).
@@ -63,5 +63,5 @@ Share algorithms with Xray NPS test.
 * Optionally the detection matrix can be smoothed with a given sigma. Default is 0.75 (cells). This value seem to fit quite well with other compared softwares.
 * For each disc diameter the detection matrix values (probabilities) per thickness is fit to a psychometric curve as defined in the European guidelines.
   * The same f value is used for all curves. This f value is found from the pre-fit for the three mid diameters (number 6, 8 and 10).
-* The thickness where p = 0.625 is found for each diameter and theses threshold values is converted to predicted human readout.
+* The thickness where p = 0.625 is found for each diameter and these threshold values is converted to predicted human readout.
 * The predicted human readout thresholds is fit to a third order polynomial and can be compared to achievable and acceptable values in the Threshold thickness plot.
