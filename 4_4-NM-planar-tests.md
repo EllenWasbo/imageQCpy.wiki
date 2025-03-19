@@ -17,11 +17,11 @@ The correction will be performed by first fitting the image center (optional) to
 ## SNI
 Structured Noise Index (SNI) is a measure of structured noise calculated from NPS. The test is based on the works by [_Nelson et al., J Nucl Med 2014; 55:169-174_](https://www.ncbi.nlm.nih.gov/pubmed/24212975). Other options are also added to explore and maximize sensitivity for the test.
 
-SNI is calculated for two large quadratic and six smaller quadratic ROIs defined in the paper by Nelson et al. There is also an option to set a grid of equally sized ROIs and SNI max, median and mean is calculated. Another option is to add ROIs centred at the position of PMTs for Siemens gamma cameras.
+SNI is calculated for two large quadratic and six smaller quadratic ROIs defined in the paper by Nelson et al. There is also an option to set a grid of equally sized ROIs and SNI max, median and mean is calculated.
 
 See also [this link about the SNI metric.](https://www.aapm.org/MedPhys30/articles/QCNuclearImaging.asp)
 
-For Siemens equipment you might have point source images at short distance. ImageQC allow for a curvature correction before calculating using the same algorithm as described above for Uniformity, except that for Uniformity the correction is multiplicative and for SNI it is additive. The estimated quantum noise is simulated as poisson noise based on the varying counts in the image. An alternative to this simulated noise is to use a reference image to represent the expected noise. For Siemens calibration images the reference image option is recommended as the poisson noise based on counts is not sufficient to simulate this noise structure. (I guess it is related to corrections being off when aquiring the calibration images).
+For Siemens equipment you might have point source images at short distance. ImageQC allow for a curvature correction before calculating using the same algorithm as described above for Uniformity, except that for Uniformity the correction is multiplicative and for SNI it is additive. The estimated quantum noise is simulated as poisson noise based on the varying counts in the image. An alternative to this simulated noise is to use a reference image to represent the expected noise. For Siemens calibration images the reference image option has to be used as the poisson noise based on counts do not correctly simulate this noise structure when corrections are turned off. If using AutoQC with the Co57 source you may use the provided reference images (one of our gamma cameras) found among the [test_inputs](https://github.com/EllenWasbo/imageQCpy/tree/main/tests/test_inputs/NM) as reference_Siem_Intrinsic_Calibration_AutoQC.dcm.
 
 ## Spatial resolution
 The spatial resolution can be calulated from
