@@ -22,6 +22,10 @@ The Results table display the found values from DICOM header and calculated valu
 The test is mimicing the EARL accreditation image quality test to validate results locally. The sphere ROIs are found automatically and which images to include for background is found automatically. A few background ROIs are added by default. The list of background ROI positions can be edited and expanded. Plots to compare against the EARL1 and 2 tolerances are provided for quick test of results before sending to EARL.
 Read more about the validation of this test in [Appendix B](Appendix-B-_-Validation) 
 
+To find the center of lung insert, all images are summed and the center of the lung insert is searched within 5 cm from the image center. The background ROI positions are relative to this center position.
+Next, the average value for each slice within the first background ROI is calculated and this z-profile is used to find the outer boundary of the phantom and which images to include further. Percentage of images to include within the boundaries can be defined by the user. Then the maximum value for each slice is found. The slice with the highest maximum value and the surrounding slices is used further for the calculation of sphere-signals. Slices up to a distance equal to the largest sphere diameter are included.
+The sphere included images are summed to locate/search for the spheres and their rotation. These slices are also smoothed with a kernel of 1cc to find the peak value for each sphere. An ROI is positioned for each sphere with radius equal to the defined diameter of each sphere. Maximum pixel-value and maximum peak-value is found for each ROI and the average of pixel values above the set threshold (default 50%) is calculated relative to the maximum pixel value of the sphere (background is subtracted).
+
 [Watch demo-video in imageQC channel on youtube.](https://www.youtube.com/watch?v=FegMRxrDPRk?version=3&vq=hd1080)
 
 ## Spatial resolution
