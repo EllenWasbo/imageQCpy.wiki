@@ -73,7 +73,7 @@ WIKIDOC HTMLFOOT -->
 
 <!-- WIKIDOC COVER
 <div class='covertitle'><b>imageQCpy</b> User Manual<br><span class='generated'>generated from imageQCpy github wiki: ###_WIKIDOC_GENDATE_###</span></div>
-<div><img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/iQC_icon256.png" align=right width="256"></div>
+<div><img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/icons/iQC_icon256.png" align=right width="256"></div>
 WIKIDOC COVER -->
 
 <!-- WIKIDOC TOCXSL
@@ -150,7 +150,7 @@ WIKIDOC TOCXSL -->
 WIKIDOC PDFONLY -->
 
 
-<img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/iQC_icon128.png" height="128px" />  ImageQC<br>
+<img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/icons/iQC_icon128.png" height="128px" />  ImageQC<br>
  - a tool for the medical physicist working with DICOM images and information from medical imaging devices.
 
 ImageQC was previously only available coded in IDL ([link to the IDL version](https://github.com/EllenWasbo/imageQC/wiki)), but version 3 and further will use Python. Get notified on new versions by sending me an e-mail (ellen.wasbo(-the-curly-a-)sus.no and I'll put you on the notify-list. User configurable settings can be converted from the IDL version to the Python version.
