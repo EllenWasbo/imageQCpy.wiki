@@ -40,7 +40,7 @@ By default the window level is set to the window level settings defined in the D
 * <img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/icons/range.png" height="30px" /> Set window level to average +/- one stdev from the image.
 * <img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/icons/fileDCM.png" height="30px" /> Will set window level back to the window level settings defined in the DICOM header (if found).
 * <img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/icons/edit.png" height="30px" /> Open a dialog box to set window level by numbers.
-* <img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/locked.png" height="30px" /> <img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/icons/unlocked.png" height="30px" /> As default the window level is updated for each image displayed. To keep (lock) the window level when selecting images, make sure to set the icon to locked.
+* <img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/icons/locked.png" height="30px" /> <img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/icons/unlocked.png" height="30px" /> As default the window level is updated for each image displayed. To keep (lock) the window level when selecting images, make sure to set the icon to locked.
 
 To select a specific region of the image to set the window level above, use <img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/icons/rectangle.png" height="30px" /> from the toolbar above the image to define the region of interest.
 
