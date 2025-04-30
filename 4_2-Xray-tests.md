@@ -43,6 +43,7 @@ Variance pr ROI map is available from test Homogeneity flatfield/Mammo, but the 
 
 ## Focal spot size
 (Since v3.1.3)
+NB: With the current implementation, the input image should be raw or at least not inverted (higher transmission = higher pixel values). 
 
 The focal spot size (FS) is calculated according to equation 8 in AAPM TG150:
 
