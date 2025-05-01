@@ -22,7 +22,7 @@ For the flat field test based on AAPM TG150:
 A rectangle covering user specified % of the image to calculated mean and standard deviation (noise).
 
 ## MTF
-MTF is calculated from slanted edge. Note that the position of the MTF-ROI may have an extra offset or you may apply auto dect edges (rectangular object expected).
+MTF is calculated from slanted edge. Note that the position of the MTF-ROI may have an extra offset or you may apply auto dect edges (rectangular object expected). If needed, you may press the ... button to make available and adjust parameters for the auto detection. Also take a look at the variance and binary image in Result image. This will be available after MTF calculation (also if this fails).
 
 To minimize effect of noise the LSF can be fitted to a double gaussian. The discrete MTF is still visualized to evaluate how well the fitting works. Also the tails of the LSF can be cut to reduce noise outside the edge in addition to set a narrow ROI width (slanted edge may restrict the narrowing of the ROI).
 
