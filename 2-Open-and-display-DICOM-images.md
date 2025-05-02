@@ -19,6 +19,11 @@ Use the checkbox "Append" (top toolbar) to set whether the new files should be a
 
 imageQC will switch to the modality defined in the DICOM header of the first selected image. If the modality is type Xray, but with a slice thickness given in the DICOM header, CT modality is assumed (typically CBCT). If the modality is type NM with a slice thickness, SPECT is assumed.
 
+## Postprocessing
+Images can be inverted, flipped or rotated using the postprocessing tool <img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/icons/tool_invert.png" height="30px" />.
+
+These settings can be saved together with the parameterset.
+
 ## Advanced selection of files based on DICOM header
 Press <img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/icons/openMulti.png" width="30px" /> to display the dialog for openening DICOM images from multiple folders/subfolders. All images found within the selected folder will then be sorted into groups defined by the DICOM header tag pattern. 
 
