@@ -47,7 +47,6 @@ _Since v3.1.3_
 NB: With the current implementation, the input image should be raw or at least not inverted (higher transmission = higher pixel values). Use the 
 <img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/icons/tool_invert.png" width="30" /> tool (parameter set toolbar) to invert the image if needed.
  
-
 The focal spot size (FS) is calculated according to equation 8 in AAPM TG150:
 
 $$ FS = \frac{1}{M-1} \left( \frac{\pi \theta_{spoke}}{180} \right) D^{IP}_{blur} $$
