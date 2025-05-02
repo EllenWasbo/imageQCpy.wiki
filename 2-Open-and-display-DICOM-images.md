@@ -4,6 +4,7 @@ WIKIDOC PDFONLY -->
 _[code in ui/open_multi.py]_
 
 * [Open images - the options](#open-images)
+* [Postprocessing](#postprocessing)
 * [Advanced selection of files based on DICOM header](#advanced-selection-of-files-based-on-DICOM-header)
 * [Edit image display](#edit-image-display)
 * [Edit DICOM header display](#edit-dicom-header-display)
@@ -21,8 +22,8 @@ imageQC will switch to the modality defined in the DICOM header of the first sel
 
 ## Postprocessing
 _(since v3.1.21)_
-Images can be inverted, flipped or rotated using the postprocessing tool <img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/icons/tool_invert.png" height="30px" />.
-These settings can be saved together with the parameterset.
+
+Images can be inverted, flipped or rotated using the postprocessing tool <img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/icons/tool_invert.png" height="30px" />. These settings can be saved together with the parameterset.
 
 ## Advanced selection of files based on DICOM header
 Press <img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/icons/openMulti.png" width="30px" /> to display the dialog for openening DICOM images from multiple folders/subfolders. All images found within the selected folder will then be sorted into groups defined by the DICOM header tag pattern. 
