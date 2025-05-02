@@ -2,11 +2,16 @@
 <h1 class="breakbefore">###_WIKIDOC_TITLE_###</h1>
 WIKIDOC PDFONLY -->
 
+* [Release notes](#release-notes)
 * [Download and run as exe](#exe-file)
 * [Download and run as python code](#install-the-python-package)
   * [Run the python code in dedicated virtual environment](#run-the-python-code-in-dedicated-virtual-environment)
   * [Run the python code without dedicated virtual environment](#run-the-python-code-without-dedicated-virtual-environment)
   * [Run python code with Spyder](#run-python-code-with-spyder)
+
+## Release notes
+
+Changes to imageQCpy is logged in this document of [Commit messages](https://github.com/EllenWasbo/imageQCpy/blob/main/commit_messages.md).
 
 ## Exe file
 
