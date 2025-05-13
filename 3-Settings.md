@@ -69,6 +69,7 @@ This is used for configuring a simple version of text recognition for the purpos
 Parameters for tests (e.g. ROI sizes, ROI postions, selected methods specific to each test) can be saved in parameter sets. 
 Output settings are also saved together with these parameters. The output settings define general settings for copy tables in GUI to clipboard 
 (e.g. decimal mark, include headers, transpose table). The output settings can also specify how to output when [QuickTest](4-Image-Tests#using-quicktest) option is used.
+Since version 3.1.20, also default window level and colormap for the result images is possible to configure and save together with the parameterset. Find the tab "Result image display overrides".
 
 [Watch demo-video in imageQC channel on youtube with tutorial on how to configure output from QuickTest.](https://youtu.be/uAvOPBkcsqQ?version=3&vq=hd1080)
 
