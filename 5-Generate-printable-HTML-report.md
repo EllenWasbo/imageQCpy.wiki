@@ -22,7 +22,7 @@ These are the type of elements that can be added
 <tr><td>image</td><td>Add a display of all loaded input images.</td></tr>
 </table>
 
-While generating the report, the active image, active test and view is updated in the main window to generate the displays and copy these to the report. (Images and plots will be added as base64 strings such that the report can be saved as one standalone file).
+While generating the report, the active image, active test and view is updated in the main window to generate the displays and copy these to the report. (Images and plots will be added as base64 strings such that the report can be saved as one standalone file). Note that you may configure default window levels and colormaps within the Parameterset. Go to Settings - Parameters sets - Result image display overrides (separate tab). 
 
 A note (plain text or html code) can also be added before or after each element as a comment or extra information. Use the 
 <img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/icons/file.png" height="30px" /> button.
