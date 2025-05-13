@@ -62,7 +62,7 @@ Automation templates for vendor specific report files can be defined from Settin
 
 ## Running the templates
 The automation templates can be run
-* <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/play.png?raw=true" height="30px" /> [Run automation templates dialog](#run-automation-templates-dialog)
+* <img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/icons/play.png" width="30px" /> [Run automation templates dialog](#run-automation-templates-dialog)
 * [from codeline](#run-automation-from-codeline)
 ### Run automation templates dialog
 When the templates are run the script will:
