@@ -7,6 +7,7 @@ WIKIDOC PDFONLY -->
 * [Spatial resolution](#spatial-resolution)
 * [Scan speed / Whole body uniformity](#scan-speed--whole-body-uniformity)
 * [Bar phantom](#bar-phantom)
+* [Sweep AutoQC](#sweep-autoqc)
 
 ## Uniformity
 Calculate uniformity according to NEMA NU-1 2007.
