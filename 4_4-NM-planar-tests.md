@@ -75,6 +75,17 @@ The spatial resolution can be calulated from
 
 For all methods except for the edge method, the centering of the ROI can be found automatically.
 Read more about these methods in [Appendix C](Appendix-C-_-MTF-calculations)
+<table
+<tr>
+<td width="150"><i>ROIs:</i></td><td width="600">Depend on selected method</td>
+<td width="250" rowspan="5"><img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/4_4_linesources.png">
+</td>
+</tr>
+<tr><td><i>Results table:</i></td><td>FWHM and FWTM values</td></tr>
+<tr><td><i>Supplement table:</i></td><td>Gaussin fit parameters</td></tr>
+<tr><td><i>Results plot:</i></td><td>Line fit, sorted pixel values, LSF, MTF</td></tr>
+<tr><td><i>Results image:</i></td><td>None</td></tr>
+</table>
 
 ## Scan speed / Whole body uniformity
 Plot the longitudinal profile for a whole body scan with source attached to the detector. The profile can be averaged over a given width and gaussian filtered to remove noise.
@@ -83,9 +94,6 @@ Test descriptions:
  * [IAEA Human Health Series No.6](https://www.iaea.org/publications/8119/quality-assurance-for-spect-systems) Quality Assurance for SPECT Systems (2009), chapter 3.2.2 Test of scan speed
  * [Richtlijnendatabase - Whole Body Gamma Camera](https://richtlijnendatabase.nl/gerelateerde_documenten/f/17299/Whole%20Body%20Gamma%20Camera.pdf) - Test: Whole body uniformity
 
-<!-- WIKIDOC PDFONLY
-<div class="breakbefore"> </div>
-WIKIDOC PDFONLY -->
 ## Bar phantom
 Calculate FWHM from the bar phantom.<br>
 Based on [Hander et al. Med Phys 24(2) 1997; 327-334](https://pubmed.ncbi.nlm.nih.gov/9048375/)<br>
