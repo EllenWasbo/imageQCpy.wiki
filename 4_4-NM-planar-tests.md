@@ -15,6 +15,17 @@ Calculate uniformity according to NEMA NU-1 2007.
 For Siemens equipment you might have point source images at short distance. ImageQC allow for a curvature correction before calculating the uniformity. 
 The correction will be performed by first fitting the image center (optional) to the maximum position using a polynomial fit to the sum of rows and sum of columns. Next all pixelvalues are sorted by distance to the center position and fit to eq. A6 of [Kappadath et al, Med Phys. 2009 Jun; 36(6): 1947–1955.](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3966082/#x0) The first bracket of the equation is regarded as a fitted constant ignoring the actual value of attenuation and thickness of the detector. The output from the fitting process (center position and distance from source to image plane) can be found in the supplement table tab. These parameters can also be marked for output when using the QuickTest option making it available as a tracking parameter when doing constancy controls using Automation templates. The outer lower values are added with the fitted difference from the centervalue. Use the plot options "Curvature fit" or "Curvature correction check" to verify the fit. "Curvature fit" will display the sorted pixelvalues by distance to the center together with the fitted curve. "Curvature correction check" display the original and the curvature corrected x and y profiles (sum of the 10% central rows and columns). 
 
+<table>
+<tr>
+<td width="250"><b>ROIs:</b></td><td width="500">UFOV and CFOV defined as dimensional fractions of the full (nonzero) image. Option to mask courners of UFOV.</td>
+<td width="250" rowspan="5"><img width="250" src=""></td>
+</tr>
+<tr><td><b>Results table:</b></td><td>Integral and differential uniformity for CFOV and UFOV.</td></tr>
+<tr><td><b>Supplement table:</b></td><td>Fit postion and distance if curvature correction has been performed. Pixel size (combined pixels) used in the analysis and maximum counts in central pixel (after scaling).</td></tr>
+<tr><td><b>Results plot:</b></td><td></td></tr>
+<tr><td><b>Results image:</b></td><td></td></tr>
+</table>
+
 ## SNI
 Structured Noise Index (SNI) is a measure of structured noise calculated from NPS. The test is based on the works by [_Nelson et al., J Nucl Med 2014; 55:169-174_](https://www.ncbi.nlm.nih.gov/pubmed/24212975). Other options are also added to explore and maximize sensitivity for the test.
 
