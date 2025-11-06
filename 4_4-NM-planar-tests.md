@@ -94,8 +94,20 @@ Based on [Hander et al. Med Phys 24(2) 1997; 327-334](https://pubmed.ncbi.nlm.ni
 A phantom with four quadrants is assumed and the user give the bar width specifications in mm for the imaged phantom and the ROI size to use.
 The software find which ROI have the widest to smallest bar widths (based on variance in the ROIs) and sort the results.
 </td>
-<td><img src="https://user-images.githubusercontent.com/16964680/234801443-2c32d5b1-cf62-4539-88b7-69749e3b5a59.png"></td>
+<td></td>
 </tr></table>
+
+<table
+<tr>
+<td width="150"><i>ROIs:</i></td><td width="600">Circular ROIs in each quadrant</td>
+<td width="250" rowspan="5"><img src="https://user-images.githubusercontent.com/16964680/234801443-2c32d5b1-cf62-4539-88b7-69749e3b5a59.png">
+</td>
+</tr>
+<tr><td><i>Results table:</i></td><td>MTF and FWHM for each quadrant</td></tr>
+<tr><td><i>Supplement table:</i></td><td>None</td></tr>
+<tr><td><i>Results plot:</i></td><td>None</td></tr>
+<tr><td><i>Results image:</i></td><td>None</td></tr>
+</table>
 
 ## Sweep AutoQC
 The projection images from Extrinsic Sweep Verification test (Siemens gamma camera, Auto QC) can be used to evaluate linearity and resolution differences in addition to extrinsic uniformity.
