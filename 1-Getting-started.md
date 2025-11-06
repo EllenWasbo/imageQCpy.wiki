@@ -3,8 +3,8 @@
 WIKIDOC PDFONLY -->
 
 * [Release notes](#release-notes)
-* [Download and run as exe](#exe-file)
-* [Download and run as python code](#install-the-python-package)
+* [Download and run as exe](#run-imageqc-as-exe)
+* [Download and run as python code](#run-imageqc-as-python)
 
 ## Release notes
 
