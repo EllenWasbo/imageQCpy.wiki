@@ -56,4 +56,10 @@ The software find which ROI have the widest to smallest bar widths (based on var
 </tr></table>
 
 ## Sweep AutoQC
-This test takes the images aquired during the Extrinsic Sweep Verification test for Siemens gamma cameras during Monthly AutoQC. A line source sweeping over the detectors creating images with the line source at different positions. These images are summed to calculate extrinsic uniformity. In addition each image is evaluated to find the position of the line relative average position of the full line. Also the width (FWHM) of the imaged line is evaluated for each image. This forms 2d distributions of the position shifts and the FWHM. The maximum absolute position shift from the average line position and the integral uniformity of the 2d FWHM maps are quantified and can be found in the Supplement table. The purpose of these extra readings is to detect non-linearities and resolution changes for parts of the detectors or the full detector. 2d images of the different results are available in Results image tab.
+The projection images from Extrinsic Sweep Verification test (Siemens gamma camera, Auto QC) can be used to evaluate linearity and resolution differences in addition to extrinsic uniformity.
+
+FWHM for the lines are calculated for each row in each image where the line is inside UFOV. For each row in the images, the average of 7 rows is calculated to find the FWHM and center postion of the line source.
+
+A 2d map is calculated for UFOV for both FWHM and difference from average center position pr image (source position). Both FWHM and the position offset is given in millimeters.
+
+Also, the sum of all but the first image for both detectors is calculated to find the uniformity metrics according to NEMA.
