@@ -53,3 +53,6 @@ The software find which ROI have the widest to smallest bar widths (based on var
 </td>
 <td><img src="https://user-images.githubusercontent.com/16964680/234801443-2c32d5b1-cf62-4539-88b7-69749e3b5a59.png"></td>
 </tr></table>
+
+## Sweep AutoQC
+This test takes the images aquired during the Extrinsic Sweep Verification test for Siemens gamma cameras during Monthly AutoQC. A line source sweeping over the detectors creating images with the line source at different positions. These images are summed to calculate extrinsic uniformity. In addition each image is evaluated to find the position of the line relative to the linear function fitted to the line. Also the with of the imaged line is evaluated for each image. This forms 2d distributions of the position shifts and the FWHM. The maximum absolute position shift from the fitted linear functions and the integral uniformity of the 2d FWHM maps are quantified and can be found in the supplement table.  
