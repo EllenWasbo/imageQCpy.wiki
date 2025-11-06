@@ -17,8 +17,8 @@ The correction will be performed by first fitting the image center (optional) to
 
 <table>
 <tr>
-<td width="200"><i>ROIs:</i></td><td width="500">UFOV and CFOV defined as dimensional fractions of the full (nonzero) image. Option to mask courners of UFOV.</td>
-<td width="200" rowspan="5"><img width="250" src=""></td>
+<td width="150"><i>ROIs:</i></td><td width="500">UFOV and CFOV defined as dimensional fractions of the full (nonzero) image. Option to mask courners of UFOV.</td>
+<td width="150" rowspan="5"><img width="250" src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/4_4_unif.png"></td>
 </tr>
 <tr><td><i>Results table:</i></td><td>Integral and differential uniformity for CFOV and UFOV.</td></tr>
 <tr><td><i>Supplement table:</i></td><td>Fit postion and distance if curvature correction has been performed. Pixel size (combined pixels) used in the analysis and maximum counts in central pixel (after scaling).</td></tr>
