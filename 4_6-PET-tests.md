@@ -10,6 +10,25 @@ WIKIDOC PDFONLY -->
 ## Homogeneity
 Mean values are calculated for one central and four periferal circular ROIs at 12, 15, 18 and 21 o'clock. Also the difference in % from mean of means are calculated. ROI radius and positions can be edited. Please find the plot of % differences for each ROI in the Results plot tab.
 
+Methods for homogeneity/uniformity:<br>
+<b>Pr image 5 ROIs</b><br>
+Calculate average pixel value for each image in one central and four circular ROIs at 12, 15, 18 and 21 o'clock.<br>
+Specify ROI radius and distance to the peripheral ROIs.<br>
+
+<b>AAPM TG 126</b><br>
+ROIs similar to the 5 ROIs method. Given in TG 126:
+<ul>
+<li>ROI radius 15 mm</li>
+<li>ROI distance = phantom radius - (ROI radius  + 10mm) = (peripheral ROIs 1cm from phantom border)</li>
+</ul>
+Option to autoselect slices within the phantom based on the z-profile.<br>
+Calculates integral uniformity for each slice and across slices (axial).<br>
+<br>
+<b>NEMA NU-2 1994 / IAEA 2009</b><br>
+Based on NEMA NU-2 1994, as described in IAEA Quality Assurance for PET and PET/CT Systems (2009).<br>
+Circular large ROI (17.5cm) with smaller 1x1 cm ROIs within.<br>
+Calculate maximum non-uniformity and coefficient of variation pr slice and for the full volume.
+
 ## Cross Calibration
 Use images of a water phantom filled with F18. The software will read the injected activity from the DICOM header together with the time of activity and scan start. Images will be sorted by slice position during calculation and autoselection of slizes is possible setting a percentage within FWHM of the z-profile (assuming images outside the phantom is included). The included slices are visualized in Results plot showing average Bq/ml within the ROI.
 The Results table display the found values from DICOM header and calculated values as shown below.
