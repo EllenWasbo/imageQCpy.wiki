@@ -17,7 +17,7 @@ WIKIDOC PDFONLY -->
 <table>
 <tr>
 <td width="150"><i>ROIs:</i></td><td width="600">Circular ROIs at 12, 15, 18 and 21 o'clock.</td>
-<td width="150" rowspan="5"><img width="250" src="https://user-images.githubusercontent.com/16964680/234792009-94c6e6be-cc13-4d2d-a2f9-3475254f371f.png"></td>
+<td width="250" rowspan="5"><img width="250" src="https://user-images.githubusercontent.com/16964680/234792009-94c6e6be-cc13-4d2d-a2f9-3475254f371f.png"></td>
 </tr>
 <tr><td><i>Results table:</i></td><td>Average value for each ROI and difference from central ROI</td></tr>
 <tr><td><i>Supplement table:</i></td><td>Standard deviation for each ROI</td></tr>
@@ -29,7 +29,7 @@ WIKIDOC PDFONLY -->
 <table>
 <tr>
 <td width="150"><i>ROIs:</i></td><td width="605">One circular ROI</td>
-<td width="150" rowspan="5"><img width="250" alt="image" src="https://github.com/user-attachments/assets/f76dfeb9-02b5-412b-84ef-9f6c8cf3b2c0"></td>
+<td width="250" rowspan="5"><img width="250" alt="image" src="https://github.com/user-attachments/assets/f76dfeb9-02b5-412b-84ef-9f6c8cf3b2c0"></td>
 </tr>
 <tr><td><i>Results table:</i></td><td>Average value in ROI, standard deviation (noise), <br>difference from average noise, average noise</td></tr>
 <tr><td><i>Supplement table:</i></td><td>None</td></tr>
@@ -42,7 +42,7 @@ Different phantoms have either wired ramps or beaded ramps for measuring slice t
 <table>
 <tr>
 <td width="150"><i>ROIs:</i></td><td width="600">Two, four or six lines depending on phantom type.<br> Option to auto-center phantom.</td>
-<td width="150" rowspan="5"><img width="250" src="https://user-images.githubusercontent.com/16964680/234796071-4bc2a079-906b-4a6d-9eb4-52052b968e8d.png"></td>
+<td width="250" rowspan="5"><img width="250" src="https://user-images.githubusercontent.com/16964680/234796071-4bc2a079-906b-4a6d-9eb4-52052b968e8d.png"></td>
 </tr>
 <tr><td><i>Results table:</i></td><td>Nominal slice thickness from DICOM header, <br>found slice thickness for each line, average and <br>difference from nominal.</td></tr>
 <tr><td><i>Supplement table:</i></td><td>None</td></tr>
@@ -56,7 +56,7 @@ MTF in the xy-plane can be calculated from bead, wire or circular edge. For MTF 
 <table>
 <tr>
 <td width="150"><i>ROIs:</i></td><td width="605">Depending on method</td>
-<td width="150" rowspan="5"><img width="250" src="https://github.com/user-attachments/assets/5d9de686-92a5-485e-a364-164452038160">
+<td width="250" rowspan="5"><img width="250" src="https://github.com/user-attachments/assets/5d9de686-92a5-485e-a364-164452038160">
 </td>
 </tr>
 <tr><td><i>Results table:</i></td><td>MTF 50%, 10% and 2%.</td></tr>
@@ -75,7 +75,7 @@ Calculate task based MTF (TTF) using the circular edge method for multiple cylin
 <table>
 <tr>
 <td width="150"><i>ROIs:</i></td><td width="605">Circular pr user-defined material/position.</td>
-<td width="150" rowspan="5"><img width="250" src="https://github.com/user-attachments/assets/e37b9b70-0de1-4108-ae3c-f9965fba862a">
+<td width="250" rowspan="5"><img width="250" src="https://github.com/user-attachments/assets/e37b9b70-0de1-4108-ae3c-f9965fba862a">
 </td>
 </tr>
 <tr><td><i>Results table:</i></td><td>MTF 50%, 10% and 2% and contrast pr ROI (material)</td></tr>
@@ -88,7 +88,7 @@ Calculate task based MTF (TTF) using the circular edge method for multiple cylin
 <table>
 <tr>
 <td width="150"><i>ROIs:</i></td><td width="605">Circular pr user-defined material/position.<br>Large circle to search center of cylinder, and smaller circle to fetch average HU values.</td>
-<td width="150" rowspan="5"><img width="250" src="https://github.com/user-attachments/assets/7733370d-aff2-476d-85a4-0465f40fbcce">
+<td width="250" rowspan="5"><img width="250" src="https://github.com/user-attachments/assets/7733370d-aff2-476d-85a4-0465f40fbcce">
 </td>
 </tr>
 <tr><td><i>Results table:</i></td><td>Average HU pr ROI</td></tr>
@@ -103,7 +103,7 @@ For this test the avarage HU in a circular ROI in a water phantom can be found.
 <table>
 <tr>
 <td width="150"><i>ROIs:</i></td><td width="605">One circular ROI</td>
-<td width="150" rowspan="5"><img width="250" alt="image" src="https://github.com/user-attachments/assets/f76dfeb9-02b5-412b-84ef-9f6c8cf3b2c0"></td>
+<td width="250" rowspan="5"><img width="250" alt="image" src="https://github.com/user-attachments/assets/f76dfeb9-02b5-412b-84ef-9f6c8cf3b2c0"></td>
 </tr>
 <tr><td><i>Results table:</i></td><td>Average value in ROI, standard deviation (noise)</td></tr>
 <tr><td><i>Supplement table:</i></td><td>None</td></tr>
@@ -117,7 +117,7 @@ This is an attempt to quantify ring artifacts by the largest difference from bac
 <table>
 <tr>
 <td width="150"><i>ROIs:</i></td><td width="605">Outer and inner circular ROI</td>
-<td width="150" rowspan="5"><img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/ct_ring.png" width="250" /></td>
+<td width="250" rowspan="5"><img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/ct_ring.png" width="250" /></td>
 </tr>
 <tr><td><i>Results table:</i></td><td>Min and max difference from radial trend</td></tr>
 <tr><td><i>Supplement table:</i></td><td>None</td></tr>
@@ -132,7 +132,7 @@ WIKIDOC PDFONLY -->
 <table>
 <tr>
 <td width="150"><i>ROIs:</i></td><td width="605">Squared ROIs at user-defined distance from center.</td>
-<td width="150" rowspan="5"><img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/ct_nps.png" width="250" /></td>
+<td width="250" rowspan="5"><img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/ct_nps.png" width="250" /></td>
 </tr>
 <tr><td><i>Results table:</i></td><td>Per image: Median frequency, AUC, average variance, average HU and standard deviation</td></tr>
 <tr><td><i>Supplement table:</i></td><td>Same as results table averaged from all images.</td></tr>
@@ -144,7 +144,7 @@ WIKIDOC PDFONLY -->
 <table>
 <tr>
 <td width="150"><i>ROIs:</i></td><td width="605">Four circular ROIs defined for Catphan module CTP401/404</td>
-<td width="150" rowspan="5"><img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/ct_dim.png" width="250" /></td>
+<td width="250" rowspan="5"><img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/ct_dim.png" width="250" /></td>
 </tr>
 <tr><td><i>Results table:</i></td><td>Distances between rods and diagonals.</td></tr>
 <tr><td><i>Supplement table:</i></td><td>Difference (in mm) from expected distances.</td></tr>
