@@ -10,7 +10,7 @@ WIKIDOC PDFONLY -->
 ## Homogeneity
 Different methods for homogeneity/uniformity:<br>
 <ul>
-<li><b>Pr image 5 ROIs</b> - Calculate average pixel value for each image in one central and four circular ROIs at 12, 15, 18 and 21 o'clock.<br>
+<li><b>Pr image 5 ROIs</b> - Calculate average pixel value for each image in one central and four circular ROIs at 12, 15, 18 and 21 o'clock. 
 Specify ROI radius and distance to the peripheral ROIs.</li>
 <li><b>AAPM TG 126</b> - ROIs similar to the 5 ROIs method. Given in TG 126:
 <ul>
