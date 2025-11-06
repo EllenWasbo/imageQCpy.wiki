@@ -13,17 +13,22 @@ WIKIDOC PDFONLY -->
 Calculate uniformity according to NEMA NU-1 2007.
 
 For Siemens equipment you might have point source images at short distance. ImageQC allow for a curvature correction before calculating the uniformity. 
-The correction will be performed by first fitting the image center (optional) to the maximum position using a polynomial fit to the sum of rows and sum of columns. Next all pixelvalues are sorted by distance to the center position and fit to eq. A6 of [Kappadath et al, Med Phys. 2009 Jun; 36(6): 1947–1955.](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3966082/#x0) The first bracket of the equation is regarded as a fitted constant ignoring the actual value of attenuation and thickness of the detector. The output from the fitting process (center position and distance from source to image plane) can be found in the supplement table tab. These parameters can also be marked for output when using the QuickTest option making it available as a tracking parameter when doing constancy controls using Automation templates. The outer lower values are added with the fitted difference from the centervalue. Use the plot options "Curvature fit" or "Curvature correction check" to verify the fit. "Curvature fit" will display the sorted pixelvalues by distance to the center together with the fitted curve. "Curvature correction check" display the original and the curvature corrected x and y profiles (sum of the 10% central rows and columns). 
+The correction will be performed by first fitting the image center (optional) to the maximum position using a polynomial fit to the sum of rows and sum of columns. Next all pixelvalues are sorted by distance to the center position and fit to eq. A6 of [Kappadath et al, Med Phys. 2009 Jun; 36(6): 1947–1955.](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3966082/#x0) The first bracket of the equation is regarded as a fitted constant ignoring the actual value of attenuation and thickness of the detector. The fitted difference is added to the image to flatten it.  
 
-<table>
+<table
 <tr>
 <td width="150"><i>ROIs:</i></td><td width="600">UFOV and CFOV defined as dimensional fractions of the full (nonzero) image. Option to mask courners of UFOV.</td>
 <td width="250" rowspan="5"><img width="250" src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/4_4_unif.png"></td>
 </tr>
 <tr><td><i>Results table:</i></td><td>Integral and differential uniformity for CFOV and UFOV.</td></tr>
 <tr><td><i>Supplement table:</i></td><td>Fit postion and distance if curvature correction has been performed. Pixel size (combined pixels) used in the analysis and maximum counts in central pixel (after scaling).</td></tr>
-<tr><td><i>Results plot:</i></td><td></td></tr>
-<tr><td><i>Results image:</i></td><td></td></tr>
+<tr><td><i>Results plot:</i></td><td>Plot of result table values or option "Curvature correction check" will display the original and the curvature corrected x and y profiles (sum of the 10% central rows and columns).</td></tr>
+<tr><td><i>Results image:</i></td><td>
+Differential uniformity map<br>
+Processed image (before uniformity calculation)<br>
+Curvature corrected image<br>
+Summed image (if option to sum images is set)
+</td></tr>
 </table>
 
 ## SNI
