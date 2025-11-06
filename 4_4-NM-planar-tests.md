@@ -87,15 +87,10 @@ Test descriptions:
 <div class="breakbefore"> </div>
 WIKIDOC PDFONLY -->
 ## Bar phantom
-<table><tr>
-<td>
 Calculate FWHM from the bar phantom.<br>
 Based on [Hander et al. Med Phys 24(2) 1997; 327-334](https://pubmed.ncbi.nlm.nih.gov/9048375/)<br>
 A phantom with four quadrants is assumed and the user give the bar width specifications in mm for the imaged phantom and the ROI size to use.
 The software find which ROI have the widest to smallest bar widths (based on variance in the ROIs) and sort the results.
-</td>
-<td></td>
-</tr></table>
 
 <table
 <tr>
@@ -117,3 +112,19 @@ FWHM for the lines are calculated for each row in each image where the line is i
 A 2d map is calculated for UFOV for both FWHM and difference from average center position pr image (source position). Both FWHM and the position offset is given in millimeters.
 
 Also, the sum of all but the first image for both detectors is calculated to find the uniformity metrics according to NEMA.
+
+<table
+<tr>
+<td width="150"><i>ROIs:</i></td><td width="600">UFOV (90 % of detector dimensions) and CFOV (75 %)</td>
+<td width="250" rowspan="5"><img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/4_4_sweep.png">
+</td>
+</tr>
+<tr><td><i>Results table:</i></td><td>Integral and differential uniformity for CFOV and UFOV</td></tr>
+<tr><td><i>Supplement table:</i></td><td>
+Median FWHM (mm) pr detector<br>
+Integral uniformity in UFOV and CFOV for the FWHM map<br>
+Maximum offset (mm) from average line position from offset map pr detector and ROI
+</td></tr>
+<tr><td><i>Results plot:</i></td><td>None</td></tr>
+<tr><td><i>Results image:</i></td><td>All calculated maps</td></tr>
+</table>
