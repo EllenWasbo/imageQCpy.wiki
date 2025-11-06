@@ -13,12 +13,15 @@ WIKIDOC PDFONLY -->
 Calculate uniformity according to NEMA NU-1 2007.
 
 For Siemens equipment you might have point source images at short distance. ImageQC allow for a curvature correction before calculating the uniformity. 
-The correction will be performed by first fitting the image center (optional) to the maximum position using a polynomial fit to the sum of rows and sum of columns. Next all pixelvalues are sorted by distance to the center position and fit to eq. A6 of [Kappadath et al, Med Phys. 2009 Jun; 36(6): 1947–1955.](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3966082/#x0) The first bracket of the equation is regarded as a fitted constant ignoring the actual value of attenuation and thickness of the detector. The fitted difference is added to the image to flatten it.  
+The correction will be performed by first fitting the image center (optional) to the maximum position using a polynomial fit to the sum of rows and sum of columns. Next all pixelvalues are sorted by distance to the center position and fit to eq. A6 of [Kappadath et al, Med Phys. 2009 Jun; 36(6): 1947–1955.](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3966082/#x0) The first bracket of the equation is regarded as a fitted constant ignoring the actual value of attenuation and thickness of the detector. The original image is flattened by multiplication with the normalized fitted matrix.  
 
 <table
 <tr>
 <td width="150"><i>ROIs:</i></td><td width="600">UFOV and CFOV defined as dimensional fractions of the full (nonzero) image. Option to mask courners of UFOV.</td>
-<td width="250" rowspan="5"><img width="250" src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/4_4_unif.png"></td>
+<td width="250" rowspan="5">
+<img width="250" src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/4_4_unif.png"><br>
+<img width="250" src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/4_4_corr.png">
+</td>
 </tr>
 <tr><td><i>Results table:</i></td><td>Integral and differential uniformity for CFOV and UFOV.</td></tr>
 <tr><td><i>Supplement table:</i></td><td>Fit postion and distance if curvature correction has been performed. Pixel size (combined pixels) used in the analysis and maximum counts in central pixel (after scaling).</td></tr>
@@ -38,7 +41,30 @@ SNI is calculated for two large quadratic and six smaller quadratic ROIs defined
 
 See also [this link about the SNI metric.](https://www.aapm.org/MedPhys30/articles/QCNuclearImaging.asp)
 
-For Siemens equipment you might have point source images at short distance. ImageQC allow for a curvature correction before calculating using the same algorithm as described above for Uniformity, except that for Uniformity the correction is multiplicative and for SNI it is additive. The estimated quantum noise is simulated as poisson noise based on the varying counts in the image. An alternative to this simulated noise is to use a reference image to represent the expected noise. For Siemens calibration images the reference image option has to be used as the poisson noise based on counts do not correctly simulate this noise structure when corrections are turned off. If using AutoQC with the Co57 source you may use the provided reference images (one of our gamma cameras) found among the [test_inputs](https://github.com/EllenWasbo/imageQCpy/tree/main/tests/test_inputs/NM) as reference_Siem_Intrinsic_Calibration_AutoQC.dcm.
+For Siemens equipment you might have point source images at short distance. ImageQC allow for a curvature correction before calculating using the same algorithm as described above for Uniformity, except that for Uniformity the correction is multiplicative and for SNI it is additive. The estimated quantum noise is simulated as poisson noise based on the varying counts in the image. An alternative to this simulated noise is to use a reference image to represent the expected noise. For Siemens calibration images the reference image option has to be used as the poisson noise based on counts do not correctly simulate this noise structure when corrections are turned off. If using AutoQC with the Co-57 source you may use the provided reference images (one of our gamma cameras) found among the [test_inputs](https://github.com/EllenWasbo/imageQCpy/tree/main/tests/test_inputs/NM) as reference_Siem_Intrinsic_Calibration_AutoQC.dcm.
+
+<table
+<tr>
+<td width="150"><i>ROIs:</i></td><td width="600">2 large ROIs and either 6 small ROIs or grid of small ROIs</td>
+<td width="250" rowspan="5">
+<img width="250" src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/4_4_sni.png"><br>
+<img width="250" src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/4_4_sni_map.png">
+</td>
+</tr>
+<tr><td><i>Results table:</i></td><td>SNI values for large and small ROIs</td></tr>
+<tr><td><i>Supplement table:</i></td><td>Fit postion and distance if curvature correction has been performed. Which ROI (large and small) having the highest SNI value.</td></tr>
+<tr><td><i>Results plot:</i></td><td>
+SNI values pr ROI pr image or pr all images<br>
+NPS curves from the calculations<br>
+NPS filter(s)<br>
+Curvature correction check if curvature correction applied.
+</td></tr>
+<tr><td><i>Results image:</i></td><td>
+SNI values map<br>
+2d NPS maps for selected ROI<br>
+Curvature corrected image
+</td></tr>
+</table>
 
 ## Spatial resolution
 The spatial resolution can be calulated from
