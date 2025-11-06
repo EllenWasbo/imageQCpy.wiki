@@ -153,7 +153,7 @@ WIKIDOC PDFONLY -->
 <img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/icons/iQC_icon128.png" height="128px" />  ImageQC<br>
  - a tool for the medical physicist working with DICOM images and information from medical imaging devices.
 
-ImageQC was previously only available coded in IDL ([link to the IDL version](https://github.com/EllenWasbo/imageQC/wiki)), but version 3 and further will use Python. Get notified on new versions by sending me an e-mail (ellen.wasbo(-the-curly-a-)sus.no and I'll put you on the notify-list. User configurable settings can be converted from the IDL version to the Python version.
+Get notified on new versions by sending me an e-mail (ellen.wasbo(-the-curly-a-)sus.no and I'll put you on the notify-list.
 
 The ambitions for imageQC
 * implement a wide specter of image quality tests with flexible test parameters for CT, Xray, Mammography, MR and nuclear medicine (planar, SPECT, PET)
@@ -161,8 +161,7 @@ The ambitions for imageQC
 * options to save test-settings and output-settings to automate repetitive tasks (both fully automated and semi automated with options to manual input)
 * tool to handle DICOM-related issues
   * rename DICOM-files based on header content
-  * move DICOM-files into folders based on header content
-  * move DICOM-files out of nested folders
+  * move and re-sort DICOM-files into folders based on header content
   * extract specified DICOM-header data
 * options to simulate images and image artifacts to validate results with known input 
 * extract data from vendor QC reports (.pdf, .xml, .txt files)
