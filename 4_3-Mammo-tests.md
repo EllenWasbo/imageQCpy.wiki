@@ -17,6 +17,16 @@ The methods are generally based on [European guidelines for quality assurance in
 
 ## SDNR
 Signal-difference-to-noise ratio (SDNR) extract average and standard deviation from a central (signal) and four surrounding ROIs (background). If Auto center is used, an object will be searched for, optionally ignoring an outer rim of specified width (default 30mm). If the found object has a width of 10 +/- 2mm it will be regarded as the expected object.
+<table>
+<tr>
+<td width="150"><i>ROIs:</i></td><td width="600">Quadratic ROI in low signal object and four ROIs outside object at given distance.</td>
+<td width="250" rowspan="5"><img width="250" src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/4_3_sdnr.png"></td>
+</tr>
+<tr><td><i>Results table:</i></td><td>Average and stdev for ROI in and outside low signal object together with calculated SDNR value</td></tr>
+<tr><td><i>Supplement table:</i></td><td>None</td></tr>
+<tr><td><i>Results plot:</i></td><td>None</td></tr>
+<tr><td><i>Results image:</i></td><td>None</td></tr>
+</table>
 
 ## Homogeneity
 Homogeneity per pixel and pr ROIs are calculated according to the European guidelines (see above). Please find the different options to display in the Result image tab using the dropdown list. Also be aware that the window level of the image can be temporarly adjusted from the toolbar figure options (Images, etc. - set min and max and colormap).
@@ -24,6 +34,32 @@ Homogeneity per pixel and pr ROIs are calculated according to the European guide
 For Siemens equipment one courner may be filled with a high value and for Hologic equiment an upper and lower rim may be filled with a high value. Use the option to mask pixels having maximum value.
 
 Increasing the limit for ignoring an ROI based on masked pixels from 0 % will cause the statistics of the unmasked pixels to be calculated. This limit cannot be set higher than 95% (i.e. accepting calculation of ROI statistics with as little as 5% of unmasked pixels left in an ROI).
+
+<table>
+<tr>
+<td width="150"><i>ROIs:</i></td><td width="600">Quadratic ROI sliding over the image.</td>
+<td width="250" rowspan="5"><img width="250" src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/4_3_hom_roi.png"><br>
+<img width="250" src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/4_3_hom_res.png"></td>
+</tr>
+<tr><td><i>Results table:</i></td><td>
+Average signal of all ROI position<br>
+Average SNR of all ROI positions<br>
+Number of ROI positions evaluated<br>
+Number of ROI positions deviating from average > set limit<br>
+Number of ROI positions deviating from SNR > set set limit<br>
+Number of ROI positions with any deviation outside limits<br>
+% deviating ROI positions<br>
+Number of deviating pixels > set limit<br>
+% deviating pixels<br>
+</td></tr>
+<tr><td><i>Supplement table:</i></td><td>Min/max values and info about number of ROIs / masked ROIs</td></tr>
+<tr><td><i>Results plot:</i></td><td>None</td></tr>
+<tr><td><i>Results image:</i></td><td>
+Average, SNR and variance maps absolute values and relative to global average<br>
+Map of deviating ROIs and pixels<br>
+Map of number of deviating pixels pr ROI to be able to localize single/few pixels deviating
+</td></tr>
+</table>
 
 ## Variance image
 Similar to the same test in Xray mode, but with the option to mask pixels having the maximum value.
