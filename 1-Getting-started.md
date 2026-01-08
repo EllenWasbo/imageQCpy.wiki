@@ -5,6 +5,9 @@ WIKIDOC PDFONLY -->
 * [Release notes](#release-notes)
 * [Download and run as exe](#run-imageqc-as-exe)
 * [Download and run as python code](#run-imageqc-as-python)
+  * [Create and activate a virtual environment](#create-and-activate-a-virtual-environment)
+  * [Install imageQC and related packages in the virtual environment](#install-imageqc-and-related-packages-in-the-virtual-environment)
+  * [Run ImageQC](#run-imageqc)
 
 ## Release notes
 
@@ -17,6 +20,8 @@ Download [last exe version = v3.2.1](https://www.dropbox.com/scl/fi/czahrmby2gku
 
 ## Run imageQC as python
 From [Code](https://github.com/EllenWasbo/imageQCpy) press the Code button and find the link to download the zip in the dropdown menu (or clone the repository if you are familiar with that).
+
+imageQC require python version 3.11-3.13.
 
 NB - I have experienced a slow startup of imageQC if the files are started from a network disc. Try copying the imageQCpy-main folder locally and run the program from there. The configuration settings may still be on a shared network disc.
 To reduce the size of the folder you could delete the imageQCpy-main/tests folder with test images (which is ~50MB of the total of ~55MB).
