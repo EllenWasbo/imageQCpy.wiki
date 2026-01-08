@@ -42,6 +42,7 @@ If using a Python (3.11-3.13) installation with **command windo**w (cmd.exe or s
 * Navigate by cd to the folder where your have the downloaded imageQC-files.
 * Create a virtual environment in this folder: ```python -m venv viQC```
 * Activate the virtual environment with ```viQC\Scripts\activate.bat```(Windows) or ```source viQC/bin/activate```(macOS/Linux)
+* Navigate by cd to the folder above folder src (in the imageQC-folder)
  
 ### Install imageQC and related packages in the virtual environment
 Make sure that your virtual environment as active and the current path the folder above the src folder.
@@ -49,7 +50,7 @@ Make sure that your virtual environment as active and the current path the folde
 pip install -e .
 ```
 ### Run imageQC
-Make sure that your virtual environment is active
+Make sure that your virtual environment is active (by navigating to where you created your environment and using the same method of activating this environment as described above).
 ```bash
 python -m imageQC.imageQC
 ```
