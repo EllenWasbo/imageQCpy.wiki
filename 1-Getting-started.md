@@ -30,7 +30,9 @@ To reduce the size of the folder you could delete the imageQCpy-main/tests folde
 If using a Python (3.11-3.13) installation with **command window** (cmd.exe or similar):
 * Navigate by cd to the folder where your have the downloaded imageQC-files.
 * Create a virtual environment in this folder: ```python -m venv viQC```
-* Activate the virtual environment with ```viQC\Scripts\activate.bat```(Windows) or ```source viQC/bin/activate```(macOS/Linux)
+* Activate the virtual environment with
+  * Windows: ```viQC\Scripts\activate.bat```
+  * macOS/Linux: ```source viQC/bin/activate```
 * Navigate by cd to the folder above folder src (in the imageQC-folder)
 
 If running Python via **Visual Studio Code** (with admin rights to create virtual environment):
