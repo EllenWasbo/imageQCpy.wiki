@@ -22,7 +22,13 @@ NB - I have experienced a slow startup of imageQC if the files are started from 
 To reduce the size of the folder you could delete the imageQCpy-main/tests folder with test images (which is ~50MB of the total of ~55MB).
 
 ### Create and activate a virtual environment
-If using **VS code** (with admin rights to create virtual environment):
+If using a Python (3.11-3.13) installation with **command window** (cmd.exe or similar):
+* Navigate by cd to the folder where your have the downloaded imageQC-files.
+* Create a virtual environment in this folder: ```python -m venv viQC```
+* Activate the virtual environment with ```viQC\Scripts\activate.bat```(Windows) or ```source viQC/bin/activate```(macOS/Linux)
+* Navigate by cd to the folder above folder src (in the imageQC-folder)
+
+If running Python via **Visual Studio Code** (with admin rights to create virtual environment):
 * File - Open Folder ... and select the folder above the folder called "src"
 * Ctrl + Shift + P and write "python crea" to find "Python: Create environment...". If missing you may hav to install Python extensions.
 * Select Venv
@@ -37,12 +43,6 @@ conda create --name viQC
 conda activate viQC
 cd <to the folder above folder src>
 ```
-
-If using a Python (3.11-3.13) installation with **command windo**w (cmd.exe or similar):
-* Navigate by cd to the folder where your have the downloaded imageQC-files.
-* Create a virtual environment in this folder: ```python -m venv viQC```
-* Activate the virtual environment with ```viQC\Scripts\activate.bat```(Windows) or ```source viQC/bin/activate```(macOS/Linux)
-* Navigate by cd to the folder above folder src (in the imageQC-folder)
  
 ### Install imageQC and related packages in the virtual environment
 Make sure that your virtual environment as active and the current path the folder above the src folder.
