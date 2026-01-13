@@ -29,7 +29,7 @@ Circular ROI (default 17.5cm). Calculate difference from global average pr slice
 <tr>
 <td width="150"><i>ROIs:</i></td><td width="600">One or five circular ROIs, depending on method. Option to auto detect center of phantom and select slices to include based on z-profile.</td>
 <td width="250" rowspan="5">
-<img width="250" src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/4_6_hom5.png">
+<img width="250" src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/4_6_hom5.png"><br>
 <img width="250" src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/4_6_hom1.png">
 </td>
 </tr>
