@@ -68,7 +68,7 @@ Similar to the same test in Xray mode, but with the option to mask pixels having
 Place an ROI at specified distance (in mm) relative to left or right image border. Differs from the standard ROI test where ROIs are defined relative to center of image or a specified offset.
 
 ## Ghost
-Three ROIs will be placed relative to the left or right image border according to the distances given in the ROI table. Calculations as described in the European guidelines (see above).
+Calculating ghost factor as described in the European guidelines (see above).
 <table>
 <tr>
 <td width="150"><i>ROIs:</i></td><td width="600">Three quadratic ROIs with positions defined relative to left or right image border.</td>
