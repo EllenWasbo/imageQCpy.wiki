@@ -27,12 +27,18 @@ Circular ROI (default 17.5cm). Calculate difference from global average pr slice
 </ul>
 <table>
 <tr>
-<td width="150"><i>ROIs:</i></td><td width="600">1 or 5 circular ROIs, depending on method.</td>
-<td width="250" rowspan="5"><img width="250" src="https://user-images.githubusercontent.com/16964680/234796071-4bc2a079-906b-4a6d-9eb4-52052b968e8d.png"></td>
+<td width="150"><i>ROIs:</i></td><td width="600">1 or 5 circular ROIs, depending on method. Option to auto detect center of phantom and select slices to include based on z-profile.</td>
+<td width="250" rowspan="5"><img width="250" src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/4_6_hom.png"></td>
 </tr>
-<tr><td><i>Results table:</i></td><td>Nominal slice thickness from DICOM header, <br>found slice thickness for each line, average and <br>difference from nominal.</td></tr>
+<tr><td><i>Results table:</i></td><td>
+Pr image 5 ROIs: Avgerage pixelvalue pr ROI and difference (%) from global average<br>
+AAPM TG 126:<br>
+  Max absolute integral uniformity within any slice<br>
+  Max absolute integral uniformity (axial) within the 5 ROIs<br>
+
+</td></tr>
 <tr><td><i>Supplement table:</i></td><td>None</td></tr>
-<tr><td><i>Results plot:</i></td><td>Line profiles and calculated parameters, envelope of profile if beaded ramps.</td></tr>
+<tr><td><i>Results plot:</i></td><td></td></tr>
 <tr><td><i>Results image:</i></td><td>None</td></tr>
 </table>
 
