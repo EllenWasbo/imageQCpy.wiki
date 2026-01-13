@@ -22,6 +22,8 @@ Calculates integral uniformity for each slice and across slices (axial).<br>
 </li>
 <li><b>NEMA NU-2 1994 / IAEA 2009</b> - Based on NEMA NU-2 1994, as described in IAEA Quality Assurance for PET and PET/CT Systems (2009). 
 Circular large ROI (17.5cm) with smaller 1x1 cm ROIs within. Calculate maximum non-uniformity and coefficient of variation pr slice and for the full volume.</li>
+<li><b>EANM 2023</b> - Based on [EANM guidelines for PET-CT and PET-MR routine quality control (Koole, 2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10068535/pdf/main.pdf)
+Circular ROI (default 17.5cm). Calculate difference from global average pr slice.</li>
 </ul>
 
 ## Cross Calibration
