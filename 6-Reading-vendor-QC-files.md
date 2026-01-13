@@ -11,7 +11,7 @@ For reading PDF reports the python package pdfplumber is used to find text.
 These are the current vendor specific files that imageQC can read:
 
 * CT
-- [Siemens CT Constancy and Daily QC reports (pdf)](#siemens-ct-reports)
+ - [Siemens CT Constancy and Daily QC reports (pdf)](#siemens-ct-reports)
 * Xray
  * GE Xray QAP test (txt)
 * Mammo
