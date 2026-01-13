@@ -32,7 +32,7 @@ Circular ROI (default 17.5cm). Calculate difference from global average pr slice
 </tr>
 <tr><td><i>Results table:</i></td><td>
 <b>Pr image 5 ROIs</b>:<br>
-Average pixelvalue pr ROI and difference (%) from global average<br>
+* Average pixelvalue pr ROI and difference (%) from global average<br>
 <b>AAPM TG 126</b>:<br>
 * Max absolute integral uniformity within any slice<br>
 * Max absolute integral uniformity (axial) within the 5 ROIs<br>
@@ -42,10 +42,17 @@ Average pixelvalue pr ROI and difference (%) from global average<br>
 * Non-uniformity for the full volume<br>
 * CoV for  the full volume<br>
 <b>EANM 2023</b>:<br>
-Min and max difference of any slice from global average.
+* Min and max difference of any slice from global average.
 </td></tr>
-<tr><td><i>Supplement table:</i></td><td>None</td></tr>
-<tr><td><i>Results plot:</i></td><td></td></tr>
+<tr><td><i>Supplement table:</i></td><td>
+<b>NEMA NU-2 1994 / IAEA 2009</b>:<br>
+* Min/max/average total counts pr slice<br>
+<b>EANM 2023</b>:<br>
+* Same as for results table, but for standard deviation instead of average.
+</td></tr>
+<tr><td><i>Results plot:</i></td><td>
+Pr slice results and visualization of auto-selected slices included.
+</td></tr>
 <tr><td><i>Results image:</i></td><td>None</td></tr>
 </table>
 
