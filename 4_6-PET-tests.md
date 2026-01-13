@@ -27,14 +27,19 @@ Circular ROI (default 17.5cm). Calculate difference from global average pr slice
 </ul>
 <table>
 <tr>
-<td width="150"><i>ROIs:</i></td><td width="600">1 or 5 circular ROIs, depending on method. Option to auto detect center of phantom and select slices to include based on z-profile.</td>
+<td width="150"><i>ROIs:</i></td><td width="600">One or five circular ROIs, depending on method. Option to auto detect center of phantom and select slices to include based on z-profile.</td>
 <td width="250" rowspan="5"><img width="250" src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/4_6_hom.png"></td>
 </tr>
 <tr><td><i>Results table:</i></td><td>
-Pr image 5 ROIs: Avgerage pixelvalue pr ROI and difference (%) from global average<br>
-AAPM TG 126:<br>
-  Max absolute integral uniformity within any slice<br>
-  Max absolute integral uniformity (axial) within the 5 ROIs<br>
+**Pr image 5 ROIs**: Avgerage pixelvalue pr ROI and difference (%) from global average<br>
+**AAPM TG 126**:<br>
+- Max absolute integral uniformity within any slice<br>
+- Max absolute integral uniformity (axial) within the 5 ROIs<br>
+**NEMA NU-2 1994 / IAEA 2009**:<br>
+- Max intra slice non-uniformity
+- Max CoV pr slice
+- Non-uniformity for the full volume
+- CoV for  the full volume
 
 </td></tr>
 <tr><td><i>Supplement table:</i></td><td>None</td></tr>
