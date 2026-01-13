@@ -69,6 +69,16 @@ Place an ROI at specified distance (in mm) relative to left or right image borde
 
 ## Ghost
 Three ROIs will be placed relative to the left or right image border according to the distances given in the ROI table. Calculations as described in the European guidelines (see above).
+<table>
+<tr>
+<td width="150"><i>ROIs:</i></td><td width="600">Three quadratic ROIs with positions defined relative to left or right image border.</td>
+<td width="250" rowspan="5"><img width="250" src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/4_3_ghost.png"></td>
+</tr>
+<tr><td><i>Results table:</i></td><td>Average for each ROI and ghost factor.</td></tr>
+<tr><td><i>Supplement table:</i></td><td>None</td></tr>
+<tr><td><i>Results plot:</i></td><td>None</td></tr>
+<tr><td><i>Results image:</i></td><td>None</td></tr>
+</table>
 
 ## MTF
 Share algorithms with Xray MTF test except for frequencies tabulated are 1, 2, 3, 4, 5 cy/mm.
