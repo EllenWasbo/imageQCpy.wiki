@@ -88,6 +88,27 @@ Share algorithms with Xray NPS test.
 
 ## CDMAM
 (Currently in a validation process. Included since version 3.1.3. Regarded stable since 3.1.11)
+Analysing the CDMAM phantom v3.4 and v4.0. Options to visualize many details of the analysis.
+<table>
+<tr>
+<td width="150"><i>ROIs:</i></td><td width="600">Automatic search of expected phantoms v3.4 or v4.0.</td>
+<td width="250" rowspan="5"><img width="250" src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/4_3_cdmam4.png"></td>
+</tr>
+<tr><td><i>Results table:</i></td><td>Table of gold disc diameters and threshold thickness (auto, predicted and fit to predicted).</td></tr>
+<tr><td><i>Supplement table:</i></td><td>None</td></tr>
+<tr><td><i>Results plot:</i></td><td>
+Found disc at center and in correct corner<br>
+Found discs corrected for nearest neighbours<br>
+Detection matrix<br>
+Detection matrix corners (option min or multiply)<br>
+Detection matrix centers (option min or multiply)<br>
+Detection matrix corrected/smoothed<br>
+Fitted psychometric curves<br>
+Threshold thickness
+</td></tr>
+<tr><td><i>Results image:</i></td><td>Processed image of selected cell in phantom. Visualization of wheter center and corner disc is found and if correct corner is found.</td></tr>
+</table>
+
 * Phantom v3.4 or v4.0 is detected based on grid direction in central part of phantom.
 * Phantom outline is found from central average profiles (over 100 pixel rows/columns) detecting where pixel values differ more than 10% from the median.
 * The user should verify the found grid before continuing to calculation (green crosses indicating center of cells).
