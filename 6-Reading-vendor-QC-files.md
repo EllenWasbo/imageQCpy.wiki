@@ -10,13 +10,20 @@ For reading PDF reports the python package pdfplumber is used to find text.
 
 These are the current vendor specific files that imageQC can read:
 
-* [Siemens CT Constancy and Daily QC reports (pdf)](#siemens-ct-reports)
-* Siemens PET-CT Daily QC (pdf) + Siemens PET-MR Daily QC (xml)
-* Reading and analysing energy spectrum curves exported from Siemens gamma camera to get energy resolution (not quite a vendor QC file, but this was regarded the best spot for this analysis).
-* [Philips MR ACR test (pdf)](#philips-mr-acr-test)
-* GE Xray QAP test (txt)
-* [GE mammography QAP tests (txt)](#ge-mammography-qap-tests)
-
+* CT
+ * [Siemens CT Constancy and Daily QC reports (pdf)](#siemens-ct-reports)
+* Xray
+ * GE Xray QAP test (txt)
+* Mammo
+ * [GE mammography QAP tests (txt)](#ge-mammography-qap-tests)
+* NM
+ * Reading and analysing energy spectrum curves exported from Siemens gamma camera to get energy resolution (not quite a vendor QC file, but this was regarded the best spot for this analysis).
+* PET
+ * Siemens PET-CT Daily QC (pdf)
+ * Siemens 
+ * Siemens PET-MR Daily QC (xml)
+* MR
+ * [Philips MR ACR test (pdf)](#philips-mr-acr-test)
 
 ## Siemens CT reports
 These parameters are read from the reports:
