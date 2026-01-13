@@ -25,6 +25,16 @@ Circular large ROI (17.5cm) with smaller 1x1 cm ROIs within. Calculate maximum n
 <li><b>EANM 2023</b> - Based on EANM guidelines for PET-CT and PET-MR routine quality control (Koole, 2023).
 Circular ROI (default 17.5cm). Calculate difference from global average pr slice.</li>
 </ul>
+<table>
+<tr>
+<td width="150"><i>ROIs:</i></td><td width="600">1 or 5 circular ROIs, depending on method.</td>
+<td width="250" rowspan="5"><img width="250" src="https://user-images.githubusercontent.com/16964680/234796071-4bc2a079-906b-4a6d-9eb4-52052b968e8d.png"></td>
+</tr>
+<tr><td><i>Results table:</i></td><td>Nominal slice thickness from DICOM header, <br>found slice thickness for each line, average and <br>difference from nominal.</td></tr>
+<tr><td><i>Supplement table:</i></td><td>None</td></tr>
+<tr><td><i>Results plot:</i></td><td>Line profiles and calculated parameters, envelope of profile if beaded ramps.</td></tr>
+<tr><td><i>Results image:</i></td><td>None</td></tr>
+</table>
 
 ## Cross Calibration
 Use images of a water phantom filled with F18. The software will read the injected activity from the DICOM header together with the time of activity and scan start. Images will be sorted by slice position during calculation and autoselection of slizes is possible setting a percentage within FWHM of the z-profile (assuming images outside the phantom is included). The included slices are visualized in Results plot showing average Bq/ml within the ROI.
