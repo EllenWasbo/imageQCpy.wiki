@@ -92,7 +92,7 @@ Analysing the CDMAM phantom v3.4 and v4.0. Options to visualize many details of 
 <table>
 <tr>
 <td width="150"><i>ROIs:</i></td><td width="600">Automatic search of expected phantoms v3.4 or v4.0.</td>
-<td width="250" rowspan="5"><img width="250" src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/4_3_cdmam4.png"></td>
+<td width="250" rowspan="3"><img width="250" src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/4_3_cdmam4.png"></td>
 </tr>
 <tr><td><i>Results table:</i></td><td>Table of gold disc diameters and threshold thickness (auto, predicted and fit to predicted).</td></tr>
 <tr><td><i>Supplement table:</i></td><td>None</td></tr>
@@ -105,7 +105,9 @@ Detection matrix centers (option min or multiply)<br>
 Detection matrix corrected/smoothed<br>
 Fitted psychometric curves<br>
 Threshold thickness
-</td></tr>
+</td>
+<td width="250" rowspan="2"><img width="250" src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/4_3_cdmam4_resimage.png"></td>
+</tr>
 <tr><td><i>Results image:</i></td><td>Processed image of selected cell in phantom. Visualization of wheter center and corner disc is found and if correct corner is found.</td></tr>
 </table>
 
