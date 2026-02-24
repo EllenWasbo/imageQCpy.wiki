@@ -19,7 +19,7 @@ These are the current vendor specific files that imageQC can read:
 * NM
     - Reading and analysing energy spectrum curves exported from Siemens gamma camera to get energy resolution (not quite a vendor QC file, but this was regarded the best spot for this analysis).
 * PET
-    - Siemens PET-CT Daily QC (pdf) + specific for Vision adding a few more parameters
+    - Siemens PET-CT Daily QC (pdf) + specific for Vision (adding a few more parameters)
     - Siemens QualityGuard Report (pdf)
     - Siemens PET-MR Daily QC (xml)
 * MR
