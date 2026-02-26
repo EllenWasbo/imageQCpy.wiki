@@ -15,7 +15,7 @@ To get an email when this warning file is appended (changes) you may use Power A
 * Go to _My flows_ and create a _New flow_, type _Automated cloud flow_
 * Add the Sharepoint trigger "When a file is created or modified (properties only)" and the "Send an email (V2)" action.
 * Select the trigger box and in tab Parameters:
- * Site Address - select the Team for the file
+    * Site Address - select the Team for the file
     * Library Name - select the Document library (the only selectable option)
     * Press the _Show all_ button in _Advanced parameters_ and select the folder in which the warning file is found.
 * Select the tab Settings (of the trigger properties)
