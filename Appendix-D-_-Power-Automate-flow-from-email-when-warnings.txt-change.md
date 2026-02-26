@@ -1,4 +1,4 @@
-If running imageQC automation from codeline with tolerance limits set for the resulting values, violated limits can be set to be appended to a text file holding these warnings.
+If running imageQC automation from codeline with tolerance limits set for the resulting values (Limits and Plot template), violated limits can be set to be appended to a text file holding these warnings. The path to the warning file is specified for each automation templates, but can be the same warning file for more than one template.
 
 Example from warnings.txt:<br>
 `Template HGSD_VERIF`<br>
