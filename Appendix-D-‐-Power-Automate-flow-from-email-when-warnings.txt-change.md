@@ -1,12 +1,12 @@
 If running imageQC automation from codeline with tolerance limits set for the resulting values, violated limits can be set to be appended to a text file holding these warnings.
 
 Example from warnings.txt:
-`Template HGSD_VERIF`
-`11.11.2025:`
-`WARNING: SNI max_Img2 0.104 higher than set maximum 0.1`
-`Template INTEVO_VERIF`
-`26.11.2025:`
-`WARNING: DU_UFOV %_Img1 4.037 higher than set maximum 3.8`
+`Template HGSD_VERIF`<br>
+`11.11.2025:`<br>
+`WARNING: SNI max_Img2 0.104 higher than set maximum 0.1`<br>
+`Template INTEVO_VERIF`<br>
+`26.11.2025:`<br>
+`WARNING: DU_UFOV %_Img1 4.037 higher than set maximum 3.8`<br>
 
 To get an email when this warning file is appended (changes) you may use Power Automate (if the file is on Sharepoint).
 
