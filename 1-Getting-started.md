@@ -16,7 +16,7 @@ Changes to imageQCpy is logged in this document of [Commit messages](https://git
 ## Run imageQC as .exe
 
 It is recommended to run the Python version to better report errors, but if that is not an option or too unfamiliar to you, please feel free to use the exe version. The exe version will not be updated as frequently as the Python version so that would be another drawback to consider.
-Download [last exe version = v3.2.1](https://www.dropbox.com/scl/fi/czahrmby2gkuekkcnrdeh/imageQC.zip?rlkey=0tof4iuk66a0muxpooi8wzs1k&st=iqgx5xvc&dl=0), unzip and run imageQC.exe from the imageQC folder.
+Download [last exe version = v3.2.5](https://www.dropbox.com/scl/fi/czahrmby2gkuekkcnrdeh/imageQC.zip?rlkey=0tof4iuk66a0muxpooi8wzs1k&st=iqgx5xvc&dl=0), unzip and run imageQC.exe from the imageQC folder.
 
 ## Run imageQC as python
 From [Code](https://github.com/EllenWasbo/imageQCpy) press the Code button and find the link to download the zip in the dropdown menu (or clone the repository if you are familiar with that).
