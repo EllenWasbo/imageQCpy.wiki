@@ -10,26 +10,30 @@ WIKIDOC PDFONLY -->
 * [MTF](#mtf)
 
 ## SNR
-The test of Signal noise ratio (SNR) is based on NEMA MS-1 2008. Method 1 and 4 is implemented where method 1 rely on the subtraction between two images.<br>
-Method 1 (subtraction image): SNR = S mean / [ stdev difference image / sqrt(2) ]<br>
-Method 4 (noise from artifact free background): SNR = S mean / [ stdev background / 0.66 ]<br><br>
+The test of Signal noise ratio (SNR) is based on NEMA MS-1 2008. Method 1 and 4 is implemented where method 1 rely on the subtraction between two images.
 
-Center and size of phantom will be found from maximum x and y profiles.
+Method 1 (subtraction image): SNR = S mean / [ stdev difference image / sqrt(2) ]
+Method 4 (noise from artifact free background): SNR = S mean / [ stdev background / 0.66 ]
+
+The user may select 'Optimize center' to have center and size of phantom found from maximum x and y profiles.
 
 Noise method 1: Difference images is calculated from image2 - image1, image4- image3 .. If some images are marked, only marked images are considered. If odd number of images, the last image will be ignored. 
 
 ## PIU
-The test of Percent Integral Uniformity (PIU) is based on NEMA MS-3 2008. Center and size of phantom will be found from maximum x and y profiles. Min and max in ROI will be displayed in the Results table and visualized as image annotations to show where the min and max are found.
+The test of Percent Integral Uniformity (PIU) is based on NEMA MS-3 2008. 
+The user may select 'Optimize center' to have center and size of phantom found from maximum x and y profiles.
+Min and max in ROI will be displayed in the Results table and visualized as image annotations to show where the min and max are found.
 
 ## Ghosting
-The test is based on ACR MR Quality Control Manual, 2015.<br><br>
-Percent Signal Ghosting (PSG) = 100 * |(left + right) - (top + bottom)| / 2*center<br><br>
+The test is based on ACR MR Quality Control Manual, 2015.
+Percent Signal Ghosting (PSG) = 100 * |(left + right) - (top + bottom)| / 2*center
 The user may select 'Optimize center' to have center and size of phantom found from maximum x and y profiles.
 
 ## Geometric Distortion
-Test based on NEMA MS-2 2008<br><br>
-Geometric distortion = 100 * ABS(measured width - true width) / true width<br><br>
-This is measured at 0, 90, 45 and 135 degrees.<br>
+Test based on NEMA MS-2 2008
+Geometric distortion = 100 * ABS(measured width - true width) / true width
+This is measured at 0, 90, 45 and 135 degrees.
+The user may select 'Optimize center' to have center and size of phantom found from maximum x and y profiles.
 NB! The Slice with grid is not a good option for these measurements. (A test of geometric distortion using the grid is on the TODO list.)
 
 ## Slice thickness
