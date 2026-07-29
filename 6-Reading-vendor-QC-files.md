@@ -4,7 +4,7 @@ WIKIDOC PDFONLY -->
 _[code in scripts/read_vendor_QC_reports.py / gui in main window ui/ui_main_test_tabs_vendor.py]_
 
 Some vendors offer specified QC tests where some report file are generated. These reports contain information that could be extracted to follow trends. 
-Select "Read vendor file" next to the modality selector (top right corner of main window) and/or create automation templates to extract and append results to txt files. Extracting such parameters is useful for studying trend lines. Use the dashboard <img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/icons/globe.png?raw=true" height="30px" /> option in imageQC to plot the trend lines or, if you prefer, use other softwares (e.g. Excel) to read these txt-files.
+Select "Read vendor file" next to the modality selector (top right corner of main window) .
 
 For reading PDF reports the python package pdfplumber is used to find text.
 
@@ -12,6 +12,7 @@ These are the current vendor specific files that imageQC can read:
 
 * CT
     - [Siemens CT Constancy and Daily QC reports (pdf)](#siemens-ct-reports)
+    - QC report from Planmeca CBCT (html)
 * Xray
     - GE Xray QAP test (txt)
 * Mammo
@@ -24,6 +25,8 @@ These are the current vendor specific files that imageQC can read:
     - Siemens PET-MR Daily QC (xml)
 * MR
     - [Philips MR ACR test (pdf)](#philips-mr-acr-test)
+
+You may create automation templates to routinely extract data from repeated tests and append results to txt-files. Extracting such parameters is useful for studying trend lines. Use may use [imageQC_dash](https://github.com/EllenWasbo/imageQC_dash/wiki) to automatically plot these trend lines or, if you prefer, use other softwares (e.g. Excel) to read these txt-files.
 
 ## Siemens CT reports
 These parameters are read from the reports:
