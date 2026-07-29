@@ -4,7 +4,6 @@ WIKIDOC PDFONLY -->
 _[gui code in folder config and for settings manager gui: ui/settings.. (many files) ]_
 
 Open the Settings manager from the main menu (Settings) or from any of the <img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/icons/gears.png" width="30" /> buttons.
-https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/icons/
 
 The Settings manager can be used to view and edit [local settings](#local-settings-user-preferences) (specific to user) and [global settings](#global-settings-config-folder)) (available to multiple users through a shared config folder).
 [Watch startup demo-video in imageQC channel on youtube showing how local and global settings are saved.](https://youtu.be/7ZsV5jduXf8?si=Mu5v0PxWA1iOlCbI)
@@ -17,6 +16,7 @@ The Settings manager can be used to view and edit [local settings](#local-settin
     * [Rename patterns](#rename-patterns) - for automatic renaming of files and folders
     * [Tag patterns sort](#tag-patterns-sort) - for sorting DICOM files
   * [Digit templates](#digit-templates) - for reading text in image (test Num)
+  * [CT attenuation tables](#ct-attenuation-tables) - to estimate effective energy in CT test CT number
   * [Parameter sets / output](#parameter-sets-output) - for defining how to analyse and what to output as text
   * [QuickTest templates](#quicktest-templates) - for defining which test to apply on which image(s)
   * [Report templates](#report-templates) - templates for printable reports
@@ -64,6 +64,9 @@ Save tag patterns with a sort flag (ascending ar descending) to be reused for so
 This is used for configuring a simple version of text recognition for the purpose of reading text from QC savescreens on Siemens gamma cameras. It might work for other pixelated fonts too. More complex text recognition methods could have been used, but so far the ones I have found involve more complicated imports and installations/configuration possibly not available to all depending on how strict your IT-department is. So for now I've kept this simple to fulfil the one known purpose.
 
 [Watch demo-video in imageQC channel on youtube with tutorial on using such templates.](https://youtu.be/RGqG9ZPWPKs?si=ZeD3kwTyGCDCsl1s)
+
+### CT attenuation tables
+Add or edit the default named materials. For each named material to be used in estimation of effective energy in CT test - CT number, the mass density and the attenuation pr energy table has to be defined. A set of default values is set for materials used in Catphan. Densities and compound data were found from the Catphan 700 Product Guide. The attenuation was looked up using [NIST XCOM](https://physics.nist.gov/PhysRefData/Xcom/html/xcom1.html) extracting total attenuation with coherent scattering for energies in range 20 to 200 keV. keV resolution varies from 1 to 5 keV with 1 keV resolution between 40 and 90 keV. The data can be exported and edited. See details with instructions on how to prepare new or changed data in Settings.
 
 ### Parameter sets / output
 Parameters for tests (e.g. ROI sizes, ROI postions, selected methods specific to each test) can be saved in parameter sets. 
