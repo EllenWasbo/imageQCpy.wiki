@@ -25,15 +25,15 @@ The user may select 'Optimize center' to have center and size of phantom found f
 Min and max in ROI will be displayed in the Results table and visualized as image annotations to show where the min and max are found.
 
 ## Ghosting
-The test is based on ACR MR Quality Control Manual, 2015.
-Percent Signal Ghosting (PSG) = 100 * |(left + right) - (top + bottom)| / 2*center
+The test is based on ACR MR Quality Control Manual, 2015.<br>
+Percent Signal Ghosting (PSG) = 100 * |(left + right) - (top + bottom)| / 2*center<br>
 The user may select 'Optimize center' to have center and size of phantom found from maximum x and y profiles.
 
 ## Geometric Distortion
-Test based on NEMA MS-2 2008
-Geometric distortion = 100 * ABS(measured width - true width) / true width
-This is measured at 0, 90, 45 and 135 degrees.
-The user may select 'Optimize center' to have center and size of phantom found from maximum x and y profiles.
+Test based on NEMA MS-2 2008<br>
+Geometric distortion = 100 * ABS(measured width - true width) / true width<br>
+This is measured at 0, 90, 45 and 135 degrees.<br>
+The user may select 'Optimize center' to have center and size of phantom found from maximum x and y profiles.<br>
 NB! The Slice with grid is not a good option for these measurements. (A test of geometric distortion using the grid is on the TODO list.)
 
 ## Slice thickness
