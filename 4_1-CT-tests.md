@@ -98,7 +98,7 @@ Calculate task based MTF (TTF) using the circular edge method for multiple cylin
 </table>
 The material, size, position, density and tolerance min/max HU for each material can be set by the user. You can find predefined tables of ROIs for typical phantoms from the import button <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/import.png?raw=true" height="30px" />.
 
-Since version 3.2.6, effective energy can be estimated and will show up in the supplement table. Read more about the CT attenuation tables in [Settings]( 3 Settings).
+Since version 3.2.6, effective energy can be estimated and will show up in the supplement table. Read more about the CT attenuation tables in [Settings]( 3-Settings). At least three material names in this test need to match the material names in CT attenuation tables to be able to estimate energy. For each energy, a linear fit is performed (x values = found HU for each material, y values = attenuation x density for the corresponding materials). Then, the effective energy is set to be the energy where the linear fit is best (highest R-squared). This plot is added to the Result plot list.
 
 ## HU water
 For this test the avarage HU in a circular ROI in a water phantom can be found.
