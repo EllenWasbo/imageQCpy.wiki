@@ -92,12 +92,12 @@ Calculate task based MTF (TTF) using the circular edge method for multiple cylin
 </td>
 </tr>
 <tr><td><i>Results table:</i></td><td>Average HU pr ROI</td></tr>
-<tr><td><i>Supplement table:</i></td><td>R-squared, fitted intercept and slope for CT number linearity</td></tr>
-<tr><td><i>Results plot:</i></td><td>CT number linearity or HU difference from set min/max (if expected min/max set in table).</td></tr>
+<tr><td><i>Supplement table:</i></td><td>R-squared, fitted intercept and slope for CT number linearity + estimated effective energy (if selected).</td></tr>
+<tr><td><i>Results plot:</i></td><td>CT number linearity or HU difference from set min/max (if expected min/max set in table) + R2 pr energy (if estimate effective energy selected).</td></tr>
 <tr><td><i>Results image:</i></td><td>None</td></tr>
 </table>
 The material, size, position, density and tolerance min/max HU for each material can be set by the user. You can find predefined tables of ROIs for typical phantoms from the import button <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/import.png?raw=true" height="30px" />.
-
+<br>
 Since version 3.2.6, effective energy can be estimated and will show up in the supplement table. Read more about the CT attenuation tables in [Settings]( 3-Settings). At least three material names in this test need to match the material names in CT attenuation tables to be able to estimate energy. For each energy, a linear fit is performed (x values = found HU for each material, y values = attenuation x density for the corresponding materials). Then, the effective energy is set to be the energy where the linear fit is best (highest R-squared). This plot is added to the Result plot list.
 
 ## HU water
