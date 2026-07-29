@@ -12,7 +12,7 @@ WIKIDOC PDFONLY -->
 ## SNR
 The test of Signal noise ratio (SNR) is based on NEMA MS-1 2008. Method 1 and 4 is implemented where method 1 rely on the subtraction between two images.
 
-Method 1 (subtraction image): SNR = S mean / [ stdev difference image / sqrt(2) ]
+Method 1 (subtraction image): SNR = S mean / [ stdev difference image / sqrt(2) ]<br>
 Method 4 (noise from artifact free background): SNR = S mean / [ stdev background / 0.66 ]
 
 The user may select 'Optimize center' to have center and size of phantom found from maximum x and y profiles.
