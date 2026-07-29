@@ -20,8 +20,8 @@ The user may select 'Optimize center' to have center and size of phantom found f
 Noise method 1: Difference images is calculated from image2 - image1, image4- image3 .. If some images are marked, only marked images are considered. If odd number of images, the last image will be ignored. 
 
 ## PIU
-The test of Percent Integral Uniformity (PIU) is based on NEMA MS-3 2008. 
-The user may select 'Optimize center' to have center and size of phantom found from maximum x and y profiles.
+The test of Percent Integral Uniformity (PIU) is based on NEMA MS-3 2008. <br>
+The user may select 'Optimize center' to have center and size of phantom found from maximum x and y profiles.<br>
 Min and max in ROI will be displayed in the Results table and visualized as image annotations to show where the min and max are found.
 
 ## Ghosting
