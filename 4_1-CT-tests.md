@@ -98,6 +98,8 @@ Calculate task based MTF (TTF) using the circular edge method for multiple cylin
 </table>
 The material, size, position, density and tolerance min/max HU for each material can be set by the user. You can find predefined tables of ROIs for typical phantoms from the import button <img src="https://github.com/EllenWasbo/imageQCpy/blob/main/src/imageQC/icons/import.png?raw=true" height="30px" />.
 
+Since version 3.2.6, effective energy can be estimated and will show up in the supplement table. Read more about the CT attenuation tables in [Settings]().
+
 ## HU water
 For this test the avarage HU in a circular ROI in a water phantom can be found.
 <table>
