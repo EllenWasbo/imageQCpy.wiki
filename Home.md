@@ -151,23 +151,23 @@ WIKIDOC PDFONLY -->
 
 
 <img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/icons/iQC_icon128.png" height="128px" />  ImageQC<br>
- - a tool for the medical physicist working with DICOM images and information from medical imaging devices.
+ - a medical physics tool for working with DICOM images and other information from medical imaging devices.
 
 Get notified on new versions by sending me an e-mail (ellen.wasbo(-the-curly-a-)sus.no and I'll put you on the notify-list.
 
 The ambitions for imageQC
-* implement a wide specter of image quality tests with flexible test parameters for CT, Xray, Mammography, MR and nuclear medicine (planar, SPECT, PET)
-* having flexible visualization options to facilitate troubleshooting
-* options to save test-settings and output-settings to automate repetitive tasks (both fully automated and semi automated with options to manual input)
-* tool to handle DICOM-related issues
-  * rename DICOM-files based on header content
-  * move and re-sort DICOM-files into folders based on header content
-  * extract specified DICOM-header data
-* options to simulate images and image artifacts to validate results with known input 
-* extract data from vendor QC reports (.pdf, .xml, .txt files)
+* Implement a wide range of image quality tests with flexible test parameters for CT, X-ray, mammography, MR and nuclear medicine (planar, SPECT, PET)
+* Provide flexible visualization options to facilitate troubleshooting
+* Offer options for saving test and output settings to automate repetitive tasks, either fully or semi automated with possibilities for manual input
+* Provide tools for handling DICOM-related issues
+  * Rename DICOM files based on header content
+  * Move and reorganize DICOM files into folders based on header content
+  * Extract specified DICOM header data
+* Offer options to simulate images and/or image artifacts to validate results against known inputs 
+* Extract data from vendor QC reports (.pdf, .xml, .txt files)
 
 [Download user manual as pdf](https://www.dropbox.com/s/sz62zje2wwepxd0/imageQCpy_user_manual.pdf?dl=0).
 
-And find demo videos on [youtube channel imageQC](https://www.youtube.com/@imageQC/playlists)
+Demo videos are available on [youtube channel imageQC](https://www.youtube.com/@imageQC/playlists)
 
-The software is licensed under the terms of [GPL v2](http://choosealicense.com/licenses/gpl-2.0/) which include the text 'BECAUSE THE PROGRAM IS LICENSED FREE OF CHARGE, THERE IS NO WARRANTY FOR THE PROGRAM .... THE ENTIRE RISK AS TO THE QUALITY AND PERFORMANCE OF THE PROGRAM IS WITH YOU'. So no warranty, but with a promise that I have done my best and will continue optimize it in the foreseeable future.
+The software is licensed under the terms of [GPL v2](http://choosealicense.com/licenses/gpl-2.0/) which include the statement 'BECAUSE THE PROGRAM IS LICENSED FREE OF CHARGE, THERE IS NO WARRANTY FOR THE PROGRAM .... THE ENTIRE RISK AS TO THE QUALITY AND PERFORMANCE OF THE PROGRAM IS WITH YOU'. In short, there is no warranty, however, I do my best to ensure the software works as intended and will continue to improve and maintain it for the foreseeable future.
