@@ -34,12 +34,13 @@ The local settings is saved in a file called user_perferences.yaml (format can b
 If imageQC cannot find user preferences in the expected locations you will be asked to generate a new user preferences file and option to link to the config folder.
 
 ## Global settings (Config folder)
-While editing all other settings, changes will be saved to .yaml files in the Config folder. If multiple users, through Local Settings, have a link to the same Config Folder, they will work on the same files. If the users try to save to the same files at the same time they will be warned (hopefully... - not fully explored yet).
-More about using sharepoint/Teams under [Automation](#automation).
+While editing all other settings, changes will be saved to .yaml files in the Config folder. If multiple users, through Local Settings, have a link to the same Config Folder, they will work on the same files. If the users try to save to the same files at the same time they will be warned (hopefully... - not fully explored yet).<br>
+<br>
+If the config folder is located on sharepoint/Teams. See more about this under [Automation](#automation).
 
 ### DICOM tags
 
-To make specific DICOM tags available in imageQC these need to be defined in Settings > DICOM tags. Any changes will be saved to tag_infos.yaml
+To make specific DICOM tags available in imageQC, these need to be defined in Settings > DICOM tags. Any changes will be saved to tag_infos.yaml
 Each tag is given a name (typically the keyword as specified for the tag - see [dicom.innolitics.com](https://dicom.innolitics.com/)).
 If there are multiple definitions for the same tag name, imageQC will try the different definitions until a value is found. imageQC uses [pydicom](https://pydicom.github.io/) which need information on both the tag number and the sequence if the tag is within a sequence.
 
