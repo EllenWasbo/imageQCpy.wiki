@@ -4,8 +4,8 @@ WIKIDOC PDFONLY -->
 _[code in ui/open_multi.py]_
 
 * [Open files - the options](#open-files)
-* [Postprocessing](#postprocessing)
 * [Advanced selection of files based on DICOM header](#advanced-selection-of-files-based-on-DICOM-header)
+* [Postprocessing](#postprocessing)
 * [Edit image display](#edit-image-display)
 * [Edit DICOM header display](#edit-dicom-header-display)
 
@@ -26,15 +26,6 @@ Read/inspect DICOM header to either dump the full header to text or for select t
 <br><br>
 <img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/icons/play.png" width="30px" /> Open files by using automation-templates for effectively analysing images on a routine basis (constancy controls). Read more about this in [chapter about automation](8-Automation).
 
-
-
-
-
-
-
-## Postprocessing
-Images can be inverted, flipped or rotated using the postprocessing tool <img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/icons/tool_invert.png" height="30px" />. These settings can be saved together with the parameterset.
-
 ## Advanced selection of files based on DICOM header
 Press <img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/icons/openMulti.png" width="30px" /> to display the dialog for openening DICOM images from multiple folders/subfolders. All images found within the selected folder will then be sorted into groups defined by the DICOM header tag pattern. 
 
@@ -45,6 +36,9 @@ The groups will be listed in the groups list and the images for the selected gro
 Now select one or more groups and add images to the "images to open" list by using one of the selection patterns and press "Add images to list using pattern >>". You can also selecting the images manually and push with the >> button. The pattern with zpos can be used for tomographic images with z-position defined in the DICOM header.
 
 The tag pattern for grouping images can be edited using non-modality spesific tags. To use modality specific tags, create the tag pattern in Settings (Tag pattern format) and import <img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/icons/import.png" width="30px" /> the tag pattern.
+
+## Postprocessing
+Images can be inverted, flipped or rotated using the postprocessing tool <img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/icons/tool_invert.png" height="30px" />. These settings can be saved together with the parameterset and is further used during the analysis (not only for the visual display).
 
 ## Edit image display
 <img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/img_display.png" width="1200" />
