@@ -10,10 +10,16 @@ _[code in ui/open_multi.py]_
 * [Edit DICOM header display](#edit-dicom-header-display)
 
 ## Open files
-* <img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/icons/open.png" height="30px" /> (Ctrl + O) Open file(s) from one folder. Default filter is DICOM files with the extension .dcm. Some DICOM files use the .ima extension or no extension at all. Change filter to '.ima' or 'All files' to be able to select other extensions used for DICOM files. Change the extension to .raw to try to read raw image> files (non-DICOM). For these, you might have to specify the expected image shape. Tested for Decotron/Canon conventional xray .raw images where filname contain info on expected image shape.
-* <img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/icons/openMulti.png" width="30px" /> Advanced selection of files from a folder that might have multiple subfolders containing DICOM images. Read more about this option [below](#advanced-selection-of-files-based-on-DICOM-header).
-* <img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/icons/play.png" width="30px" /> Open files by using automation-templates for effectively analysing images on a routine basis (constancy controls). Read more about this in [chapter about automation](8-Automation).
-* <img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/icons/tags.png" width="30px" /> (Ctrl + H) Read/inspect DICOM header (from File menu) to either dump the full header to text or for select tags and nested sequences. If the input file is an SR file, the button "Parse ContentSequence of SR file" will turn active to show a compressed text version of this ContentSequence. See also about [SR tests](4_8-SR-tests) for other options for SR files.  
+<img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/icons/open.png" height="30px" /> (Ctrl + O) <br>
+Open file(s) from one folder. <br>
+Default filter is DICOM files with the extension .dcm. Some DICOM files use the .ima extension or no extension at all. Change filter to '.ima' or 'All files' to be able to select other extensions used for DICOM files. <br>
+Change the extension to .raw to try to read raw image> files (non-DICOM). For these, you might have to specify the expected image shape. Tested for Decotron/Canon conventional xray .raw images where filname contain info on expected image shape.
+<br><br>
+<img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/icons/openMulti.png" width="30px" /> Advanced selection of files from a folder that might have multiple subfolders containing DICOM images. Read more about this option [below](#advanced-selection-of-files-based-on-DICOM-header).
+<br><br>
+<img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/icons/play.png" width="30px" /> Open files by using automation-templates for effectively analysing images on a routine basis (constancy controls). Read more about this in [chapter about automation](8-Automation).
+<br><br>
+<img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/icons/tags.png" width="30px" /> (Ctrl + H) Read/inspect DICOM header (from File menu) to either dump the full header to text or for select tags and nested sequences. If the input file is an SR file, the button "Parse ContentSequence of SR file" will turn active to show a compressed text version of this ContentSequence. See also about [SR tests](4_8-SR-tests) for other options for SR files.  
 
 You may also open DICOM images by drag and drop files onto the file list. (Might not work if you are not running as administrator.)
 
