@@ -10,7 +10,7 @@ _[code in ui/open_multi.py]_
 * [Edit DICOM header display](#edit-dicom-header-display)
 
 ## Open files
-* <img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/icons/open.png" height="30px" /> The standard option to select file(s) from one folder. By default it will filter files with the extension .dcm. Some DICOM files use the .ima extension or no extension at all. Change to '.ima' or 'All files' to be able to select other extensions used for DICOM files.
+* <img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/icons/open.png" height="30px" /> (Ctrl + O) Open file(s) from one folder. Default filter is DICOM files with the extension .dcm. Some DICOM files use the .ima extension or no extension at all. Change filter to '.ima' or 'All files' to be able to select other extensions used for DICOM files.
 ** Change the extension to .raw to try to read raw image files (non-DICOM). You might have to specify the expected image shape. Works at least for Decotron/Canon conventional xray .raw images where filname contain info on expected image shape.
 * <img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/icons/openMulti.png" width="30px" /> Advanced selection of files from a folder that might have multiple subfolders containing DICOM images. Read more about this option below.
 * <img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/icons/play.png" width="30px" /> Open files using automation-templates for effectively analysing images on a routine basis (constancy controls). Read more about this in [chapter about automation](8-Automation).
