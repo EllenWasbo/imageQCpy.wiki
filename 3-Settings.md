@@ -29,7 +29,7 @@ The main purpose of the local settings is to give your current computer informat
 <br>
 In addition, the user preferences can set font size for the user interface. Current annotation settings (font size, linewidth) will also be saved when the program is closed, assuming this is the user preferred settings.<br>
 <br>
-The local settings is saved in a file called user_perferences.yaml (format can be opened in any text editor). The location of the file might differ from system to system or on your selections from the first time opening imageQC on the current computer.<br>
+The local settings is saved in a file called user_perferences.yaml (format can be opened in any text editor). The location of the file (path displayed in Settings manager - Local Settings) might differ from system to system or on your selections from the first time opening imageQC on the current computer.<br>
 <br>
 If imageQC cannot find user preferences in the expected locations you will be asked to generate a new user preferences file and option to link to the config folder.
 
