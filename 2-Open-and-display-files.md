@@ -83,6 +83,6 @@ In the lower left corner **DICOM header information** is displayed. Which inform
 
 In the DICOM header information panel you can also find a toolbar with some options:
 
-* <img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/icons/tags.png" width="30px" /> View the full DICOM header. (Currently not possible to search in text, but Ctrl+A to select all and copy to your favorite text editor).
+* <img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/icons/tags.png" width="30px" /> View or explore the DICOM header.
 * <img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/icons/copy2clipboard.png" width="30px" /> Copy user specified DICOM header info pr image to table in clipboard (can be pasted to Excel). Use saved lists of DICOM header informations and formats (Settings > Config folder - DICOM tags > Tag patterns - format) or create and/or save new patterns.
 * <img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/icons/fileCSV.png" width="30px" /> Same as above, but save to .csv file.
