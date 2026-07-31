@@ -1,7 +1,7 @@
 <!-- WIKIDOC PDFONLY
 <h1 class="breakbefore">###_WIKIDOC_TITLE_###</h1>
 WIKIDOC PDFONLY -->
-_[code in ui/open_multi.py]_
+_[code in ui/ui_main.py + ui/ui_main_left_side.py + ui/open_multi.py + ui/dicom_inspect.py + ui/open_automation.py]_
 
 * [Open files - the options](#open-files)
 * [Advanced selection of files based on DICOM header](#advanced-selection-of-files-based-on-DICOM-header)
