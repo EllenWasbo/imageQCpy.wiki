@@ -49,10 +49,19 @@ If there are multiple definitions for the same tag name, imageQC will try the di
 Some of the rows in DICOM tags are protected because imageQC rely on these to exist. If you edit the .yaml file in a text editor - be careful not to remove tags with protected=True especially if that leaves no tag with that name.
 
 ### Special tag patterns
-Define which DICOM tags to display in specific views. All tag patterns are defined per modality.
-* Annotate - These defined tags (if any) will be annotated to the image in the main window. You may turn on/off the annotation and set the font size of the annotation from the image toolbar (Edit annotations).
-* DICOM_display - These tags will be shown in the list in the lower left corner of the main window when an image is displayed. The tags will be displayed in the general attribute list or the modality attribute list depending on whether it is defined as a general tag or modality specific tag in Settings - DICOM tags. The default list of tags for DICOM_display is quite large. You may minimize and sort the list to have the most important parameters at top.
-* File_list_display - When the "Format pattern" option is selected (default) in the "List files as" dropdown menu, these tags will be used to generate the display string for the files. The same pattern is used in the file list display in the [advanced selection of files dialog](https://github.com/EllenWasbo/imageQCpy/wiki/2-Open-DICOM-images#advanced-selection-of-files-based-on-dicom-header).
+Define which DICOM tags to display in specific views. All tag patterns are defined per modality.<br>
+<br>
+**Annotate**<br>
+Tags (if any) added to this tag pattern will be annotated to the image in the main window. You may turn on/off the annotation and set the font size of the annotation from the image toolbar (Edit annotations).<br>
+<img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/3_settings_special_tag_annotate.png" width="1000" /><br>
+<br>
+**DICOM_display**<br>
+Tags added to this tag pattern will shown up in the list in the lower left corner of the main window when an image is displayed. The tags will be separated into a general attribute list and a modality specific list depending on whether it is defined as a general tag or modality specific tag in Settings - DICOM tags. The general tags are marked with blue color in the list from where the tags are selected. The default list of tags for DICOM_display is quite large. You may minimize and sort the list to have the most important parameters at top.<br>
+<img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/3_settings_special_tag_dicom_display.png" width="1000" /><br>
+<br>
+**File_list_display**<br>
+Tags added to this tag pattern will define how the files are displayed as text in the file list. The "Format pattern" option has to be selected (default) in the "List files as" dropdown menu in the main toolbar.<br>
+<img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/3_settings_special_tag_filelist.png" width="1000" /><br>
 
 ### Tag patterns format
 Save tag patterns optionally with formatting information to be reused for renaming files or extracting tables of DICOM header data.
