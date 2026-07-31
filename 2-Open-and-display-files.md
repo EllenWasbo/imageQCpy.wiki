@@ -17,7 +17,8 @@ Change the extension to .raw to try to read raw image> files (non-DICOM). For th
 <br><br>
 <img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/icons/openMulti.png" width="30px" /> Advanced selection of files from a folder that might have multiple subfolders containing DICOM images. Read more about this option [below](#advanced-selection-of-files-based-on-DICOM-header).
 <br><br>
-<img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/icons/tags.png" width="30px" /> (Ctrl + H) Read/inspect DICOM header (from File menu) to either dump the full header to text or for select tags and nested sequences. If the input file is an SR file, the button "Parse ContentSequence of SR file" will turn active to show a compressed text version of this ContentSequence. See also about [SR tests](4_8-SR-tests) for other options for SR files.
+<img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/icons/tags.png" width="30px" /> (Ctrl + H) <br>
+Read/inspect DICOM header to either dump the full header to text or for select tags and nested sequences. If the input file is an SR file, the button "Parse ContentSequence of SR file" will turn active to show a compressed text version of this ContentSequence. See also about [SR tests](4_8-SR-tests) for other options for SR files.
 <br><br>
 <img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/icons/play.png" width="30px" /> Open files by using automation-templates for effectively analysing images on a routine basis (constancy controls). Read more about this in [chapter about automation](8-Automation).
 
