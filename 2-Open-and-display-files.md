@@ -13,13 +13,12 @@ _[code in ui/open_multi.py]_
 <img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/icons/open.png" height="30px" /> (Ctrl + O) <br>
 Open file(s) from one folder. <br>
 Default filter is DICOM files with the extension .dcm. Some DICOM files use the .ima extension or no extension at all. Change filter to '.ima' or 'All files' to be able to select other extensions used for DICOM files. <br>
-Change the extension to .raw to try to read raw image> files (non-DICOM). For these, you might have to specify the expected image shape. Tested for Decotron/Canon conventional xray .raw images where filname contain info on expected image shape.<br>
-<br>
+Change the extension to .raw to try to read raw image> files (non-DICOM). For these, you might have to specify the expected image shape. Tested for Decotron/Canon conventional xray .raw images where filname contain info on expected image shape.
+
 * You may also open DICOM images by drag and drop files onto the file list. (Might not work if you are not running as administrator.)
 * Use the checkbox "Append" (top toolbar) to set whether the new files should be appended to the list of already opened images or replace them.
 * imageQC will switch to the modality defined in the DICOM header of the first selected image. If the modality is type Xray, but with a slice thickness given in the DICOM header, CT modality is assumed (typically CBCT). If the modality is type NM with a slice thickness, SPECT is assumed.
 
-<br><br>
 <img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/icons/openMulti.png" width="30px" /> Advanced selection of files from a folder that might have multiple subfolders containing DICOM images. Read more about this option [below](#advanced-selection-of-files-based-on-DICOM-header).
 <br><br>
 <img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/icons/tags.png" width="30px" /> (Ctrl + H) <br>
