@@ -34,7 +34,7 @@ The local settings is saved in a file called user_perferences.yaml (format can b
 If imageQC cannot find user preferences in the expected locations you will be asked to generate a new user preferences file and option to link to the config folder.
 
 ## Global settings (Config folder)
-While editing the default settings, changes will be saved to .yaml files in the Config folder. If multiple users save to the same files they will be warned (hopefully... - not fully explored yet).
+While editing all other settings, changes will be saved to .yaml files in the Config folder. If multiple users, through Local Settings, have a link to the same Config Folder, they will work on the same files. If the users try to save to the same files at the same time they will be warned (hopefully... - not fully explored yet).
 More about using sharepoint/Teams under [Automation](#automation).
 
 ### DICOM tags
