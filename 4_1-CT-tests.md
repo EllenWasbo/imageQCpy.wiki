@@ -102,6 +102,10 @@ The material, size, position, density and tolerance min/max HU for each material
 <br><br>
 Since version 3.2.6, effective energy can be estimated and will show up in the supplement table. Read more about the CT attenuation tables in [Settings]( 3-Settings). At least three material names in this test need to match the material names in CT attenuation tables to be able to estimate energy. For each energy, a linear fit is performed (x values = found HU for each material, y values = attenuation x density for the corresponding materials). Then, the effective energy is set to be the energy where the linear fit is best (highest R-squared). This plot is added to the Result plot list.
 
+<!-- WIKIDOC PDFONLY
+<div class="breakbefore"> </div>
+WIKIDOC PDFONLY -->
+
 ## HU water
 For this test the avarage HU in a circular ROI in a water phantom can be found.
 <table>
@@ -129,9 +133,6 @@ This is an attempt to quantify ring artifacts by the largest difference from bac
 <tr><td><i>Results image:</i></td><td>Masked (and optionally smoothed) image within outer/inner ROI.</td></tr>
 </table>
 
-<!-- WIKIDOC PDFONLY
-<div class="breakbefore"> </div>
-WIKIDOC PDFONLY -->
 ## NPS
 <table>
 <tr>
