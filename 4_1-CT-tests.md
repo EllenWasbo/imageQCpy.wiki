@@ -48,9 +48,12 @@ Different phantoms have either wired ramps or beaded ramps for measuring slice t
 <tr><td><i>Supplement table:</i></td><td>None</td></tr>
 <tr><td><i>Results plot:</i></td><td>Line profiles and calculated parameters, envelope of profile if beaded ramps.</td></tr>
 <tr><td><i>Results image:</i></td><td>None</td></tr>
+<tr><td width="250" colspan="2"><img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/4_1_Sli_envelope.png" width="750px" /></td></tr>
 </table>
 
-<img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/4_1_Sli_envelope.png" width="750px" />
+<!-- WIKIDOC PDFONLY
+<div class="breakbefore"> </div>
+WIKIDOC PDFONLY -->
 
 ## MTF
 MTF in the xy-plane can be calculated from bead, wire or circular edge. For MTF in z-direction the options are wire (in ~x-direction) or edge oblique to the xy-plane. Read more about these methods in [Appendix C](Appendix-C-_-MTF-calculations)
