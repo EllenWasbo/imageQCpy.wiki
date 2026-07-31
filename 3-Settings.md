@@ -22,14 +22,16 @@ The Settings manager can be used to view and edit [local settings](#local-settin
   * [Report templates](#report-templates) - templates for printable reports
   * [Automation](#automation) - combining the above for effective automation
 
-<img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/settings_quicktest.png" width="1200" />
+<img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/3_settings_overview.png" width="1200" />
 
 ## Local settings (User Preferences)
-The main purpose of the local settings is to give the system information about where to find the global settings = the config folder. The config folder can be shared between many users if located on a path available to all the users.
-In addition, the user preferences can set some GUI preferences (font size and an option to use dark mode).
-Current annotation settings (font size, linewidth) will also be saved when the program is closed.
-The settings is saved in user_perferences.yaml (can be opened in any text editor) in C:\Users\username\AppData\Roaming\imageQC (or similar path - might differ from system to system) or at startup you can choose to save it to C:\temp\imageQC (if sharing computer with others and/or the username folder is deleted on log off).
-If imageQC cannot find user preferences in AppData or Temp you will be asked to generate a new user preferences file and link to the config folder.
+The main purpose of the local settings is to give your current computer information about where to find the global settings = the config folder. The config folder can be shared between many users if located on a path available to all the users.<br>
+<br>
+In addition, the user preferences can set font size for the user interface. Current annotation settings (font size, linewidth) will also be saved when the program is closed, assuming this is the user preferred settings.<br>
+<br>
+The local settings is saved in a file called user_perferences.yaml (format can be opened in any text editor). The location of the file might differ from system to system or on your selections from the first time opening imageQC on the current computer.<br>
+<br>
+If imageQC cannot find user preferences in the expected locations you will be asked to generate a new user preferences file and option to link to the config folder.
 
 ## Global settings (Config folder)
 While editing the default settings, changes will be saved to .yaml files in the Config folder. If multiple users save to the same files they will be warned (hopefully... - not fully explored yet).
