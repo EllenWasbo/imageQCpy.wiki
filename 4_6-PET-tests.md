@@ -79,5 +79,6 @@ The sphere included images are summed to locate/search for the spheres and their
 
 Since version 3.2.3: Added option to use the single syringe method defined by EARL by 2026 and added CRC (Contrast Recovery Curve) as optional output in Results table and Results plot.
 
+<img width="1200" src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/4_6_rec.png">
 ## Spatial resolution
 Same options as for [SPECT](4_5-spect-tests)
