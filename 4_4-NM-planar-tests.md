@@ -66,6 +66,9 @@ Curvature corrected image
 </td></tr>
 </table>
 
+<!-- WIKIDOC PDFONLY
+<div class="breakbefore"> </div>
+WIKIDOC PDFONLY -->
 ## Spatial resolution
 The spatial resolution can be calulated from
 * Point-source
