@@ -40,6 +40,10 @@ The tag pattern for grouping images can be edited using non-modality spesific ta
 ## Postprocessing
 Images can be inverted, flipped or rotated using the postprocessing tool <img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/icons/tool_invert.png" height="30px" />. These settings can be saved together with the parameterset and is further used during the analysis (not only for the visual display).
 
+<!-- WIKIDOC PDFONLY
+<div class="breakbefore"> </div>
+WIKIDOC PDFONLY -->
+
 ## Edit image display
 <img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/img_display.png" width="1200" />
 
@@ -54,6 +58,10 @@ By default the window level is set to the window level settings defined in the D
 
 To select a specific region of the image to set the window level above, use <img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/icons/rectangle.png" height="30px" /> from the toolbar above the image to define the region of interest.
 
+<!-- WIKIDOC PDFONLY
+<div class="breakbefore"> </div>
+WIKIDOC PDFONLY -->
+
 ### Edit view
 The first (left) toolbar above the image have standard buttons from the matplotlib library. Read more about these in [here](https://matplotlib.org/3.2.2/users/navigation_toolbar.html).
 * <img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/icons/refresh.png" height="30px" /> Force refresh of image if needed.
@@ -67,6 +75,10 @@ The first (left) toolbar above the image have standard buttons from the matplotl
 * <img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/icons/sigma.png" height="30px" /> <img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/icons/xmean.png" height="30px" /> Activate this tool to display a sum or an average of the selected images.
 * <img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/icons/edit.png" height="30px" /> Edit annotations (font size, line thickness, turn on/off annotations, turn on/off axis).
 * <img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/icons/layout_maximg.png" height="30px" /> <img src="https://github.com/EllenWasbo/wiki_images/blob/main/imageQC/icons/layout_resetimg.png" height="30px" /> Set layout to maximize the image. Note also that all blue lines are dragable to adjust the size of different panels.
+
+<!-- WIKIDOC PDFONLY
+<div class="breakbefore"> </div>
+WIKIDOC PDFONLY -->
 
 ## Edit DICOM header display
 Some essential information from the DICOM header will always be read into memory (e.g. modality, frame number if multiframe, pixel size, image shape and more).
