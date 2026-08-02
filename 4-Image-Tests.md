@@ -29,7 +29,9 @@ How QuickTest is used in Stavanger:
 
 We use the [automation templates](https://github.com/EllenWasbo/imageQCpy/wiki/8-Automation) with links to QuickTest templates for constancy testing, but for annual tests we use the QuickTest templates directly, not via automation templates. For annual tests we accept and prefer a bit more manual selection of files (via the [advanced open](https://github.com/EllenWasbo/imageQCpy/wiki/2-Open-DICOM-images#advanced-selection-of-files-based-on-dicom-header) option) and we have a standardized setup in Excel to paste all results from the QuickTest output into one column to automatically generate the refreshed report (in Excel). 
 
-
+<!-- WIKIDOC PDFONLY
+<div class="breakbefore"> </div>
+WIKIDOC PDFONLY -->
 ## General tests
 
 _**DCM**_<br>
