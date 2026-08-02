@@ -33,6 +33,9 @@ Read more about these methods in [Appendix C](Appendix-C-_-MTF-calculations)
 ## NPS
 Noise Power Spectrum is calculated from ROIs distributed on a quadratic area. The size of each ROI can be set and the total number of ROIs to analyse (setting the size of the quadratic area side length by number of ROIs).
 
+<!-- WIKIDOC PDFONLY
+<div class="breakbefore"> </div>
+WIKIDOC PDFONLY -->
 ## STP
 STP = Signal Transfer Properties. Use this test to control that pixel values are proportional to dose. Currently there are no option to linearize images (as we always manage to get linear images from the equipment we have). You might put the linearizition option on the wish-list by posting it as an [Issue](https://github.com/EllenWasbo/imageQCpy/issues).
 
