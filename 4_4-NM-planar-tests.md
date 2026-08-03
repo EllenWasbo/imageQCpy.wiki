@@ -118,11 +118,11 @@ The software find which ROI have the widest to smallest bar widths (based on var
 ## Sweep AutoQC
 The projection images from Extrinsic Sweep Verification test (Siemens gamma camera, Auto QC) can be used to evaluate linearity and resolution differences in addition to extrinsic uniformity.
 
-FWHM for the lines are calculated for each row in each image where the line is inside UFOV. For each row in the images, the average of 7 rows is calculated to find the FWHM and center postion of the line source.
+FWHM and center position for the line sources are calculated for each row in each image (within UFOV). An average of 7 rows is used for the calculations. The center positions are compared to the average center position found per image (i.e. per source position).
 
-A 2d map is calculated for UFOV for both FWHM and difference from average center position pr image (source position). Both FWHM and the position offset is given in millimeters.
+The calculated values are presented as 2d maps where the values are given in millimeters.
 
-Also, the sum of all but the first image for both detectors is calculated to find the uniformity metrics according to NEMA.
+Also, the sum of all images (except for the first image for both detectors where source is in central position) is calculated to find the uniformity metrics according to NEMA.
 
 <table
 <tr>
